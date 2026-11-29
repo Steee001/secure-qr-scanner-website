@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Offline A4-PDF-Dokumentenscanner für Android | Secure QR Scanner</title>
+  <meta name="description" content="Mehrseitige Dokumente offline auf Android als durchsuchbare A4-PDFs scannen — mit lokaler OCR, ohne Wasserzeichen und mit CameraX-Fallback für GrapheneOS &amp; AOSP.">
+  <link rel="canonical" href="https://steee001.github.io/secure-qr-scanner-website/de/pdf-scanner.html">
+  <link rel="alternate" hreflang="en" href="https://steee001.github.io/secure-qr-scanner-website/pdf-scanner.html">
+  <link rel="alternate" hreflang="de" href="https://steee001.github.io/secure-qr-scanner-website/de/pdf-scanner.html">
+  <link rel="alternate" hreflang="es" href="https://steee001.github.io/secure-qr-scanner-website/es/pdf-scanner.html">
+  <link rel="alternate" hreflang="fr" href="https://steee001.github.io/secure-qr-scanner-website/fr/pdf-scanner.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://steee001.github.io/secure-qr-scanner-website/pt-br/pdf-scanner.html">
+  <link rel="alternate" hreflang="it" href="https://steee001.github.io/secure-qr-scanner-website/it/pdf-scanner.html">
+  <link rel="alternate" hreflang="x-default" href="https://steee001.github.io/secure-qr-scanner-website/pdf-scanner.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Secure QR Scanner">
+  <meta property="og:title" content="Offline A4-PDF-Dokumentenscanner für Android | Secure QR Scanner">
+  <meta property="og:description" content="Erstellt durchsuchbare A4-PDFs direkt auf dem Smartphone mit lokaler OCR, SAF-Ordnerexport und Unterstützung für Geräte ohne Google Play Services.">
+  <meta property="og:url" content="https://steee001.github.io/secure-qr-scanner-website/de/pdf-scanner.html">
+  <meta property="og:image" content="https://steee001.github.io/secure-qr-scanner-website/preview.png">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../nav.js" defer></script>
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Secure QR Scanner",
+    "softwareVersion": "4.5.0",
+    "inLanguage": "de",
+    "operatingSystem": "Android 7.0+",
+    "applicationCategory": "UtilitiesApplication",
+    "isAccessibleForFree": true,
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+    },
+    "url": "https://steee001.github.io/secure-qr-scanner-website/de/pdf-scanner.html",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner",
+    "image": "https://steee001.github.io/secure-qr-scanner-website/preview.png",
+    "description": "Mehrseitige Dokumente offline auf Android als durchsuchbare A4-PDFs scannen — mit lokaler OCR, ohne Wasserzeichen und mit CameraX-Fallback für GrapheneOS & AOSP."
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="#main-content" class="skip-link visually-hidden">Direkt zum Inhalt</a>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="../icon.png" alt="" width="36" height="36">
+        <span>Secure QR Scanner</span>
+      </a>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Hauptnavigation">
+          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+            <span>Menü</span>
+          </button>
+          <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Überblick</a></li>
+          <li><a href="allergen.html">Allergene</a></li>
+          <li><a href="invoice.html">Rechnungen</a></li>
+          <li><a href="pdf-scanner.html" aria-current="page">PDF-Scan</a></li>
+          <li><a href="quishing.html">Quishing</a></li>
+          <li><a href="../privacy.html">Datenschutz</a></li>
+          <li><a href="feedback.html">Feedback</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="nav-cta" target="_blank" rel="noopener">App laden &rarr;</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switcher">
+          <button class="lang-button" type="button" popovertarget="lang-menu" popovertargetaction="toggle" aria-controls="lang-menu" aria-expanded="false" aria-label="Sprache wählen">
+            <span>DE</span>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <ul id="lang-menu" class="lang-menu" popover="auto" aria-label="Sprache">
+            <li><a href="../pdf-scanner.html" hreflang="en" lang="en"><span>English</span><span class="lang-code">EN</span></a></li>
+            <li><a href="../de/pdf-scanner.html" hreflang="de" lang="de" aria-current="true"><span>Deutsch</span><span class="lang-code">DE</span></a></li>
+            <li><a href="../es/pdf-scanner.html" hreflang="es" lang="es"><span>Español</span><span class="lang-code">ES</span></a></li>
+            <li><a href="../fr/pdf-scanner.html" hreflang="fr" lang="fr"><span>Français</span><span class="lang-code">FR</span></a></li>
+            <li><a href="../pt-br/pdf-scanner.html" hreflang="pt-BR" lang="pt-BR"><span>Português (BR)</span><span class="lang-code">PT-BR</span></a></li>
+            <li><a href="../it/pdf-scanner.html" hreflang="it" lang="it"><span>Italiano</span><span class="lang-code">IT</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1" class="prose">
+    <nav class="breadcrumbs" aria-label="Navigationspfad">
+      <ol>
+        <li><a href="index.html">Überblick</a></li>
+        <li aria-current="page">Offline-PDF-Scanner</li>
+      </ol>
+    </nav>
+    <section class="topic-hero">
+      <span class="topic-kicker">Lokale Dokumenten- &amp; Texterkennung</span>
+      <h1>Durchsuchbarer Offline-A4-PDF-Scanner — ohne Cloud und ohne Wasserzeichen</h1>
+      <p class="topic-lead">Viele kostenlose PDF-Apps laden Belege auf fremde Server oder setzen störende Wasserzeichen. Secure QR Scanner erstellt durchsuchbare A4-PDFs vollständig offline auf dem Gerät und läuft auch auf Android ohne Google-Dienste.</p>
+      <div class="play-badge-row">
+        <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
+          <span>Bei Google Play laden &rarr;</span>
+        </a>
+        <a href="../privacy.html" class="btn-secondary">Wie lokale Dateien geschützt bleiben</a>
+      </div>
+    </section>
+
+    <h2>Für private Verträge, Rechnungen und Belege gemacht</h2>
+    <ul>
+      <li><strong>Durchsuchbarer A4-PDF-Export:</strong> Mehrseitige Scans werden sauber auf A4 skaliert und erhalten lokal eine unsichtbare OCR-Textebene zum Suchen und Kopieren.</li>
+      <li><strong>Sortieren, drehen &amp; prüfen:</strong> Weitere Seiten ergänzen, einzeln um 90&deg; drehen, Reihenfolge ändern oder Aufnahmen verwerfen.</li>
+      <li><strong>Freie Ordnerwahl per Android SAF:</strong> Speichern Sie das fertige PDF direkt in Downloads, Nextcloud, Syncthing oder auf der SD-Karte — ganz ohne pauschalen Speicherzugriff.</li>
+      <li><strong>Widget &amp; App-Shortcut:</strong> Mit einem Tipp vom 4&times;1-Widget oder App-Symbol direkt im Dokumenten-Modus starten.</li>
+      <li><strong>Text-Schnappschuss-Modus:</strong> Nur eine Seriennummer, ein Absatz oder ein WLAN-Text auf Papier? Einzelbild offline erfassen (Latein &amp; Devanagari integriert) und enthaltene Links sicher prüfen.</li>
+    </ul>
+
+    <h2>Läuft überall: Standard-Android und GMS-freie Geräte</h2>
+    <div class="data-table-wrap">
+      <table class="data-table">
+        <caption>Automatische Wahl der Dokumenten-Aufnahme</caption>
+        <thead>
+          <tr>
+            <th scope="col">Geräte-Umgebung</th>
+            <th scope="col">Aufnahme-Engine</th>
+            <th scope="col">Datenschutz &amp; Offline-Garantie</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">Standard-Android (Google Play Services, Normalmodus)</th>
+            <td>Gebündelter ML Kit Document Scanner mit Randzuschnitt &amp; Filtern</td>
+            <td>Seiten bleiben lokal im privaten App-Speicher bis zum Export; 0 Cloud-OCR</td>
+          </tr>
+          <tr>
+            <th scope="row">GrapheneOS, CalyxOS, AOSP, Low-RAM oder Lokal-Modus</th>
+            <td>Integrierte CameraX-Dokumentenaufnahme mit A4-Kontrast &amp; 90°-Drehung</td>
+            <td>Keine Play Services nötig; 0 ausgehende Netzanfragen</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="callout-box"><strong>Saubere Dateien ohne Zwangswerbung:</strong> Temporäre Seitenbilder bleiben im privaten App-Speicher und werden nach dem Export sauber gelöscht.</div>
+
+    <div class="cta-banner">
+      <div class="cta-banner-content">
+        <h2>Eine App für QR-Schutz und Papier-PDFs</h2>
+        <p>Kostenlos bei Google Play. Offline-OCR, ohne Tracker, ohne Wasserzeichen.</p>
+      </div>
+      <div class="cta-banner-actions">
+        <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
+          <span>Bei Google Play laden &rarr;</span>
+        </a>
+        <a href="invoice.html" class="btn-secondary">QR-Rechnungen &amp; GiroCode prüfen</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Secure QR Scanner. Kostenlos, privat und werbefrei.</p>
+    <div class="footer-links">
+      <a href="index.html">Überblick</a>
+      <a href="allergen.html">Allergene</a>
+      <a href="invoice.html">Rechnungen</a>
+      <a href="pdf-scanner.html">PDF-Scan</a>
+      <a href="quishing.html">Quishing</a>
+      <a href="../privacy.html">Datenschutz</a>
+      <a href="feedback.html">Feedback</a>
+      <a href="https://github.com/Steee001/secure-qr-scanner-website/security/advisories/new" target="_blank" rel="noopener">Sicherheitshinweise</a>
+    </div>
+    <div class="footer-langs" aria-label="Sprache wählen">
+      <a href="../pdf-scanner.html" hreflang="en" lang="en">English</a>
+      <a href="../de/pdf-scanner.html" hreflang="de" lang="de" aria-current="true">Deutsch</a>
+      <a href="../es/pdf-scanner.html" hreflang="es" lang="es">Español</a>
+      <a href="../fr/pdf-scanner.html" hreflang="fr" lang="fr">Français</a>
+      <a href="../pt-br/pdf-scanner.html" hreflang="pt-BR" lang="pt-BR">Português (BR)</a>
+      <a href="../it/pdf-scanner.html" hreflang="it" lang="it">Italiano</a>
+    </div>
+  </footer>
+</body>
+</html>

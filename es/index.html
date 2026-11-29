@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure QR Scanner | Comprueba códigos QR, códigos de barras y enlaces antes de abrir</title>
+  <meta name="description" content="Escáner Android gratuito para códigos QR y de barras que revisa cada enlace antes de abrirlo, detecta alérgenos alimentarios y retiradas oficiales, verifica facturas QR y crea PDF A4 con búsqueda sin anuncios.">
+  <link rel="canonical" href="https://steee001.github.io/secure-qr-scanner-website/es/">
+  <link rel="alternate" hreflang="en" href="https://steee001.github.io/secure-qr-scanner-website/">
+  <link rel="alternate" hreflang="de" href="https://steee001.github.io/secure-qr-scanner-website/de/">
+  <link rel="alternate" hreflang="es" href="https://steee001.github.io/secure-qr-scanner-website/es/">
+  <link rel="alternate" hreflang="fr" href="https://steee001.github.io/secure-qr-scanner-website/fr/">
+  <link rel="alternate" hreflang="pt-BR" href="https://steee001.github.io/secure-qr-scanner-website/pt-br/">
+  <link rel="alternate" hreflang="it" href="https://steee001.github.io/secure-qr-scanner-website/it/">
+  <link rel="alternate" hreflang="x-default" href="https://steee001.github.io/secure-qr-scanner-website/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Secure QR Scanner">
+  <meta property="og:title" content="Secure QR Scanner | Comprueba códigos QR, códigos de barras y enlaces antes de abrir">
+  <meta property="og:description" content="Descubre a dónde llevan los enlaces acortados, revisa alérgenos y retiradas de productos, verifica facturas QR y escanea PDF A4 sin conexión.">
+  <meta property="og:url" content="https://steee001.github.io/secure-qr-scanner-website/es/">
+  <meta property="og:image" content="https://steee001.github.io/secure-qr-scanner-website/preview.png">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:locale:alternate" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="it_IT">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../styles.css">
+  <script src="../nav.js" defer></script>
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Secure QR Scanner",
+    "softwareVersion": "4.5.0",
+    "inLanguage": "es",
+    "operatingSystem": "Android 7.0+",
+    "applicationCategory": "SecurityApplication",
+    "isAccessibleForFree": true,
+    "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+    },
+    "url": "https://steee001.github.io/secure-qr-scanner-website/es/",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner",
+    "image": "https://steee001.github.io/secure-qr-scanner-website/preview.png",
+    "description": "Escáner Android gratuito para códigos QR y de barras que revisa cada enlace antes de abrirlo, detecta alérgenos alimentarios y retiradas oficiales, verifica facturas QR y crea PDF A4 con búsqueda sin anuncios."
+}
+  </script>
+  <script type="application/ld+json">
+{
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+        {
+            "@type": "Question",
+            "name": "¿Secure QR Scanner abre enlaces automáticamente?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Cada enlace se detiene en una tarjeta de revisión que muestra el dominio real y el resultado de seguridad hasta que decides abrirlo."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Funciona la app sin conexión?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Sí. La lectura QR, revisión de Wi-Fi y pagos, PDF A4 con OCR, heurísticas locales y el modo local opcional funcionan sin internet."
+            }
+        },
+        {
+            "@type": "Question",
+            "name": "¿Tiene publicidad o seguimiento?",
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. No incluye anuncios, rastreadores analíticos ni cuentas. El historial se cifra localmente con Android Keystore."
+            }
+        }
+    ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <a href="#main-content" class="skip-link visually-hidden">Ir al contenido principal</a>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="../icon.png" alt="" width="36" height="36">
+        <span>Secure QR Scanner</span>
+      </a>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Navegación principal">
+          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+            <span>Menú</span>
+          </button>
+          <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html" aria-current="page">Resumen</a></li>
+          <li><a href="allergen.html">Alérgenos</a></li>
+          <li><a href="invoice.html">Facturas</a></li>
+          <li><a href="pdf-scanner.html">Escáner PDF</a></li>
+          <li><a href="quishing.html">Quishing</a></li>
+          <li><a href="../privacy.html">Privacidad</a></li>
+          <li><a href="feedback.html">Comentarios</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="nav-cta" target="_blank" rel="noopener">Descargar &rarr;</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switcher">
+          <button class="lang-button" type="button" popovertarget="lang-menu" popovertargetaction="toggle" aria-controls="lang-menu" aria-expanded="false" aria-label="Elegir idioma">
+            <span>ES</span>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <ul id="lang-menu" class="lang-menu" popover="auto" aria-label="Idioma">
+            <li><a href="../" hreflang="en" lang="en"><span>English</span><span class="lang-code">EN</span></a></li>
+            <li><a href="../de/" hreflang="de" lang="de"><span>Deutsch</span><span class="lang-code">DE</span></a></li>
+            <li><a href="../es/" hreflang="es" lang="es" aria-current="true"><span>Español</span><span class="lang-code">ES</span></a></li>
+            <li><a href="../fr/" hreflang="fr" lang="fr"><span>Français</span><span class="lang-code">FR</span></a></li>
+            <li><a href="../pt-br/" hreflang="pt-BR" lang="pt-BR"><span>Português (BR)</span><span class="lang-code">PT-BR</span></a></li>
+            <li><a href="../it/" hreflang="it" lang="it"><span>Italiano</span><span class="lang-code">IT</span></a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="hero-badge">Privado en tu móvil · Sin anuncios</span>
+        <h1>Comprueba códigos QR y de barras antes de abrirlos</h1>
+        <p class="hero-lead">Cada enlace escaneado se revisa primero en segundo plano para que veas la dirección web real antes de abrir el navegador. También revisa alérgenos, retiradas de productos, facturas QR y documentos PDF.</p>
+        <ul class="hero-trust-list">
+          <li>Sin cuenta de usuario</li>
+          <li>Comprobaciones sin conexión</li>
+          <li>Sin anuncios ni rastreo</li>
+        </ul>
+        <div class="hero-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
+            <span>Disponible en Google Play &rarr;</span>
+          </a>
+          <a href="https://ko-fi.com/steee001" class="btn-secondary" target="_blank" rel="noopener">
+            <span>Apoyar en Ko-fi</span>
+          </a>
+        </div>
+      </div>
+      <div class="hero-showcase">
+        <div class="phone-showcase">
+          <img src="../preview.png" alt="Pantalla de Secure QR Scanner mostrando un aviso claro antes de abrir un enlace" width="340" height="604" fetchpriority="high">
+          <div class="phone-showcase-caption">
+            <span>Revisión antes de abrir</span>
+            <span class="phone-showcase-status">Resumen claro</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="steps-section">
+      <div class="steps-container">
+        <div class="section-header center">
+          <h2>Cómo funciona la revisión de enlaces en tres pasos sencillos</h2>
+          <p>Los estafadores ocultan páginas falsas tras enlaces acortados y pegatinas superpuestas. Secure QR Scanner muestra el destino real antes de abrir nada.</p>
+        </div>
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-header">
+              <span class="step-number">Paso 1 · Captura</span>
+              <span class="step-badge">En pausa segura</span>
+            </div>
+            <h3>Lectura sin abrir el navegador</h3>
+            <p>Al escanear un parquímetro, paquete o carta de restaurante, la dirección se lee de forma local sin abrir páginas automáticamente.</p>
+            <div class="step-example"><code>https://<span class="shortlink">bit.ly/3xParquimetro</span></code></div>
+          </article>
+          <article class="step-card">
+            <div class="step-header">
+              <span class="step-number">Paso 2 · Redirecciones</span>
+              <span class="step-badge warn">Destino revelado</span>
+            </div>
+            <h3>Enlaces acortados desenmascarados</h3>
+            <p>En el modo normal se siguen las redirecciones previas para revelar desvíos ocultos y subdominios engañosos.</p>
+            <div class="step-example"><code>&rarr; <span class="subdomain">pago-parking.</span><span class="domain-highlight">portal-falso.example</span>/pay</code></div>
+          </article>
+          <article class="step-card">
+            <div class="step-header">
+              <span class="step-number">Paso 3 · Verificación</span>
+              <span class="step-badge danger">Marcado con claridad</span>
+            </div>
+            <h3>Dominio principal destacado</h3>
+            <p>El dominio principal real se destaca junto con Safe Browsing y comprobaciones locales para que decidas con tranquilidad.</p>
+            <div class="step-example"><code>Dominio principal: <span class="domain-highlight">portal-falso.example</span></code></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="realworld-section">
+        <figure class="realworld-image-card">
+          <img src="../assets/sanisale-com-quick-response-code-groningen-2019.jpg" width="1920" height="1080" alt="Código QR público colocado en mobiliario urbano" loading="lazy" decoding="async">
+          <figcaption>Los códigos QR en parquímetros o carteles pueden cubrirse fácilmente con pegatinas falsas.</figcaption>
+        </figure>
+        <div class="realworld-copy">
+          <h3>Detecta trampas con pegatinas en el día a día</h3>
+          <p>Cada vez más estafadores colocan pegatinas QR falsas sobre parquímetros, cargadores eléctricos o mesas de restaurantes. Una cámara normal abre la web falsa al instante.</p>
+          <p>Secure QR Scanner se detiene primero en una tarjeta clara, muestra el dominio real y espera tu confirmación antes de abrir nada.</p>
+        </div>
+      </div>
+
+      <div class="section-header">
+        <h2>Herramientas cotidianas centradas en claridad y privacidad</h2>
+        <p>Una sola app limpia para enlaces, supermercado, facturas y documentos privados — nada se ejecuta a tus espaldas.</p>
+      </div>
+      <div class="narrative-capabilities">
+        <div class="capability-row">
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div class="capability-heading">
+            <h3>Protección contra Quishing y Phishing</h3>
+          </div>
+          <div class="capability-text">
+            <p>Resuelve enlaces acortados, destaca el dominio principal real y aplica Safe Browsing junto con análisis local de suplantación.</p>
+          </div>
+        </div>
+        <div class="capability-row">
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+          <div class="capability-heading">
+            <h3>Revisa enlaces desde cualquier app</h3>
+          </div>
+          <div class="capability-text">
+            <p>¿Recibiste un enlace sospechoso por SMS o WhatsApp? Compártelo con «Comprobar enlace» o entra desde el widget Material You y ajustes rápidos.</p>
+          </div>
+        </div>
+        <div class="capability-row">
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 20 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div>
+          <div class="capability-heading">
+            <h3>Revisión de Wi-Fi, contactos y calendario</h3>
+          </div>
+          <div class="capability-text">
+            <p>Comprueba la seguridad Wi-Fi (con aviso en redes abiertas o WEP), tarjetas de contacto e invitaciones antes de guardarlas.</p>
+          </div>
+        </div>
+        <div class="capability-row">
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5v14"/><path d="M8 5v14"/><path d="M12 5v14"/><path d="M17 5v14"/><path d="M21 5v14"/></svg></div>
+          <div class="capability-heading">
+            <h3>Códigos de barras, alérgenos y retiradas</h3>
+          </div>
+          <div class="capability-text">
+            <p>Consulta Nutri-Score, tu perfil de 14 alérgenos, caducidad GS1, libros/música por ISBN y alertas oficiales de EU Safety Gate, RASFF, lebensmittelwarnung.de, openFDA, CPSC, RappelConso y UK FSA.</p>
+          </div>
+        </div>
+        <div class="capability-row">
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+          <div class="capability-heading">
+            <h3>Facturas QR y PDF A4 con búsqueda</h3>
+          </div>
+          <div class="capability-text">
+            <p>Verifica pagos SEPA GiroCode, Swiss QR-Bill, PagoPA, PIX, UPI y SPAYD sin conexión, escanea varias páginas a PDF A4 con OCR local e imprime tarjetas QR en A4.</p>
+          </div>
+        </div>
+        <div class="capability-row">
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <div class="capability-heading">
+            <h3>Historial cifrado en el dispositivo</h3>
+          </div>
+          <div class="capability-text">
+            <p>Tu historial se cifra localmente con AES-256-GCM y Android Keystore. El modo privacidad bloquea capturas y el modo local desactiva las consultas automáticas en red.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-header" style="margin-block-start: 3rem;">
+        <h2>Guías prácticas para el uso diario</h2>
+        <p>Descubre cómo te protege cada comprobación en la vida cotidiana.</p>
+      </div>
+      <div class="topic-grid">
+        <article class="topic-card">
+          <span class="topic-card-tag">Seguridad de enlaces</span>
+          <h3>Guía contra el Quishing</h3>
+          <p>Cómo detectar pegatinas QR falsas, enlaces acortados y dominios engañosos antes de conectar.</p>
+          <a href="quishing.html">Leer guía de Quishing &rarr;</a>
+        </article>
+        <article class="topic-card">
+          <span class="topic-card-tag">Supermercado y farmacia</span>
+          <h3>Alérgenos y retiradas</h3>
+          <p>Configura tus 14 alérgenos UE una vez y consulta retiradas oficiales de 7 autoridades.</p>
+          <a href="allergen.html">Ver alérgenos y retiradas &rarr;</a>
+        </article>
+        <article class="topic-card">
+          <span class="topic-card-tag">Pagos seguros</span>
+          <h3>Facturas QR y GiroCode</h3>
+          <p>Revisa SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, PIX y UPI sin conexión con validación IBAN.</p>
+          <a href="invoice.html">Ver protección de facturas &rarr;</a>
+        </article>
+        <article class="topic-card">
+          <span class="topic-card-tag">Documentos sin conexión</span>
+          <h3>Escáner PDF A4 sin conexión</h3>
+          <p>Convierte páginas en papel en PDF A4 con búsqueda en tu teléfono — incluso sin Google Play Services.</p>
+          <a href="pdf-scanner.html">Ver escáner PDF sin conexión &rarr;</a>
+        </article>
+      </div>
+
+      <div class="cta-banner">
+        <div class="cta-banner-content">
+          <h2>Escanea con tranquilidad cada día</h2>
+          <p>Gratis en Google Play, sin anuncios, sin cuentas y con vista previa clara antes de abrir nada.</p>
+        </div>
+        <div class="cta-banner-actions">
+          <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
+            <span>Disponible en Google Play &rarr;</span>
+          </a>
+          <a href="https://ko-fi.com/steee001" class="btn-secondary" target="_blank" rel="noopener">
+            <span>Apoyar en Ko-fi</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Secure QR Scanner. Gratis, privado y sin anuncios.</p>
+    <div class="footer-links">
+      <a href="index.html">Resumen</a>
+      <a href="allergen.html">Alérgenos</a>
+      <a href="invoice.html">Facturas</a>
+      <a href="pdf-scanner.html">Escáner PDF</a>
+      <a href="quishing.html">Quishing</a>
+      <a href="../privacy.html">Privacidad</a>
+      <a href="feedback.html">Comentarios</a>
+      <a href="https://github.com/Steee001/secure-qr-scanner-website/security/advisories/new" target="_blank" rel="noopener">Avisos de seguridad</a>
+    </div>
+    <div class="footer-langs" aria-label="Elegir idioma">
+      <a href="../" hreflang="en" lang="en">English</a>
+      <a href="../de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="../es/" hreflang="es" lang="es" aria-current="true">Español</a>
+      <a href="../fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="../pt-br/" hreflang="pt-BR" lang="pt-BR">Português (BR)</a>
+      <a href="../it/" hreflang="it" lang="it">Italiano</a>
+    </div>
+    <p class="footer-credit">Crédito de foto: «SaniSale.com Quick Response code, Groningen (2019) 01» de Donald Trung Quoc Don, CC BY-SA 4.0 vía Wikimedia Commons.</p>
+  </footer>
+</body>
+</html>

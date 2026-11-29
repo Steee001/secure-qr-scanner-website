@@ -4,102 +4,136 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>What is Quishing? How to Spot QR Code Scams | Secure QR Scanner</title>
-  <meta name="description" content="Learn what quishing (QR code phishing) is, how scammers use fake stickers on parking meters, restaurants, and parcel deliveries, and how to protect yourself without tracking.">
+  <meta name="description" content="Learn what quishing (QR code phishing) is, how scammers use fake stickers on parking meters, restaurants, and parcel slips, and how to protect yourself.">
   <link rel="canonical" href="https://steee001.github.io/secure-qr-scanner-website/quishing.html">
+  <link rel="alternate" hreflang="en" href="https://steee001.github.io/secure-qr-scanner-website/quishing.html">
+  <link rel="alternate" hreflang="de" href="https://steee001.github.io/secure-qr-scanner-website/de/quishing.html">
+  <link rel="alternate" hreflang="es" href="https://steee001.github.io/secure-qr-scanner-website/es/quishing.html">
+  <link rel="alternate" hreflang="fr" href="https://steee001.github.io/secure-qr-scanner-website/fr/quishing.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://steee001.github.io/secure-qr-scanner-website/pt-br/quishing.html">
+  <link rel="alternate" hreflang="it" href="https://steee001.github.io/secure-qr-scanner-website/it/quishing.html">
+  <link rel="alternate" hreflang="x-default" href="https://steee001.github.io/secure-qr-scanner-website/quishing.html">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Secure QR Scanner">
   <meta property="og:title" content="What is Quishing? How to Spot QR Code Scams | Secure QR Scanner">
   <meta property="og:description" content="Understand QR phishing overlays, hidden shortlink redirects, and offline domain inspection before opening a link.">
   <meta property="og:url" content="https://steee001.github.io/secure-qr-scanner-website/quishing.html">
   <meta property="og:image" content="https://steee001.github.io/secure-qr-scanner-website/preview.png">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="de_DE">
+  <meta property="og:locale:alternate" content="es_ES">
+  <meta property="og:locale:alternate" content="fr_FR">
+  <meta property="og:locale:alternate" content="pt_BR">
+  <meta property="og:locale:alternate" content="it_IT">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="styles.css">
+  <script src="nav.js" defer></script>
   <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "SoftwareApplication",
-      "name": "Secure QR Scanner",
-      "operatingSystem": "Android 7.0+",
-      "applicationCategory": "SecurityApplication",
-      "isAccessibleForFree": true,
-      "offers": {
+{
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Secure QR Scanner",
+    "softwareVersion": "4.5.0",
+    "inLanguage": "en",
+    "operatingSystem": "Android 7.0+",
+    "applicationCategory": "SecurityApplication",
+    "isAccessibleForFree": true,
+    "offers": {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "EUR"
-      },
-      "url": "https://steee001.github.io/secure-qr-scanner-website/quishing.html",
-      "downloadUrl": "https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner"
-    }
+    },
+    "url": "https://steee001.github.io/secure-qr-scanner-website/quishing.html",
+    "downloadUrl": "https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner",
+    "image": "https://steee001.github.io/secure-qr-scanner-website/preview.png",
+    "description": "Learn what quishing (QR code phishing) is, how scammers use fake stickers on parking meters, restaurants, and parcel slips, and how to protect yourself."
+}
   </script>
 </head>
 <body>
-  <header>
+  <header class="site-header">
     <a href="#main-content" class="skip-link visually-hidden">Skip to main content</a>
     <div class="nav-container">
       <a href="index.html" class="logo">
         <img src="icon.png" alt="" width="36" height="36">
         <span>Secure QR Scanner</span>
       </a>
-      <nav aria-label="Primary">
-        <ul>
-          <li><a href="index.html">Features</a></li>
+      <div class="header-controls">
+        <nav class="site-nav" aria-label="Primary">
+          <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+            <span>Menu</span>
+          </button>
+          <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a href="index.html">Overview</a></li>
           <li><a href="allergen.html">Allergens</a></li>
           <li><a href="invoice.html">Invoices</a></li>
           <li><a href="pdf-scanner.html">PDF Scan</a></li>
           <li><a href="quishing.html" aria-current="page">Quishing</a></li>
           <li><a href="privacy.html">Privacy</a></li>
           <li><a href="feedback.html">Feedback</a></li>
-          <li><a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="nav-cta" target="_blank" rel="noopener">Get App &rarr;</a></li>
-        </ul>
-      </nav>
+            <li><a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="nav-cta" target="_blank" rel="noopener">Get App &rarr;</a></li>
+          </ul>
+        </nav>
+        <div class="lang-switcher">
+          <button class="lang-button" type="button" popovertarget="lang-menu" popovertargetaction="toggle" aria-controls="lang-menu" aria-expanded="false" aria-label="Choose language">
+            <span>EN</span>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+          </button>
+          <ul id="lang-menu" class="lang-menu" popover="auto" aria-label="Language">
+            <li><a href="quishing.html" hreflang="en" lang="en" aria-current="true"><span>English</span><span class="lang-code">EN</span></a></li>
+            <li><a href="de/quishing.html" hreflang="de" lang="de"><span>Deutsch</span><span class="lang-code">DE</span></a></li>
+            <li><a href="es/quishing.html" hreflang="es" lang="es"><span>Español</span><span class="lang-code">ES</span></a></li>
+            <li><a href="fr/quishing.html" hreflang="fr" lang="fr"><span>Français</span><span class="lang-code">FR</span></a></li>
+            <li><a href="pt-br/quishing.html" hreflang="pt-BR" lang="pt-BR"><span>Português (BR)</span><span class="lang-code">PT-BR</span></a></li>
+            <li><a href="it/quishing.html" hreflang="it" lang="it"><span>Italiano</span><span class="lang-code">IT</span></a></li>
+          </ul>
+        </div>
+      </div>
     </div>
   </header>
 
   <main id="main-content" tabindex="-1" class="prose">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
       <ol>
-        <li><a href="index.html">Features</a></li>
+        <li><a href="index.html">Overview</a></li>
         <li aria-current="page">Quishing Guide</li>
       </ol>
     </nav>
     <h1>What is Quishing? (QR Phishing Guide)</h1>
-    <p>
-      <strong>Quishing</strong> (a combination of "QR code" and "phishing") is a social engineering attack where fraudsters replace legitimate QR codes with deceptive ones designed to steal passwords, credentials, or payment details.
-    </p>
+    <p><strong>Quishing</strong> (QR code phishing) is a scam where attackers replace genuine QR codes with fake ones designed to steal logins, card numbers, or payment transfers.</p>
 
     <h2>Common Quishing Scenarios</h2>
     <ul>
-      <li><strong>Parking meters & EV charging stations:</strong> Criminals paste physical sticker overlays over legitimate payment QR codes, redirecting drivers to cloned payment pages.</li>
-      <li><strong>Fake package delivery notices & SMS:</strong> Letters or text messages claiming a missed delivery with a QR code or short link that requests payment of fake customs fees.</li>
-      <li><strong>Restaurant table menus:</strong> Fraudulent stickers placed over tabletop codes that prompt diners to enter credit card numbers or download malicious APK files.</li>
-      <li><strong>Utility bills & invoices:</strong> Bogus invoices sent by mail or email containing QR codes leading to unauthorized bank transfer requests.</li>
+      <li><strong>Parking meters &amp; EV chargers:</strong> Fake physical stickers pasted over real payment codes lead drivers to cloned checkout pages.</li>
+      <li><strong>Fake parcel delivery notices &amp; SMS:</strong> Messages claiming a missed delivery ask for fake customs or redelivery fees.</li>
+      <li><strong>Restaurant table menus:</strong> Tampered tabletop codes prompt visitors to enter card details or install harmful apps.</li>
+      <li><strong>Utility bills &amp; invoices:</strong> Manipulated bills replace bank or payment links with an attacker's account.</li>
     </ul>
 
     <h2>How Secure QR Scanner Protects You</h2>
-    <blockquote>
-      "Never trust a QR code blindly. Always verify where the destination address actually leads before entering any information."
-    </blockquote>
+    <blockquote>Never trust a QR code blindly. Always verify where the destination address actually leads before entering any information.</blockquote>
     <ul>
-      <li><strong>Unmasking Redirects:</strong> Scammers hide fake domains behind URL shorteners (bit.ly, t.co). Secure QR Scanner resolves the entire redirect chain first.</li>
-      <li><strong>Domain Highlight:</strong> Shows you the true primary domain (eTLD+1) so deceptive addresses like <code>parking-payment.com.fake-site.ru</code> stand out immediately.</li>
-      <li><strong>Threat Databases:</strong> Verifies every link against Google Safe Browsing and on-device hash databases even when offline.</li>
-      <li><strong>Offline Heuristics:</strong> Detects look-alike letters (punycode / homograph attacks) and embedded user credentials.</li>
+      <li><strong>Unmasking Redirects:</strong> Scammers hide fake sites behind shorteners like <code>bit.ly</code> or <code>t.co</code>. Secure QR Scanner resolves the full redirect chain first.</li>
+      <li><strong>Main Domain Highlight:</strong> Shows the true main domain clearly so tricks like <code>parking-payment.com.fake-site.example</code> stand out immediately.</li>
+      <li><strong>Threat Databases:</strong> Checks every link against Google Safe Browsing and locally cached hash databases.</li>
+      <li><strong>Offline Heuristics:</strong> Flags look-alike characters (punycode / homograph tricks) and suspicious login keywords right on your phone.</li>
     </ul>
 
-    <h2>Tips for Scanning Safely</h2>
+    <h2>Practical Habits for Safer Scanning</h2>
     <ol>
-      <li><strong>Check for stickers:</strong> Always inspect whether a QR code on a parking meter or public poster has a sticker pasted over the original surface.</li>
-      <li><strong>Review before clicking:</strong> Use a scanner that shows the full destination URL and waits for your confirmation instead of opening your browser automatically.</li>
-      <li><strong>Check SMS links:</strong> If you receive a suspicious text or chat link, use Android's Share feature to send it to <em>Check link</em> in Secure QR Scanner before opening it.</li>
+      <li><strong>Check for pasted stickers:</strong> Look briefly at parking meters or posters to see if a sticker was placed over the original print.</li>
+      <li><strong>Review before opening:</strong> Use a scanner that displays the destination domain and waits for your confirmation.</li>
+      <li><strong>Check chat &amp; SMS links:</strong> Share suspicious links from messaging apps to <em>Check link</em> in Secure QR Scanner before opening them in your browser.</li>
     </ol>
+
     <div class="cta-banner">
       <div class="cta-banner-content">
         <h2>Inspect every QR link before opening</h2>
-        <p>Free on Google Play. Unmasks redirect chains and checks domains offline and online without tracking.</p>
+        <p>Free on Google Play. Unmasks redirect chains and checks domains without tracking.</p>
       </div>
       <div class="cta-banner-actions">
-        <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-cyber" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M4.5 2.75 19.75 12 4.5 21.25V2.75Z"/></svg>
+        <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
           <span>Get it on Google Play &rarr;</span>
         </a>
         <a href="invoice.html" class="btn-secondary">Check QR Invoices &amp; GiroCode</a>
@@ -107,17 +141,25 @@
     </div>
   </main>
 
-  <footer>
-    <p>&copy; 2026 Secure QR Scanner. Free, private, and ad-free.</p>
+  <footer class="site-footer">
+    <p>© 2026 Secure QR Scanner. Free, private, and ad-free.</p>
     <div class="footer-links">
-      <a href="index.html">Features</a>
-      <a href="allergen.html">Allergens &amp; Recalls</a>
-      <a href="invoice.html">QR Invoices</a>
-      <a href="pdf-scanner.html">PDF Scanner</a>
-      <a href="quishing.html">Quishing Guide</a>
-      <a href="privacy.html">Privacy Policy</a>
+      <a href="index.html">Overview</a>
+      <a href="allergen.html">Allergens</a>
+      <a href="invoice.html">Invoices</a>
+      <a href="pdf-scanner.html">PDF Scan</a>
+      <a href="quishing.html">Quishing</a>
+      <a href="privacy.html">Privacy</a>
       <a href="feedback.html">Feedback</a>
       <a href="https://github.com/Steee001/secure-qr-scanner-website/security/advisories/new" target="_blank" rel="noopener">Security Advisories</a>
+    </div>
+    <div class="footer-langs" aria-label="Choose language">
+      <a href="quishing.html" hreflang="en" lang="en" aria-current="true">English</a>
+      <a href="de/quishing.html" hreflang="de" lang="de">Deutsch</a>
+      <a href="es/quishing.html" hreflang="es" lang="es">Español</a>
+      <a href="fr/quishing.html" hreflang="fr" lang="fr">Français</a>
+      <a href="pt-br/quishing.html" hreflang="pt-BR" lang="pt-BR">Português (BR)</a>
+      <a href="it/quishing.html" hreflang="it" lang="it">Italiano</a>
     </div>
   </footer>
 </body>

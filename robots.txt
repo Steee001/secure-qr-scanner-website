@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Allow: /.well-known/security.txt
+
+Sitemap: https://steee001.github.io/secure-qr-scanner-website/sitemap.xml
