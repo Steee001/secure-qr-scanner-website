@@ -20,7 +20,7 @@ function readAppVersion() {
     const match = content.match(/versionName\s*=\s*"([^"]+)"/);
     if (match) return match[1];
   }
-  return "4.5.0";
+  return "4.6.0";
 }
 
 function escapeHtml(value) {
