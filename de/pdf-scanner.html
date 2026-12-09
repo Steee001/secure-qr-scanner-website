@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Offline A4-PDF-Dokumentenscanner für Android | Secure QR Scanner</title>
-  <meta name="description" content="Mehrseitige Dokumente offline auf Android als durchsuchbare A4-PDFs scannen — mit lokaler OCR, ohne Wasserzeichen und mit CameraX-Fallback für GrapheneOS &amp; AOSP.">
+  <title>Offline-A4-PDF-Dokumentenscanner für Android | Secure QR Scanner</title>
+  <meta name="description" content="Mehrseitige Dokumente offline auf Android als durchsuchbare A4-PDFs scannen — mit Texterkennung auf dem Gerät, ohne Wasserzeichen und mit eigener Kamera-Aufnahme für GrapheneOS und Android ohne Google-Dienste.">
   <link rel="canonical" href="https://steee001.github.io/secure-qr-scanner-website/de/pdf-scanner.html">
   <link rel="alternate" hreflang="en" href="https://steee001.github.io/secure-qr-scanner-website/pdf-scanner.html">
   <link rel="alternate" hreflang="de" href="https://steee001.github.io/secure-qr-scanner-website/de/pdf-scanner.html">
@@ -15,8 +15,8 @@
   <link rel="alternate" hreflang="x-default" href="https://steee001.github.io/secure-qr-scanner-website/pdf-scanner.html">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Secure QR Scanner">
-  <meta property="og:title" content="Offline A4-PDF-Dokumentenscanner für Android | Secure QR Scanner">
-  <meta property="og:description" content="Erstellt durchsuchbare A4-PDFs direkt auf dem Smartphone mit lokaler OCR, SAF-Ordnerexport und Unterstützung für Geräte ohne Google Play Services.">
+  <meta property="og:title" content="Offline-A4-PDF-Dokumentenscanner für Android | Secure QR Scanner">
+  <meta property="og:description" content="Erstellt durchsuchbare A4-PDFs direkt auf dem Smartphone mit Texterkennung auf dem Gerät, freier Ordnerwahl und Unterstützung für Geräte ohne Google Play Services.">
   <meta property="og:url" content="https://steee001.github.io/secure-qr-scanner-website/de/pdf-scanner.html">
   <meta property="og:image" content="https://steee001.github.io/secure-qr-scanner-website/preview.png">
   <meta property="og:locale" content="de_DE">
@@ -46,7 +46,7 @@
     "url": "https://steee001.github.io/secure-qr-scanner-website/de/pdf-scanner.html",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner",
     "image": "https://steee001.github.io/secure-qr-scanner-website/preview.png",
-    "description": "Mehrseitige Dokumente offline auf Android als durchsuchbare A4-PDFs scannen — mit lokaler OCR, ohne Wasserzeichen und mit CameraX-Fallback für GrapheneOS & AOSP."
+    "description": "Mehrseitige Dokumente offline auf Android als durchsuchbare A4-PDFs scannen — mit Texterkennung auf dem Gerät, ohne Wasserzeichen und mit eigener Kamera-Aufnahme für GrapheneOS und Android ohne Google-Dienste."
 }
   </script>
 </head>
@@ -114,45 +114,45 @@
 
     <h2>Für private Verträge, Rechnungen und Belege gemacht</h2>
     <ul>
-      <li><strong>Durchsuchbarer A4-PDF-Export:</strong> Mehrseitige Scans werden sauber auf A4 skaliert und erhalten lokal eine unsichtbare OCR-Textebene zum Suchen und Kopieren.</li>
+      <li><strong>Durchsuchbarer A4-PDF-Export:</strong> Mehrseitige Scans werden sauber auf A4 skaliert und erhalten lokal eine unsichtbare Textebene (OCR) zum Suchen und Kopieren.</li>
       <li><strong>Sortieren, drehen &amp; prüfen:</strong> Weitere Seiten ergänzen, einzeln um 90&deg; drehen, Reihenfolge ändern oder Aufnahmen verwerfen.</li>
-      <li><strong>Freie Ordnerwahl per Android SAF:</strong> Speichern Sie das fertige PDF direkt in Downloads, Nextcloud, Syncthing oder auf der SD-Karte — ganz ohne pauschalen Speicherzugriff.</li>
-      <li><strong>Widget &amp; App-Shortcut:</strong> Mit einem Tipp vom 4&times;1-Widget oder App-Symbol direkt im Dokumenten-Modus starten.</li>
-      <li><strong>Text-Schnappschuss-Modus:</strong> Nur eine Seriennummer, ein Absatz oder ein WLAN-Text auf Papier? Einzelbild offline erfassen (Latein &amp; Devanagari integriert) und enthaltene Links sicher prüfen.</li>
+      <li><strong>Freie Ordnerwahl per Android-Dateidialog:</strong> Speichere das fertige PDF direkt in Downloads, Nextcloud, Syncthing oder auf der SD-Karte — ganz ohne pauschalen Speicherzugriff.</li>
+      <li><strong>Widget &amp; App-Verknüpfung:</strong> Mit einem Tipp vom 4&times;1-Startbildschirm-Widget oder App-Symbol direkt im Dokumenten-Modus starten.</li>
+      <li><strong>Text-Schnappschuss-Modus:</strong> Nur eine Seriennummer, ein Absatz oder ein WLAN-Passwort auf Papier? Einzelbild offline erfassen (lateinische Schrift &amp; Devanagari integriert) und enthaltene Links sicher prüfen.</li>
     </ul>
 
-    <h2>Läuft überall: Standard-Android und GMS-freie Geräte</h2>
+    <h2>Läuft überall: Standard-Android und Geräte ohne Google-Dienste</h2>
     <div class="data-table-wrap">
       <table class="data-table">
-        <caption>Automatische Wahl der Dokumenten-Aufnahme</caption>
+        <caption>Wie sich die Dokumentenaufnahme deinem Gerät anpasst</caption>
         <thead>
           <tr>
-            <th scope="col">Geräte-Umgebung</th>
-            <th scope="col">Aufnahme-Engine</th>
+            <th scope="col">Gerät &amp; Modus</th>
+            <th scope="col">Aufnahmeverfahren</th>
             <th scope="col">Datenschutz &amp; Offline-Garantie</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <th scope="row">Standard-Android (Google Play Services, Normalmodus)</th>
-            <td>Gebündelter ML Kit Document Scanner mit Randzuschnitt &amp; Filtern</td>
-            <td>Seiten bleiben lokal im privaten App-Speicher bis zum Export; 0 Cloud-OCR</td>
+            <td>Intelligenter Dokumentenscanner mit Randzuschnitt &amp; Filtern</td>
+            <td>Seiten bleiben bis zum Export im privaten App-Speicher; kein Cloud-Upload</td>
           </tr>
           <tr>
-            <th scope="row">GrapheneOS, CalyxOS, AOSP, Low-RAM oder Lokal-Modus</th>
-            <td>Integrierte CameraX-Dokumentenaufnahme mit A4-Kontrast &amp; 90°-Drehung</td>
-            <td>Keine Play Services nötig; 0 ausgehende Netzanfragen</td>
+            <th scope="row">GrapheneOS, CalyxOS, Android ohne Google-Dienste, ältere Geräte oder Lokal-Modus</th>
+            <td>Integrierte Kamera-Aufnahme mit A4-Kontrast &amp; 90°-Drehung</td>
+            <td>Keine Google Play Services nötig; keine ausgehenden Netzanfragen</td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <div class="callout-box"><strong>Saubere Dateien ohne Zwangswerbung:</strong> Temporäre Seitenbilder bleiben im privaten App-Speicher und werden nach dem Export sauber gelöscht.</div>
+    <div class="callout-box"><strong>Saubere Dateien ohne Zwangswerbung:</strong> Temporäre Seitenbilder bleiben im privaten App-Speicher und werden nach dem Export automatisch gelöscht.</div>
 
     <div class="cta-banner">
       <div class="cta-banner-content">
         <h2>Eine App für QR-Schutz und Papier-PDFs</h2>
-        <p>Kostenlos bei Google Play. Offline-OCR, ohne Tracker, ohne Wasserzeichen.</p>
+        <p>Kostenlos bei Google Play. Offline-Texterkennung, ohne Tracker, ohne Wasserzeichen.</p>
       </div>
       <div class="cta-banner-actions">
         <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">

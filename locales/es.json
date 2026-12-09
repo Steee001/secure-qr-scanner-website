@@ -32,9 +32,9 @@
     "photoCredit": "Crédito de foto: «SaniSale.com Quick Response code, Groningen (2019) 01» de Donald Trung Quoc Don, CC BY-SA 4.0 vía Wikimedia Commons."
   },
   "index": {
-    "title": "Secure QR Scanner | Comprueba códigos QR, códigos de barras y enlaces antes de abrir",
+    "title": "Secure QR Scanner | Comprueba códigos QR, códigos de barras y enlaces antes de abrirlos",
     "description": "Escáner Android gratuito para códigos QR y de barras que revisa cada enlace antes de abrirlo, detecta alérgenos alimentarios y retiradas oficiales, verifica facturas QR y crea PDF A4 con búsqueda sin anuncios.",
-    "ogTitle": "Secure QR Scanner | Comprueba códigos QR, códigos de barras y enlaces antes de abrir",
+    "ogTitle": "Secure QR Scanner | Comprueba códigos QR, códigos de barras y enlaces antes de abrirlos",
     "ogDescription": "Descubre a dónde llevan los enlaces acortados, revisa alérgenos y retiradas de productos, verifica facturas QR y escanea PDF A4 sin conexión.",
     "heroBadge": "Privado en tu móvil · Sin anuncios",
     "heroTitle": "Comprueba códigos QR y de barras antes de abrirlos",
@@ -71,7 +71,7 @@
         "status": "Marcado con claridad",
         "statusType": "danger",
         "title": "Dominio principal destacado",
-        "body": "El dominio principal real se destaca junto con Safe Browsing y comprobaciones locales para que decidas con tranquilidad.",
+        "body": "El dominio principal real se destaca junto con Safe Browsing y comprobaciones locales contra fraudes para que decidas con tranquilidad.",
         "codeHtml": "<code>Dominio principal: <span class=\"domain-highlight\">portal-falso.example</span></code>"
       }
     ],
@@ -85,11 +85,11 @@
     "capabilities": [
       {
         "title": "Protección contra Quishing y Phishing",
-        "body": "Resuelve enlaces acortados, destaca el dominio principal real y aplica Safe Browsing junto con análisis local de suplantación."
+        "body": "Resuelve enlaces acortados, destaca el dominio principal real y combina Safe Browsing con comprobaciones locales frente a letras engañosas y desvíos ocultos."
       },
       {
         "title": "Revisa enlaces desde cualquier app",
-        "body": "¿Recibiste un enlace sospechoso por SMS o WhatsApp? Compártelo con «Comprobar enlace» o entra desde el widget Material You y ajustes rápidos."
+        "body": "¿Recibiste un enlace sospechoso por SMS o WhatsApp? Compártelo con «Comprobar enlace» o entra desde el widget de pantalla de inicio y el acceso de ajustes rápidos."
       },
       {
         "title": "Revisión de Wi-Fi, contactos y calendario",
@@ -97,15 +97,15 @@
       },
       {
         "title": "Códigos de barras, alérgenos y retiradas",
-        "body": "Consulta Nutri-Score, tu perfil de 14 alérgenos, caducidad GS1, libros/música por ISBN y alertas oficiales de EU Safety Gate, RASFF, lebensmittelwarnung.de, openFDA, CPSC, RappelConso y UK FSA."
+        "body": "Consulta Nutri-Score, tu perfil de 14 alérgenos, caducidad GS1, libros y música por ISBN y alertas oficiales de EU Safety Gate, RASFF, lebensmittelwarnung.de, openFDA, CPSC, RappelConso y UK FSA."
       },
       {
         "title": "Facturas QR y PDF A4 con búsqueda",
-        "body": "Verifica pagos SEPA GiroCode, Swiss QR-Bill, PagoPA, PIX, UPI y SPAYD sin conexión, escanea varias páginas a PDF A4 con OCR local e imprime tarjetas QR en A4."
+        "body": "Verifica pagos SEPA GiroCode, Swiss QR-Bill, PagoPA, Pix, UPI y SPAYD sin conexión, escanea varias páginas a PDF A4 con reconocimiento de texto local e imprime tarjetas QR en A4."
       },
       {
         "title": "Historial cifrado en el dispositivo",
-        "body": "Tu historial se cifra localmente con AES-256-GCM y Android Keystore. El modo privacidad bloquea capturas y el modo local desactiva las consultas automáticas en red."
+        "body": "Tu historial se guarda cifrado de forma segura en tu teléfono, nunca en la nube. El modo de privacidad bloquea las capturas de pantalla y el modo de comprobación local desactiva las consultas automáticas a internet."
       }
     ],
     "guidesHeading": "Guías prácticas para el uso diario",
@@ -128,7 +128,7 @@
       {
         "tag": "Pagos seguros",
         "title": "Facturas QR y GiroCode",
-        "body": "Revisa SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, PIX y UPI sin conexión con validación IBAN.",
+        "body": "Revisa SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix y UPI sin conexión con validación IBAN.",
         "linkLabel": "Ver protección de facturas",
         "href": "invoice.html"
       },
@@ -149,109 +149,109 @@
       },
       {
         "q": "¿Funciona la app sin conexión?",
-        "a": "Sí. La lectura QR, revisión de Wi-Fi y pagos, PDF A4 con OCR, heurísticas locales y el modo local opcional funcionan sin internet."
+        "a": "Sí. La lectura QR, revisión de Wi-Fi y pagos, PDF A4 con reconocimiento de texto, detección local de fraudes y el modo de comprobación local opcional funcionan sin internet."
       },
       {
         "q": "¿Tiene publicidad o seguimiento?",
-        "a": "No. No incluye anuncios, rastreadores analíticos ni cuentas. El historial se cifra localmente con Android Keystore."
+        "a": "No. No incluye anuncios, rastreadores analíticos ni cuentas. Tu historial se cifra localmente en tu dispositivo."
       }
     ]
   },
   "allergen": {
     "title": "Escáner de alérgenos y retiradas de productos para Android | Secure QR Scanner",
-    "description": "Escáner Android sin anuncios para los 14 alérgenos UE, Nutri-Score, fechas GS1, códigos NDC y retiradas oficiales de productos sin rastreo.",
+    "description": "Escáner Android sin anuncios para los 14 alérgenos UE, Nutri-Score, fechas GS1, códigos de medicamentos (FDA NDC) y retiradas oficiales de productos sin rastreo.",
     "ogTitle": "Escáner de alérgenos y retiradas de productos para Android | Secure QR Scanner",
     "ogDescription": "Configura tu perfil de 14 alérgenos UE en el dispositivo, escanea códigos del supermercado y consulta alertas oficiales de 7 autoridades.",
     "breadcrumb": "Alérgenos y retiradas",
     "kicker": "Supermercado y farmacia",
     "h1": "Escáner de alérgenos y retiradas sin anuncios ni cuentas",
-    "lead": "Configura tu guardia personal de 14 alérgenos UE una sola vez en tu teléfono. Escanea productos en el supermercado para ver alérgenos, Nutri-Score, caducidad GS1 y retiradas oficiales al instante.",
+    "lead": "Configura tu alerta personal de 14 alérgenos UE una sola vez en tu teléfono. Escanea productos en el supermercado o varios seguidos para ver alérgenos, Nutri-Score, caducidad GS1 y retiradas oficiales al instante.",
     "secondaryCta": "Leer política de privacidad",
-    "sec1Heading": "Guardia personal de 14 alérgenos en cada producto",
-    "sec1Body": "No necesitas cuenta ni perfil en la nube para revisar ingredientes al comprar. Tu selección se guarda cifrada en el Android Keystore del dispositivo.",
+    "sec1Heading": "Alerta personal de 14 alérgenos en cada producto",
+    "sec1Body": "No necesitas cuenta ni perfil en la nube para revisar ingredientes al comprar. Tu selección se guarda cifrada de forma segura en tu dispositivo.",
     "sec1Bullets": [
-      "<strong>Configuración previa:</strong> Elige cualquiera de los 14 alérgenos regulados de la UE en Ajustes o directamente desde cualquier tarjeta de producto.",
-      "<strong>Escaneo por lotes en compras:</strong> Escanea varios artículos seguidos; cada elemento destaca al momento alérgenos coincidentes y Nutri-Score.",
-      "<strong>Bases abiertas de productos:</strong> En modo normal consulta Open Food Facts, Open Beauty Facts, Open Products Facts y Open Pet Food Facts en paralelo (con respaldo de MusicBrainz, UPCItemDB, Open Library, DNB y K10plus).",
-      "<strong>Farmacia y GS1 DataMatrix:</strong> Lectura sin conexión de GTIN, fecha de caducidad, lote y códigos farmacéuticos US FDA NDC."
+      "<strong>Configuración previa:</strong> Elige cualquiera de los 14 alérgenos regulados de la UE (gluten, cacahuetes, leche, frutos de cáscara, soja, huevo y más) en Ajustes o directamente desde cualquier tarjeta de producto.",
+      "<strong>Escaneo continuo en el supermercado:</strong> Escanea varios artículos seguidos; cada elemento destaca al momento alérgenos coincidentes y Nutri-Score.",
+      "<strong>Bases abiertas de productos:</strong> En modo normal consulta Open Food Facts, Open Beauty Facts, Open Products Facts y Open Pet Food Facts en paralelo (con MusicBrainz, UPCItemDB, Open Library, DNB y K10plus como fuentes adicionales).",
+      "<strong>Farmacia y códigos 2D GS1:</strong> Lectura sin conexión del número de producto (GTIN), fecha de caducidad, lote y códigos de medicamentos US FDA (NDC)."
     ],
     "sec2Heading": "Coincidencia de retiradas en 3 niveles en 7 fuentes oficiales",
-    "sec2Body": "Las búsquedas genéricas generan falsas alarmas. Secure QR Scanner combina idioma y prefijos GS1 con un motor de 3 niveles en <strong>EU Safety Gate</strong>, <strong>EU RASFF</strong>, <strong>lebensmittelwarnung.de</strong>, <strong>openFDA</strong>, <strong>US CPSC</strong>, <strong>RappelConso</strong> y <strong>UK FSA</strong>.",
+    "sec2Body": "Las búsquedas genéricas generan falsas alarmas. Secure QR Scanner combina tu idioma y el prefijo de país del código de barras con un motor de 3 niveles en <strong>EU Safety Gate</strong>, <strong>EU RASFF</strong>, <strong>lebensmittelwarnung.de</strong>, <strong>openFDA</strong>, <strong>US CPSC</strong>, <strong>RappelConso</strong> y <strong>UK FSA</strong>.",
     "tableCaption": "Cómo los niveles de confianza evitan falsos positivos",
     "tableHeaders": ["Nivel de confianza", "Criterio de coincidencia", "Comportamiento en la app"],
     "tableRows": [
-      ["Identificador exacto", "Coincidencia exacta de GTIN, EAN, UPC, PZN o NDC (obligatorio en EU RASFF)", "Alerta roja visible con motivo oficial de retirada"],
-      ["Marca + Producto", "Marca normalizada y al menos dos términos específicos del producto", "Aviso ámbar recomendando revisar el lote"],
-      ["Término genérico", "Palabra genérica aislada sin marca ni código", "Se oculta automáticamente para evitar ruido"]
+      ["Código exacto", "Coincidencia exacta del número de producto o medicamento (GTIN, EAN, UPC, PZN o NDC; obligatorio en EU RASFF)", "Alerta roja visible con motivo oficial de retirada"],
+      ["Marca + Producto", "Marca coincidente y al menos dos términos específicos del producto", "Aviso ámbar recomendando revisar el lote"],
+      ["Término genérico", "Palabra genérica aislada sin marca ni código", "Se oculta automáticamente para evitar falsas alarmas"]
     ],
-    "callout": "<strong>Compatible con Modo Local:</strong> Formatos de códigos, fechas GS1 e historial siguen disponibles sin internet. En Modo Local se bloquean las consultas externas.",
+    "callout": "<strong>Compatible con el modo de comprobación local:</strong> Formatos de códigos, fechas GS1 e historial siguen disponibles sin internet. En modo local se bloquean las consultas externas.",
     "ctaHeading": "Compra con mayor claridad",
     "ctaBody": "Gratis en Google Play sin rastreadores, sin anuncios y con fuentes oficiales de retirada.",
     "ctaSecondary": "Volver al resumen"
   },
   "invoice": {
     "title": "Verificar facturas QR, GiroCode y Swiss QR-Bill | Secure QR Scanner",
-    "description": "Revisa pagos QR SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, PIX y UPI sin conexión con validación IBAN y contraste OCR del recibo impreso.",
+    "description": "Revisa pagos QR SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix y UPI sin conexión con validación IBAN y comparación con el texto impreso de la factura.",
     "ogTitle": "Verificar facturas QR, GiroCode y Swiss QR-Bill | Secure QR Scanner",
     "ogDescription": "Visualiza beneficiario, dígito de control IBAN e importe sin conexión y compáralo con el texto impreso de la factura.",
     "breadcrumb": "Facturas QR y protección de pagos",
     "kicker": "Fraude en facturas y pagos",
     "h1": "Revisa GiroCode, QR-Bill y códigos de pago sin conexión antes de pagar",
-    "lead": "Los atacantes sustituyen pegatinas QR en facturas u ocultan enlaces de pago falsos. Secure QR Scanner analiza estándares de pago localmente, comprueba el IBAN y compara el texto impreso con el QR.",
+    "lead": "Los atacantes sustituyen pegatinas QR en facturas u ocultan enlaces de pago falsos. Secure QR Scanner analiza estándares de pago en tu dispositivo, comprueba los dígitos del IBAN y compara el texto impreso con los datos del código QR.",
     "secondaryCta": "Saber más sobre Quishing",
     "sec1Heading": "Detecta facturas manipuladas antes de abrir tu banco",
-    "sec1Body": "Cada código de pago se detiene en una vista previa estructurada sin conexión:",
+    "sec1Body": "Cada código de pago se detiene en una vista previa clara y sin conexión:",
     "sec1Bullets": [
       "<strong>Desglose claro:</strong> Muestra nombre del beneficiario, cuenta / IBAN, moneda, importe y concepto en texto legible.",
-      "<strong>Validación IBAN y dígitos de control:</strong> Verifica el cálculo mod-97 del IBAN y los dígitos de Boleto localmente antes de copiar datos.",
-      "<strong>Contraste óptico OCR de factura:</strong> Compara el código QR en papel o pantalla con el texto impreso cercano para detectar cambios de IBAN o importe.",
-      "<strong>Separación de enlaces falsos:</strong> Si la factura oculta una URL web en lugar de un formato de pago válido, se analizan redirecciones y phishing."
+      "<strong>Validación IBAN y dígitos de control:</strong> Verifica los dígitos de control del IBAN y de los Boletos brasileños en tu dispositivo antes de copiar los datos.",
+      "<strong>Comparación con el texto impreso:</strong> Compara el código QR en papel o pantalla con el texto impreso cercano para detectar cambios de IBAN o importe.",
+      "<strong>Separación de enlaces falsos:</strong> Si la factura oculta una dirección web en lugar de un formato de pago válido, se analizan redirecciones y phishing."
     ],
     "sec2Heading": "Estándares globales de pago compatibles",
-    "tableCaption": "Inspectores de pago QR sin conexión incluidos",
-    "tableHeaders": ["Estándar / Región", "Formato", "Comprobaciones sin conexión"],
+    "tableCaption": "Comprobaciones de pago QR sin conexión incluidas",
+    "tableHeaders": ["Estándar / Región", "Formato del código", "Comprobaciones sin conexión"],
     "tableRows": [
-      ["SEPA GiroCode (UE / DACH)", "EPC QR (BCD 001/002)", "Dígito de control IBAN, BIC, beneficiario, importe EUR y referencia"],
-      ["Swiss QR-Bill (Suiza)", "Payload SPC 0200", "Suma QR-IBAN / IBAN, referencia SCOR / QRR, moneda CHF / EUR"],
-      ["PagoPA (Italia)", "QR / código PAGOPA|...", "ID fiscal del acreedor, código IUV e importe en céntimos"],
-      ["SPAYD (Chequia / Eslovaquia / PL)", "Cadena SPD*1.0*", "Validación IBAN / ACC, importe, moneda y símbolo variable"],
-      ["PIX y Boleto (Brasil)", "EMVCo / barras 44–47 dígitos", "CRC-16 EMVCo, clave Pix; validación FEBRABAN Boleto mod-10/11"],
-      ["APAC (UPI, SGQR, PromptPay, QRIS, VietQR)", "upi://pay y etiquetas EMVCo", "Verificación CRC-16, VPA / proxy ID, importe y moneda"]
+      ["SEPA GiroCode (UE / DACH)", "Código QR SEPA EPC", "Dígito de control IBAN, código bancario (BIC), beneficiario, importe EUR y referencia"],
+      ["Swiss QR-Bill (Suiza)", "Código Swiss QR-Bill", "Dígito de control QR-IBAN / IBAN, referencia (SCOR / QRR), moneda CHF / EUR"],
+      ["PagoPA (Italia)", "QR o código de barras PagoPA", "ID fiscal del acreedor, código de aviso (IUV) e importe exacto"],
+      ["SPAYD (Chequia / Eslovaquia / Polonia)", "QR de pago SPAYD", "Validación de cuenta / IBAN, importe, moneda y símbolos de referencia"],
+      ["Pix y Boleto (Brasil)", "QR Pix / código de barras Boleto de 44–47 dígitos", "Verificación de integridad del código y clave Pix; dígitos de control de Boleto"],
+      ["Asia-Pacífico (UPI, SGQR, PromptPay, QRIS, VietQR)", "Códigos QR UPI y regionales", "Verificación de integridad, identificador del beneficiario, importe y moneda"]
     ],
     "sec3Heading": "Genera tarjetas de pago y carteles A4 sin conexión",
-    "sec3Body": "Pequeños negocios, asociaciones y anfitriones pueden generar códigos SEPA EPC, Swiss QR-Bill, UPI, PIX (con CRC-16 válido) y SPAYD dentro de la app y exportarlos como tarjetas PNG o PDF A4 plegables.",
+    "sec3Body": "Pequeños negocios, asociaciones y anfitriones pueden generar códigos SEPA GiroCode, Swiss QR-Bill, UPI, Pix y SPAYD dentro de la app y exportarlos como tarjetas PNG etiquetadas o PDF A4 plegables para imprimir.",
     "ctaHeading": "Verifica tus facturas antes de transferir",
     "ctaBody": "Inspección 100 % sin conexión con validación IBAN, sin anuncios y sin rastreo.",
     "ctaSecondary": "Explorar escáner PDF sin conexión"
   },
   "pdf": {
     "title": "Escáner PDF A4 con búsqueda sin conexión para Android | Secure QR Scanner",
-    "description": "Escanea documentos de varias páginas a PDF A4 con búsqueda sin conexión en Android. OCR en el dispositivo, sin marcas de agua y con respaldo CameraX para GrapheneOS.",
+    "description": "Escanea documentos de varias páginas a PDF A4 con búsqueda sin conexión en Android. Reconocimiento de texto en el dispositivo, sin marcas de agua y con escaneo por cámara integrado para GrapheneOS y Android sin servicios de Google.",
     "ogTitle": "Escáner PDF A4 con búsqueda sin conexión para Android | Secure QR Scanner",
-    "ogDescription": "Crea PDF A4 con búsqueda directamente en tu móvil con OCR local, exportación SAF y soporte para Android sin servicios de Google.",
+    "ogDescription": "Crea PDF A4 con búsqueda directamente en tu móvil con reconocimiento de texto local, guardado en tus carpetas y soporte para Android sin servicios de Google.",
     "breadcrumb": "Escáner PDF sin conexión",
     "kicker": "Captura local de documentos y texto",
     "h1": "Escáner PDF A4 con búsqueda sin conexión — sin nube ni marcas de agua",
-    "lead": "Muchas apps PDF gratuitas suben recibos a servidores externos o añaden marcas de agua. Secure QR Scanner genera PDF A4 con búsqueda totalmente sin conexión y funciona también en Android sin Google.",
+    "lead": "Muchas apps PDF gratuitas suben recibos a servidores externos o añaden marcas de agua. Secure QR Scanner genera PDF A4 con búsqueda totalmente sin conexión y funciona también en Android sin servicios de Google.",
     "secondaryCta": "Cómo se protegen tus archivos",
     "sec1Heading": "Pensado para contratos, facturas y recibos privados",
     "sec1Bullets": [
-      "<strong>Exportación PDF A4 con búsqueda:</strong> Varias páginas se ajustan a tamaño A4 con una capa de texto OCR invisible creada en el dispositivo.",
+      "<strong>Exportación PDF A4 con búsqueda:</strong> Varias páginas se ajustan a tamaño A4 con una capa invisible de texto buscable (OCR) creada en tu dispositivo.",
       "<strong>Ordenar, girar y limpiar:</strong> Añade páginas, gira 90&deg;, reordena o descarta capturas antes de guardar.",
-      "<strong>Guarda donde quieras con Android SAF:</strong> Exporta directamente a Descargas, Nextcloud, Syncthing o tarjeta SD sin permisos amplios de almacenamiento.",
-      "<strong>Atajo y widget instantáneos:</strong> Abre el modo PDF con un toque desde el widget Material You 4&times;1 o el acceso directo del icono.",
-      "<strong>Captura rápida de texto:</strong> ¿Solo necesitas un número de serie o una línea Wi-Fi del papel? Captura un fotograma sin conexión (latino y devanagari incluidos) y revisa enlaces incluidos."
+      "<strong>Guarda donde quieras con el selector de archivos de Android:</strong> Exporta directamente a Descargas, Nextcloud, Syncthing o tarjeta SD sin permisos amplios de almacenamiento.",
+      "<strong>Atajo y widget instantáneos:</strong> Abre el modo PDF con un toque desde el widget de inicio 4&times;1 o el acceso directo del icono.",
+      "<strong>Captura rápida de texto:</strong> ¿Solo necesitas un número de serie o una contraseña Wi-Fi del papel? Captura un fotograma sin conexión (alfabeto latino y devanagari incluidos) y revisa los enlaces que contenga."
     ],
-    "sec2Heading": "Funciona en Android estándar y dispositivos sin GMS",
-    "tableCaption": "Selección automática del motor de captura",
-    "tableHeaders": ["Entorno del dispositivo", "Motor de captura", "Privacidad y garantía sin conexión"],
+    "sec2Heading": "Funciona en Android estándar y dispositivos sin servicios de Google",
+    "tableCaption": "Cómo se adapta el escaneo de documentos a tu dispositivo",
+    "tableHeaders": ["Entorno del dispositivo", "Método de escaneo", "Privacidad y garantía sin conexión"],
     "tableRows": [
-      ["Android estándar (Google Play Services, Modo normal)", "Escáner de documentos ML Kit integrado con recorte de bordes", "Las páginas permanecen en almacenamiento privado hasta exportar; 0 subida OCR"],
-      ["GrapheneOS, CalyxOS, AOSP, poca RAM o Modo Local", "Captura CameraX integrada con contraste A4 y giro de 90°", "No requiere Play Services; 0 peticiones de red salientes"]
+      ["Android estándar (Google Play Services, Modo normal)", "Escáner inteligente de documentos con recorte automático y filtros", "Las páginas permanecen en almacenamiento privado hasta exportar; sin subidas a la nube"],
+      ["GrapheneOS, CalyxOS, Android sin Google, teléfonos con poca memoria o Modo local", "Escaneo por cámara integrado con contraste A4 y giro de 90°", "No requiere Play Services; sin peticiones de red salientes"]
     ],
-    "callout": "<strong>Archivos limpios sin publicidad:</strong> Las imágenes temporales permanecen aisladas en la app y se eliminan tras exportar.",
-    "ctaHeading": "Una app para seguridad QR y PDFs en papel",
-    "ctaBody": "Gratis en Google Play. OCR sin conexión, sin rastreadores ni marcas de agua.",
+    "callout": "<strong>Archivos limpios sin publicidad:</strong> Las imágenes temporales permanecen aisladas en la app y se eliminan automáticamente tras exportar.",
+    "ctaHeading": "Una app para seguridad QR y documentos PDF en papel",
+    "ctaBody": "Gratis en Google Play. Reconocimiento de texto sin conexión, sin rastreadores ni marcas de agua.",
     "ctaSecondary": "Comprobar facturas QR y GiroCode"
   },
   "quishing": {
@@ -265,17 +265,17 @@
     "sec1Heading": "Escenarios habituales de Quishing",
     "sec1Bullets": [
       "<strong>Parquímetros y cargadores eléctricos:</strong> Pegatinas físicas falsas colocadas encima del código real redirigen a páginas de pago clonadas.",
-      "<strong>Avisos falsos de paquetería y SMS:</strong> Mensajes sobre entregas fallidas que piden tasas falsas mediante un QR o enlace acortado.",
-      "<strong>Cartas en restaurantes:</strong> Códigos manipulados en mesas que solicitan datos bancarios o descargas maliciosas.",
-      "<strong>Facturas y recibos:</strong> Documentos manipulados que cambian el enlace o cuenta de pago."
+      "<strong>Avisos falsos de paquetería y SMS:</strong> Mensajes sobre entregas fallidas que piden tasas falsas mediante un código QR o enlace acortado.",
+      "<strong>Cartas en restaurantes:</strong> Códigos manipulados en mesas que solicitan datos bancarios o descargas peligrosas.",
+      "<strong>Facturas y recibos:</strong> Documentos manipulados que cambian el enlace o la cuenta de pago."
     ],
     "sec2Heading": "Cómo te protege Secure QR Scanner",
     "quote": "Nunca confíes ciegamente en un código QR. Comprueba siempre a qué dominio real lleva antes de introducir datos.",
     "sec2Bullets": [
-      "<strong>Desenmascara redirecciones:</strong> Los estafadores ocultan webs falsas tras acortadores como <code>bit.ly</code> o <code>t.co</code>. Secure QR Scanner resuelve toda la cadena primero.",
+      "<strong>Desenmascara redirecciones:</strong> Los estafadores ocultan webs falsas tras acortadores como <code>bit.ly</code> o <code>t.co</code>. Secure QR Scanner sigue toda la cadena primero.",
       "<strong>Dominio principal destacado:</strong> Muestra claramente el dominio real para detectar trucos como <code>pago-parking.com.sitio-falso.example</code>.",
-      "<strong>Bases de amenazas:</strong> Comprueba enlaces frente a Google Safe Browsing y bases de datos locales.",
-      "<strong>Heurísticas sin conexión:</strong> Detecta caracteres engañosos (punycode / homógrafos) y señales de phishing directamente en tu teléfono."
+      "<strong>Bases de amenazas:</strong> Comprueba enlaces frente a Google Safe Browsing y listas de amenazas guardadas en tu teléfono.",
+      "<strong>Detección local de engaños:</strong> Identifica letras imitadoras (como alfabetos mezclados o acentos ocultos) y señales de phishing directamente en tu teléfono."
     ],
     "sec3Heading": "Tres hábitos sencillos al escanear",
     "sec3Steps": [
@@ -283,7 +283,7 @@
       "<strong>Lee antes de abrir:</strong> Usa un escáner que muestre primero el dominio real y espere tu confirmación.",
       "<strong>Comprueba enlaces de SMS y chat:</strong> Comparte enlaces sospechosos a <em>Comprobar enlace</em> en Secure QR Scanner antes de abrirlos."
     ],
-    "ctaHeading": "Inspecciona cada enlace QR antes de abrir",
+    "ctaHeading": "Inspecciona cada enlace QR antes de abrirlo",
     "ctaBody": "Gratis en Google Play. Resuelve redirecciones y revisa dominios sin rastreo.",
     "ctaSecondary": "Revisar facturas QR y GiroCode"
   },
@@ -302,7 +302,7 @@
         "id": "link-bug",
         "href": "https://github.com/Steee001/secure-qr-scanner-website/issues/new?template=01-bug-or-scan-issue.yml",
         "title": "Reportar un error o fallo de escaneo",
-        "body": "Código QR o de barras ilegible, problema en un formato de pago (UPI, PIX, GiroCode), cierre inesperado o comportamiento extraño.",
+        "body": "Código QR o de barras ilegible, problema en un formato de pago (UPI, Pix, GiroCode), cierre inesperado o comportamiento extraño.",
         "btnLabel": "Abrir formulario",
         "primary": true
       },
@@ -331,7 +331,7 @@
         "primary": false
       }
     ],
-    "privacyCallout": "<strong>Protección de privacidad:</strong> Secure QR Scanner nunca recopila tu historial. Como los reportes en GitHub son públicos, <strong>nunca incluyas contraseñas Wi-Fi, claves 2FA, datos bancarios ni enlaces privados con tokens</strong>. Para dominios, indica solo el nombre de dominio (ej. <code>example.com</code>).",
+    "privacyCallout": "<strong>Protección de privacidad:</strong> Secure QR Scanner nunca recopila tu historial. Como los reportes en GitHub son públicos, <strong>nunca incluyas contraseñas Wi-Fi, claves 2FA, datos bancarios ni enlaces privados con códigos de acceso</strong>. Para dominios, indica solo el nombre de dominio (p. ej., <code>example.com</code>).",
     "ctaHeading": "Valorar en Google Play",
     "ctaBody": "¿No tienes cuenta en GitHub? Una valoración honesta en Google Play ayuda a otras personas a encontrar un escáner seguro.",
     "ctaBtn": "Valorar en Google Play"

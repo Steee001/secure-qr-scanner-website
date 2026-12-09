@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Verify QR Invoices, GiroCode &amp; Swiss QR-Bill Safely | Secure QR Scanner</title>
-  <meta name="description" content="Inspect SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, PIX, and UPI payment QR codes offline with IBAN check-digit verification and printed invoice OCR cross-checking.">
+  <meta name="description" content="Inspect SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix, and UPI payment QR codes offline with IBAN check-digit verification and printed invoice text cross-checking.">
   <link rel="canonical" href="https://steee001.github.io/secure-qr-scanner-website/invoice.html">
   <link rel="alternate" hreflang="en" href="https://steee001.github.io/secure-qr-scanner-website/invoice.html">
   <link rel="alternate" hreflang="de" href="https://steee001.github.io/secure-qr-scanner-website/de/invoice.html">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Secure QR Scanner">
   <meta property="og:title" content="Verify QR Invoices, GiroCode &amp; Swiss QR-Bill Safely | Secure QR Scanner">
-  <meta property="og:description" content="Decode recipient, IBAN checksum, and amount offline, and cross-check printed invoice text before paying.">
+  <meta property="og:description" content="Check recipient, IBAN check digits, and amount offline, and cross-check printed invoice text before paying.">
   <meta property="og:url" content="https://steee001.github.io/secure-qr-scanner-website/invoice.html">
   <meta property="og:image" content="https://steee001.github.io/secure-qr-scanner-website/preview.png">
   <meta property="og:locale" content="en_US">
@@ -46,7 +46,7 @@
     "url": "https://steee001.github.io/secure-qr-scanner-website/invoice.html",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner",
     "image": "https://steee001.github.io/secure-qr-scanner-website/preview.png",
-    "description": "Inspect SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, PIX, and UPI payment QR codes offline with IBAN check-digit verification and printed invoice OCR cross-checking."
+    "description": "Inspect SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix, and UPI payment QR codes offline with IBAN check-digit verification and printed invoice text cross-checking."
 }
   </script>
 </head>
@@ -103,7 +103,7 @@
     <section class="topic-hero">
       <span class="topic-kicker">Invoice Quishing &amp; Payment Verification</span>
       <h1>Inspect GiroCode, QR-Bill &amp; Payment QR Codes Offline Before Paying</h1>
-      <p class="topic-lead">Attackers swap invoice QR stickers or hide fake checkout links inside bills. Secure QR Scanner parses regional payment standards locally on-device, checks IBAN math, and compares printed invoice text against the QR payload.</p>
+      <p class="topic-lead">Attackers swap invoice QR stickers or hide fake checkout links inside bills. Secure QR Scanner reads regional payment standards locally on your phone, checks IBAN check digits, and compares printed invoice text against the QR code data.</p>
       <div class="play-badge-row">
         <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
           <span>Get it on Google Play &rarr;</span>
@@ -113,62 +113,62 @@
     </section>
 
     <h2>Catch Tampered Bills Before Opening Any Banking App</h2>
-    <p>Every payment payload stops in a structured review card completely offline:</p>
+    <p>Every payment code stops in a clear review card completely offline:</p>
     <ul>
       <li><strong>Clear recipient &amp; amount breakdown:</strong> Displays payee name, account / IBAN, currency, transfer amount, and payment reference in plain text.</li>
-      <li><strong>IBAN &amp; check-digit verification:</strong> Validates international IBAN mod-97 checksums and Brazilian Boleto check digits locally before you copy details.</li>
-      <li><strong>Optical Invoice OCR Cross-Check:</strong> Compare the QR code on a paper bill directly against nearby printed text to spot IBAN or amount mismatches.</li>
-      <li><strong>Fake link separation:</strong> If an invoice hides a web link instead of a structured payment format, full redirect resolution and phishing checks run first.</li>
+      <li><strong>IBAN &amp; check-digit verification:</strong> Verifies international IBAN check digits and Brazilian Boleto numbers locally before you copy any details.</li>
+      <li><strong>Printed invoice text cross-check:</strong> Compare the QR code on a paper bill directly against nearby printed text to spot altered IBANs or amounts.</li>
+      <li><strong>Fake link separation:</strong> If an invoice hides a web link instead of a structured payment format, full redirect resolution and scam checks run first.</li>
     </ul>
 
     <h2>Supported Global Payment &amp; Invoice Standards</h2>
     <div class="data-table-wrap">
       <table class="data-table">
-        <caption>Offline Payment QR &amp; Barcode Inspectors Included in Secure QR Scanner</caption>
+        <caption>Offline Payment QR &amp; Barcode Checks Included in Secure QR Scanner</caption>
         <thead>
           <tr>
             <th scope="col">Standard / Region</th>
-            <th scope="col">Payload Format</th>
+            <th scope="col">Code Format</th>
             <th scope="col">Offline Checks</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <th scope="row">SEPA GiroCode (EU / DACH)</th>
-            <td>EPC QR (BCD 001/002)</td>
-            <td>IBAN check digit, BIC, recipient, EUR amount, payment reference</td>
+            <td>SEPA EPC QR code</td>
+            <td>IBAN check digit, bank code (BIC), recipient, EUR amount, payment reference</td>
           </tr>
           <tr>
             <th scope="row">Swiss QR-Bill (Switzerland)</th>
-            <td>SPC 0200 payload</td>
-            <td>QR-IBAN / IBAN checksum, SCOR / QRR reference, CHF / EUR check</td>
+            <td>Swiss QR-Bill code</td>
+            <td>QR-IBAN / IBAN check digit, payment reference (SCOR / QRR), CHF / EUR currency</td>
           </tr>
           <tr>
             <th scope="row">PagoPA (Italy)</th>
-            <td>PAGOPA|... QR / barcode</td>
-            <td>Creditor fiscal ID, notice code (IUV), amount in cents</td>
+            <td>PagoPA QR or barcode</td>
+            <td>Creditor tax ID, payment notice code (IUV), exact amount</td>
           </tr>
           <tr>
-            <th scope="row">SPAYD (Czechia / Slovakia / PL)</th>
-            <td>SPD*1.0* string</td>
-            <td>IBAN / ACC validation, amount, currency, variable/specific symbol</td>
+            <th scope="row">SPAYD (Czechia / Slovakia / Poland)</th>
+            <td>SPAYD payment QR</td>
+            <td>Account / IBAN validation, amount, currency, variable and specific symbols</td>
           </tr>
           <tr>
-            <th scope="row">PIX &amp; Boleto (Brazil)</th>
-            <td>EMVCo / 44–47 digit bar</td>
-            <td>EMVCo CRC-16 checksum, Pix key; FEBRABAN Boleto mod-10/11 check</td>
+            <th scope="row">Pix &amp; Boleto (Brazil)</th>
+            <td>Pix QR / 44–47-digit Boleto barcode</td>
+            <td>Code integrity check and Pix key; Boleto check-digit validation</td>
           </tr>
           <tr>
-            <th scope="row">APAC (UPI, SGQR, PromptPay, QRIS, VietQR)</th>
-            <td>upi://pay &amp; EMVCo tags</td>
-            <td>CRC-16 check, payee VPA / proxy ID, amount, currency labels</td>
+            <th scope="row">Asia-Pacific (UPI, SGQR, PromptPay, QRIS, VietQR)</th>
+            <td>UPI &amp; regional payment QR codes</td>
+            <td>Code integrity check, recipient ID, amount, and currency</td>
           </tr>
         </tbody>
       </table>
     </div>
 
     <h2>Generate Verified Payment Cards &amp; A4 Tent Stands Offline</h2>
-    <p>Small businesses, clubs, and hosts can generate SEPA EPC, Swiss QR-Bill, UPI, PIX (with valid CRC-16), and SPAYD QR codes directly inside the app and export them as labeled PNG cards or printable A4 tent-card PDFs.</p>
+    <p>Small businesses, clubs, and hosts can generate SEPA GiroCode, Swiss QR-Bill, UPI, Pix, and SPAYD QR codes directly inside the app and export them as labeled PNG cards or printable A4 folded table-stand PDFs.</p>
 
     <div class="cta-banner">
       <div class="cta-banner-content">

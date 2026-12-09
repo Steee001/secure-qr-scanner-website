@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>QR-Rechnungen, GiroCode &amp; Swiss QR-Bill sicher prüfen | Secure QR Scanner</title>
-  <meta name="description" content="SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, PIX und UPI offline prüfen — inklusive IBAN-Prüfziffer und optischem Rechnungsabgleich (OCR).">
+  <meta name="description" content="SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix und UPI offline prüfen — inklusive IBAN-Prüfziffer und Abgleich mit dem gedruckten Rechnungstext.">
   <link rel="canonical" href="https://steee001.github.io/secure-qr-scanner-website/de/invoice.html">
   <link rel="alternate" hreflang="en" href="https://steee001.github.io/secure-qr-scanner-website/invoice.html">
   <link rel="alternate" hreflang="de" href="https://steee001.github.io/secure-qr-scanner-website/de/invoice.html">
@@ -46,7 +46,7 @@
     "url": "https://steee001.github.io/secure-qr-scanner-website/de/invoice.html",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner",
     "image": "https://steee001.github.io/secure-qr-scanner-website/preview.png",
-    "description": "SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, PIX und UPI offline prüfen — inklusive IBAN-Prüfziffer und optischem Rechnungsabgleich (OCR)."
+    "description": "SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix und UPI offline prüfen — inklusive IBAN-Prüfziffer und Abgleich mit dem gedruckten Rechnungstext."
 }
   </script>
 </head>
@@ -103,7 +103,7 @@
     <section class="topic-hero">
       <span class="topic-kicker">Rechnungs-Quishing &amp; Zahlungsprüfung</span>
       <h1>GiroCode, QR-Bill &amp; Zahlungs-QR-Codes vor dem Überweisen offline prüfen</h1>
-      <p class="topic-lead">Betrüger überkleben Rechnungs-QRs oder verstecken gefälschte Webseiten in Zahlungsaufforderungen. Secure QR Scanner liest Zahlungsstandards direkt auf dem Gerät, prüft die IBAN-Mathematik und gleicht gedruckten Rechnungstext mit dem QR-Code ab.</p>
+      <p class="topic-lead">Betrüger überkleben Rechnungs-QR-Codes oder verstecken gefälschte Webseiten in Zahlungsaufforderungen. Secure QR Scanner liest Zahlungsstandards direkt auf dem Gerät, prüft die IBAN-Prüfziffer und gleicht gedruckten Rechnungstext mit den QR-Daten ab.</p>
       <div class="play-badge-row">
         <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
           <span>Bei Google Play laden &rarr;</span>
@@ -116,59 +116,59 @@
     <p>Jeder Zahlungscode hält zuerst in einer klaren, vollständigen Offline-Prüfansicht an:</p>
     <ul>
       <li><strong>Klartext-Vorschau:</strong> Zeigt Empfänger, IBAN/Konto, Währung, Betrag und Verwendungszweck übersichtlich an.</li>
-      <li><strong>IBAN- &amp; Prüfziffern-Check:</strong> Kontrolliert internationale IBAN-Mod-97-Prüfziffern und brasilianische Boleto-Prüfsummen lokal vor dem Kopieren.</li>
-      <li><strong>Optischer Rechnungsabgleich (OCR):</strong> Vergleicht den QR-Code auf Papier oder Bildschirm mit dem gedruckten Text daneben, um abweichende IBANs oder Beträge aufzudecken.</li>
+      <li><strong>IBAN- &amp; Prüfziffern-Check:</strong> Kontrolliert internationale IBAN-Prüfziffern und brasilianische Boleto-Nummern lokal, bevor du Daten kopierst.</li>
+      <li><strong>Abgleich mit gedrucktem Rechnungstext:</strong> Vergleicht den QR-Code auf Papier oder Bildschirm mit dem gedruckten Text daneben, um abweichende IBANs oder Beträge aufzudecken.</li>
       <li><strong>Getarnte Weblinks getrennt geprüft:</strong> Versteckt eine Rechnung einen normalen Weblink statt eines Zahlungsstandards, greifen sofort Weiterleitungs- und Phishing-Prüfung.</li>
     </ul>
 
     <h2>Unterstützte Zahlungs- &amp; Rechnungsstandards</h2>
     <div class="data-table-wrap">
       <table class="data-table">
-        <caption>Eingebaute Offline-Inspektoren in Secure QR Scanner</caption>
+        <caption>Eingebaute Offline-Zahlungsprüfungen in Secure QR Scanner</caption>
         <thead>
           <tr>
             <th scope="col">Standard / Region</th>
-            <th scope="col">Format</th>
+            <th scope="col">Code-Format</th>
             <th scope="col">Offline-Prüfungen</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <th scope="row">SEPA GiroCode (EU / DACH)</th>
-            <td>EPC QR (BCD 001/002)</td>
-            <td>IBAN-Prüfziffer, BIC, Empfänger, EUR-Betrag, Verwendungszweck</td>
+            <td>SEPA-EPC-QR-Code</td>
+            <td>IBAN-Prüfziffer, Bankleitzahl (BIC), Empfänger, EUR-Betrag, Verwendungszweck</td>
           </tr>
           <tr>
             <th scope="row">Swiss QR-Bill (Schweiz)</th>
-            <td>SPC 0200 Payload</td>
-            <td>QR-IBAN-/IBAN-Prüfsumme, SCOR-/QRR-Referenz, CHF/EUR</td>
+            <td>Swiss-QR-Bill-Code</td>
+            <td>QR-IBAN-/IBAN-Prüfziffer, Zahlungsreferenz (SCOR / QRR), CHF/EUR</td>
           </tr>
           <tr>
             <th scope="row">PagoPA (Italien)</th>
-            <td>PAGOPA|... QR / Barcode</td>
-            <td>Gläubiger-ID, Hinweiscode (IUV), Cent-Betrag</td>
+            <td>PagoPA-QR oder Barcode</td>
+            <td>Gläubiger-Steuer-ID, Hinweiscode (IUV), exakter Betrag</td>
           </tr>
           <tr>
-            <th scope="row">SPAYD (Tschechien / Slowakei / PL)</th>
-            <td>SPD*1.0* Format</td>
-            <td>IBAN/ACC-Prüfung, Betrag, Währung, variables/spezifisches Symbol</td>
+            <th scope="row">SPAYD (Tschechien / Slowakei / Polen)</th>
+            <td>SPAYD-Zahlungs-QR</td>
+            <td>IBAN-/Kontoprüfung, Betrag, Währung, variables und spezifisches Symbol</td>
           </tr>
           <tr>
-            <th scope="row">PIX &amp; Boleto (Brasilien)</th>
-            <td>EMVCo / 44–47-stelliger Code</td>
-            <td>EMVCo-CRC-16-Prüfsumme, Pix-Schlüssel; FEBRABAN-Boleto-Prüfung</td>
+            <th scope="row">Pix &amp; Boleto (Brasilien)</th>
+            <td>Pix-QR / 44–47-stelliger Boleto-Barcode</td>
+            <td>Code-Integritätsprüfung und Pix-Schlüssel; Boleto-Prüfziffern</td>
           </tr>
           <tr>
-            <th scope="row">APAC (UPI, SGQR, PromptPay, QRIS, VietQR)</th>
-            <td>upi://pay &amp; EMVCo-Tags</td>
-            <td>CRC-16-Prüfung, Empfänger-ID, Betrag und Währung</td>
+            <th scope="row">Asien-Pazifik (UPI, SGQR, PromptPay, QRIS, VietQR)</th>
+            <td>UPI- &amp; regionale Zahlungs-QR-Codes</td>
+            <td>Code-Integritätsprüfung, Empfänger-ID, Betrag und Währung</td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <h2>Geprüfte Zahlungs-Karten &amp; A4-Aufsteller offline erstellen</h2>
-    <p>Vereine, kleine Betriebe und Gastgeber können SEPA EPC, Swiss QR-Bill, UPI, PIX (mit gültigem CRC-16) und SPAYD direkt in der App offline erzeugen und als beschriftete PNG-Karte oder druckfertiges A4-Faltaufsteller-PDF speichern.</p>
+    <h2>Geprüfte Zahlungskarten &amp; A4-Aufsteller offline erstellen</h2>
+    <p>Vereine, kleine Betriebe und Gastgeber können SEPA GiroCode, Swiss QR-Bill, UPI, Pix und SPAYD direkt in der App offline erzeugen und als beschriftete PNG-Karte oder druckfertiges A4-Faltaufsteller-PDF speichern.</p>
 
     <div class="cta-banner">
       <div class="cta-banner-content">

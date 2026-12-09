@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Scanner PDF A4 consultable hors ligne pour Android | Secure QR Scanner</title>
-  <meta name="description" content="Numérisez des documents multipages en PDF A4 consultables hors ligne sur Android. OCR local, sans filigrane et repli CameraX pour GrapheneOS et AOSP.">
+  <meta name="description" content="Numérisez des documents multipages en PDF A4 consultables hors ligne sur Android. Reconnaissance de texte sur l'appareil, sans filigrane et capture caméra intégrée pour GrapheneOS et Android sans services Google.">
   <link rel="canonical" href="https://steee001.github.io/secure-qr-scanner-website/fr/pdf-scanner.html">
   <link rel="alternate" hreflang="en" href="https://steee001.github.io/secure-qr-scanner-website/pdf-scanner.html">
   <link rel="alternate" hreflang="de" href="https://steee001.github.io/secure-qr-scanner-website/de/pdf-scanner.html">
@@ -16,7 +16,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Secure QR Scanner">
   <meta property="og:title" content="Scanner PDF A4 consultable hors ligne pour Android | Secure QR Scanner">
-  <meta property="og:description" content="Créez des PDF A4 consultables sur votre téléphone avec OCR local, export SAF et prise en charge sans Google Play Services.">
+  <meta property="og:description" content="Créez des PDF A4 consultables sur votre téléphone avec reconnaissance de texte locale, enregistrement dans vos dossiers et prise en charge sans Google Play Services.">
   <meta property="og:url" content="https://steee001.github.io/secure-qr-scanner-website/fr/pdf-scanner.html">
   <meta property="og:image" content="https://steee001.github.io/secure-qr-scanner-website/preview.png">
   <meta property="og:locale" content="fr_FR">
@@ -46,7 +46,7 @@
     "url": "https://steee001.github.io/secure-qr-scanner-website/fr/pdf-scanner.html",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner",
     "image": "https://steee001.github.io/secure-qr-scanner-website/preview.png",
-    "description": "Numérisez des documents multipages en PDF A4 consultables hors ligne sur Android. OCR local, sans filigrane et repli CameraX pour GrapheneOS et AOSP."
+    "description": "Numérisez des documents multipages en PDF A4 consultables hors ligne sur Android. Reconnaissance de texte sur l'appareil, sans filigrane et capture caméra intégrée pour GrapheneOS et Android sans services Google."
 }
   </script>
 </head>
@@ -114,51 +114,51 @@
 
     <h2>Conçu pour contrats, factures et reçus privés</h2>
     <ul>
-      <li><strong>Export PDF A4 consultable :</strong> Plusieurs pages sont mises en page en A4 avec une couche texte OCR invisible générée sur l'appareil.</li>
+      <li><strong>Export PDF A4 consultable :</strong> Plusieurs pages sont mises en page en A4 avec une couche de texte invisible (OCR) générée sur votre appareil pour rechercher et copier du texte.</li>
       <li><strong>Trier, pivoter et vérifier :</strong> Ajoutez des pages, pivotez de 90&deg;, réordonnez ou supprimez une prise avant d'enregistrer.</li>
-      <li><strong>Enregistrement libre via Android SAF :</strong> Exportez directement dans Téléchargements, Nextcloud, Syncthing ou carte SD sans accès global au stockage.</li>
-      <li><strong>Widget &amp; raccourci instantané :</strong> Lancez le mode PDF en un appui depuis le widget Material You 4&times;1 ou l'icône de l'app.</li>
-      <li><strong>Capture texte autonome :</strong> Besoin juste d'un numéro de série ou d'un mot de passe Wi-Fi imprimé ? Capturez une image fixe hors ligne (latin et devanagari inclus).</li>
+      <li><strong>Enregistrement libre via le sélecteur de fichiers d'Android :</strong> Exportez directement dans Téléchargements, Nextcloud, Syncthing ou carte SD sans accès global au stockage.</li>
+      <li><strong>Widget et raccourci instantané :</strong> Lancez le mode PDF en un appui depuis le widget d'écran d'accueil 4&times;1 ou l'icône de l'application.</li>
+      <li><strong>Capture texte autonome :</strong> Besoin juste d'un numéro de série ou d'un mot de passe Wi-Fi imprimé ? Capturez une image fixe hors ligne (alphabets latin et devanagari inclus) et vérifiez les liens qu'elle contient.</li>
     </ul>
 
-    <h2>Fonctionne partout : Android standard et appareils sans GMS</h2>
+    <h2>Fonctionne partout : Android standard et appareils sans services Google</h2>
     <div class="data-table-wrap">
       <table class="data-table">
-        <caption>Sélection automatique du moteur de capture</caption>
+        <caption>Comment la numérisation s'adapte à votre appareil</caption>
         <thead>
           <tr>
             <th scope="col">Environnement</th>
-            <th scope="col">Moteur de capture</th>
+            <th scope="col">Méthode de capture</th>
             <th scope="col">Confidentialité et garantie hors ligne</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <th scope="row">Android standard (Google Play Services, Mode normal)</th>
-            <td>Scanner de documents ML Kit intégré avec recadrage</td>
-            <td>Pages conservées en stockage privé jusqu'à l'export ; 0 OCR cloud</td>
+            <td>Scanner de documents intelligent avec recadrage automatique et filtres</td>
+            <td>Pages conservées en stockage privé jusqu'à l'export ; aucun envoi vers le cloud</td>
           </tr>
           <tr>
-            <th scope="row">GrapheneOS, CalyxOS, AOSP, faible RAM ou Mode Local</th>
-            <td>Capture CameraX intégrée avec contraste A4 et rotation 90°</td>
-            <td>Aucun Play Services requis ; 0 requête réseau sortante</td>
+            <th scope="row">GrapheneOS, CalyxOS, Android sans Google, téléphones modestes ou Mode local</th>
+            <td>Capture caméra intégrée avec contraste A4 et rotation à 90°</td>
+            <td>Aucun Play Services requis ; aucune requête réseau sortante</td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <div class="callout-box"><strong>Fichiers propres sans logo imposé :</strong> Les images temporaires restent isolées et sont supprimées après l'export.</div>
+    <div class="callout-box"><strong>Fichiers propres sans logo imposé :</strong> Les images temporaires restent isolées et sont supprimées automatiquement après l'export.</div>
 
     <div class="cta-banner">
       <div class="cta-banner-content">
-        <h2>Une app pour la défense QR et vos PDF papier</h2>
-        <p>Gratuit sur Google Play. OCR hors ligne, zéro traceur, zéro filigrane.</p>
+        <h2>Une application pour la défense QR et vos PDF papier</h2>
+        <p>Gratuit sur Google Play. Reconnaissance de texte hors ligne, sans traceurs ni filigrane.</p>
       </div>
       <div class="cta-banner-actions">
         <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
           <span>Disponible sur Google Play &rarr;</span>
         </a>
-        <a href="invoice.html" class="btn-secondary">Vérifier factures QR &amp; GiroCode</a>
+        <a href="invoice.html" class="btn-secondary">Vérifier factures QR et GiroCode</a>
       </div>
     </div>
   </main>

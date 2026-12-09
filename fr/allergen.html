@@ -97,13 +97,13 @@
     <nav class="breadcrumbs" aria-label="Fil d'Ariane">
       <ol>
         <li><a href="index.html">Aperçu</a></li>
-        <li aria-current="page">Allergènes &amp; rappels</li>
+        <li aria-current="page">Allergènes et rappels</li>
       </ol>
     </nav>
     <section class="topic-hero">
-      <span class="topic-kicker">Supermarché &amp; pharmacie</span>
-      <h1>Scanner d'allergènes et de rappels sans pub ni compte</h1>
-      <p class="topic-lead">Configurez votre garde personnelle de 14 allergènes UE une fois sur votre téléphone. Scannez vos articles en magasin pour voir allergènes, Nutri-Score, dates GS1 et rappels officiels en quelques secondes.</p>
+      <span class="topic-kicker">Supermarché et pharmacie</span>
+      <h1>Scanner d'allergènes et de rappels sans publicité ni compte</h1>
+      <p class="topic-lead">Configurez votre profil personnel de 14 allergènes UE une fois sur votre téléphone. Scannez vos articles en magasin pour voir allergènes, Nutri-Score, dates GS1 et rappels officiels en quelques secondes.</p>
       <div class="play-badge-row">
         <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
           <span>Disponible sur Google Play &rarr;</span>
@@ -113,16 +113,16 @@
     </section>
 
     <h2>Alerte personnelle sur les 14 allergènes</h2>
-    <p>Aucun compte ni profil cloud requis pour vérifier les ingrédients en rayon. Vos choix restent chiffrés localement via Android Keystore.</p>
+    <p>Aucun compte ni profil cloud requis pour vérifier les ingrédients en rayon. Vos choix restent chiffrés localement sur votre appareil.</p>
     <ul>
-      <li><strong>Réglage proactif :</strong> Sélectionnez parmi les 14 allergènes réglementés de l'UE dans les paramètres ou directement depuis une fiche produit.</li>
-      <li><strong>Mode lot en magasin :</strong> Scannez plusieurs produits à la suite ; chaque ligne signale immédiatement vos allergènes et le Nutri-Score.</li>
-      <li><strong>Bases ouvertes :</strong> En mode normal, interroge Open Food Facts, Open Beauty Facts, Open Products Facts et Open Pet Food Facts en parallèle (avec relais MusicBrainz, UPCItemDB, Open Library, DNB et K10plus).</li>
-      <li><strong>Pharmacie &amp; GS1 DataMatrix :</strong> Lecture hors ligne des GTIN, dates de péremption, numéros de lot et codes US FDA NDC.</li>
+      <li><strong>Réglage simple :</strong> Sélectionnez parmi les 14 allergènes réglementés de l'UE (gluten, arachides, lait, fruits à coque, soja, œufs, etc.) dans les paramètres ou directement depuis une fiche produit.</li>
+      <li><strong>Scan en série en magasin :</strong> Scannez plusieurs produits à la suite ; chaque ligne signale immédiatement vos allergènes et le Nutri-Score.</li>
+      <li><strong>Bases ouvertes :</strong> En mode normal, l'application interroge Open Food Facts, Open Beauty Facts, Open Products Facts et Open Pet Food Facts en parallèle (avec MusicBrainz, UPCItemDB, Open Library, DNB et K10plus en complément).</li>
+      <li><strong>Pharmacie et codes 2D GS1 :</strong> Lecture hors ligne du numéro de produit (GTIN), des dates de péremption, des numéros de lot et des codes médicaments US FDA (NDC).</li>
     </ul>
 
     <h2>Précision à 3 niveaux sur 7 sources officielles</h2>
-    <p>Les recherches par mots-clés simples génèrent trop de fausses alertes. Secure QR Scanner croise la langue, le préfixe GS1 et 3 niveaux de confiance sur <strong>RappelConso</strong>, <strong>EU Safety Gate</strong>, <strong>EU RASFF</strong>, <strong>lebensmittelwarnung.de</strong>, <strong>UK FSA</strong>, <strong>openFDA</strong> et <strong>US CPSC</strong>.</p>
+    <p>Les recherches par mots-clés simples génèrent trop de fausses alertes. Secure QR Scanner croise votre langue, le préfixe pays du code-barres et 3 niveaux de confiance sur <strong>RappelConso</strong>, <strong>EU Safety Gate</strong>, <strong>EU RASFF</strong>, <strong>lebensmittelwarnung.de</strong>, <strong>UK FSA</strong>, <strong>openFDA</strong> et <strong>US CPSC</strong>.</p>
     <div class="data-table-wrap">
       <table class="data-table">
         <caption>Comment les niveaux de confiance évitent les faux positifs</caption>
@@ -135,30 +135,30 @@
         </thead>
         <tbody>
           <tr>
-            <th scope="row">Identifiant exact</th>
-            <td>Correspondance exacte GTIN, EAN, UPC, PZN ou NDC (requis pour EU RASFF)</td>
+            <th scope="row">Code exact</th>
+            <td>Correspondance exacte du numéro de produit ou médicament (GTIN, EAN, UPC, PZN ou NDC ; requis pour EU RASFF)</td>
             <td>Alerte rouge bien visible avec motif officiel</td>
           </tr>
           <tr>
             <th scope="row">Marque + Produit</th>
-            <td>Marque normalisée plus au moins deux termes précis du produit</td>
-            <td>Avis ambre invitant à vérifier le numéro de lot</td>
+            <td>Marque correspondante plus au moins deux termes précis du produit</td>
+            <td>Avertissement orange invitant à vérifier le numéro de lot</td>
           </tr>
           <tr>
             <th scope="row">Terme générique</th>
             <td>Mot isolé sans marque ni code-barres</td>
-            <td>Masqué automatiquement pour éviter le bruit</td>
+            <td>Masqué automatiquement pour éviter les fausses alertes</td>
           </tr>
         </tbody>
       </table>
     </div>
 
-    <div class="callout-box"><strong>Compatible Mode Local :</strong> Formats, dates GS1 et historique restent lisibles hors ligne. En Mode Local, aucune requête produit ou rappel n'est envoyée.</div>
+    <div class="callout-box"><strong>Compatible avec le mode vérifications locales :</strong> Formats, dates GS1 et historique restent lisibles hors ligne. En mode local, aucune requête produit ou rappel n'est envoyée.</div>
 
     <div class="cta-banner">
       <div class="cta-banner-content">
         <h2>Faites vos courses l'esprit tranquille</h2>
-        <p>Gratuit sur Google Play, sans traceurs, sans pub et avec sources officielles.</p>
+        <p>Gratuit sur Google Play, sans traceurs, sans publicité et avec des sources officielles.</p>
       </div>
       <div class="cta-banner-actions">
         <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">

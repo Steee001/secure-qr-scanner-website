@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Verificar facturas QR, GiroCode y Swiss QR-Bill | Secure QR Scanner</title>
-  <meta name="description" content="Revisa pagos QR SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, PIX y UPI sin conexión con validación IBAN y contraste OCR del recibo impreso.">
+  <meta name="description" content="Revisa pagos QR SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix y UPI sin conexión con validación IBAN y comparación con el texto impreso de la factura.">
   <link rel="canonical" href="https://steee001.github.io/secure-qr-scanner-website/es/invoice.html">
   <link rel="alternate" hreflang="en" href="https://steee001.github.io/secure-qr-scanner-website/invoice.html">
   <link rel="alternate" hreflang="de" href="https://steee001.github.io/secure-qr-scanner-website/de/invoice.html">
@@ -46,7 +46,7 @@
     "url": "https://steee001.github.io/secure-qr-scanner-website/es/invoice.html",
     "downloadUrl": "https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner",
     "image": "https://steee001.github.io/secure-qr-scanner-website/preview.png",
-    "description": "Revisa pagos QR SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, PIX y UPI sin conexión con validación IBAN y contraste OCR del recibo impreso."
+    "description": "Revisa pagos QR SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix y UPI sin conexión con validación IBAN y comparación con el texto impreso de la factura."
 }
   </script>
 </head>
@@ -103,7 +103,7 @@
     <section class="topic-hero">
       <span class="topic-kicker">Fraude en facturas y pagos</span>
       <h1>Revisa GiroCode, QR-Bill y códigos de pago sin conexión antes de pagar</h1>
-      <p class="topic-lead">Los atacantes sustituyen pegatinas QR en facturas u ocultan enlaces de pago falsos. Secure QR Scanner analiza estándares de pago localmente, comprueba el IBAN y compara el texto impreso con el QR.</p>
+      <p class="topic-lead">Los atacantes sustituyen pegatinas QR en facturas u ocultan enlaces de pago falsos. Secure QR Scanner analiza estándares de pago en tu dispositivo, comprueba los dígitos del IBAN y compara el texto impreso con los datos del código QR.</p>
       <div class="play-badge-row">
         <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
           <span>Disponible en Google Play &rarr;</span>
@@ -113,62 +113,62 @@
     </section>
 
     <h2>Detecta facturas manipuladas antes de abrir tu banco</h2>
-    <p>Cada código de pago se detiene en una vista previa estructurada sin conexión:</p>
+    <p>Cada código de pago se detiene en una vista previa clara y sin conexión:</p>
     <ul>
       <li><strong>Desglose claro:</strong> Muestra nombre del beneficiario, cuenta / IBAN, moneda, importe y concepto en texto legible.</li>
-      <li><strong>Validación IBAN y dígitos de control:</strong> Verifica el cálculo mod-97 del IBAN y los dígitos de Boleto localmente antes de copiar datos.</li>
-      <li><strong>Contraste óptico OCR de factura:</strong> Compara el código QR en papel o pantalla con el texto impreso cercano para detectar cambios de IBAN o importe.</li>
-      <li><strong>Separación de enlaces falsos:</strong> Si la factura oculta una URL web en lugar de un formato de pago válido, se analizan redirecciones y phishing.</li>
+      <li><strong>Validación IBAN y dígitos de control:</strong> Verifica los dígitos de control del IBAN y de los Boletos brasileños en tu dispositivo antes de copiar los datos.</li>
+      <li><strong>Comparación con el texto impreso:</strong> Compara el código QR en papel o pantalla con el texto impreso cercano para detectar cambios de IBAN o importe.</li>
+      <li><strong>Separación de enlaces falsos:</strong> Si la factura oculta una dirección web en lugar de un formato de pago válido, se analizan redirecciones y phishing.</li>
     </ul>
 
     <h2>Estándares globales de pago compatibles</h2>
     <div class="data-table-wrap">
       <table class="data-table">
-        <caption>Inspectores de pago QR sin conexión incluidos</caption>
+        <caption>Comprobaciones de pago QR sin conexión incluidas</caption>
         <thead>
           <tr>
             <th scope="col">Estándar / Región</th>
-            <th scope="col">Formato</th>
+            <th scope="col">Formato del código</th>
             <th scope="col">Comprobaciones sin conexión</th>
           </tr>
         </thead>
         <tbody>
           <tr>
             <th scope="row">SEPA GiroCode (UE / DACH)</th>
-            <td>EPC QR (BCD 001/002)</td>
-            <td>Dígito de control IBAN, BIC, beneficiario, importe EUR y referencia</td>
+            <td>Código QR SEPA EPC</td>
+            <td>Dígito de control IBAN, código bancario (BIC), beneficiario, importe EUR y referencia</td>
           </tr>
           <tr>
             <th scope="row">Swiss QR-Bill (Suiza)</th>
-            <td>Payload SPC 0200</td>
-            <td>Suma QR-IBAN / IBAN, referencia SCOR / QRR, moneda CHF / EUR</td>
+            <td>Código Swiss QR-Bill</td>
+            <td>Dígito de control QR-IBAN / IBAN, referencia (SCOR / QRR), moneda CHF / EUR</td>
           </tr>
           <tr>
             <th scope="row">PagoPA (Italia)</th>
-            <td>QR / código PAGOPA|...</td>
-            <td>ID fiscal del acreedor, código IUV e importe en céntimos</td>
+            <td>QR o código de barras PagoPA</td>
+            <td>ID fiscal del acreedor, código de aviso (IUV) e importe exacto</td>
           </tr>
           <tr>
-            <th scope="row">SPAYD (Chequia / Eslovaquia / PL)</th>
-            <td>Cadena SPD*1.0*</td>
-            <td>Validación IBAN / ACC, importe, moneda y símbolo variable</td>
+            <th scope="row">SPAYD (Chequia / Eslovaquia / Polonia)</th>
+            <td>QR de pago SPAYD</td>
+            <td>Validación de cuenta / IBAN, importe, moneda y símbolos de referencia</td>
           </tr>
           <tr>
-            <th scope="row">PIX y Boleto (Brasil)</th>
-            <td>EMVCo / barras 44–47 dígitos</td>
-            <td>CRC-16 EMVCo, clave Pix; validación FEBRABAN Boleto mod-10/11</td>
+            <th scope="row">Pix y Boleto (Brasil)</th>
+            <td>QR Pix / código de barras Boleto de 44–47 dígitos</td>
+            <td>Verificación de integridad del código y clave Pix; dígitos de control de Boleto</td>
           </tr>
           <tr>
-            <th scope="row">APAC (UPI, SGQR, PromptPay, QRIS, VietQR)</th>
-            <td>upi://pay y etiquetas EMVCo</td>
-            <td>Verificación CRC-16, VPA / proxy ID, importe y moneda</td>
+            <th scope="row">Asia-Pacífico (UPI, SGQR, PromptPay, QRIS, VietQR)</th>
+            <td>Códigos QR UPI y regionales</td>
+            <td>Verificación de integridad, identificador del beneficiario, importe y moneda</td>
           </tr>
         </tbody>
       </table>
     </div>
 
     <h2>Genera tarjetas de pago y carteles A4 sin conexión</h2>
-    <p>Pequeños negocios, asociaciones y anfitriones pueden generar códigos SEPA EPC, Swiss QR-Bill, UPI, PIX (con CRC-16 válido) y SPAYD dentro de la app y exportarlos como tarjetas PNG o PDF A4 plegables.</p>
+    <p>Pequeños negocios, asociaciones y anfitriones pueden generar códigos SEPA GiroCode, Swiss QR-Bill, UPI, Pix y SPAYD dentro de la app y exportarlos como tarjetas PNG etiquetadas o PDF A4 plegables para imprimir.</p>
 
     <div class="cta-banner">
       <div class="cta-banner-content">
