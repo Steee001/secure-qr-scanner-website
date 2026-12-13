@@ -26,6 +26,7 @@
   <meta property="og:locale:alternate" content="fr_FR">
   <meta property="og:locale:alternate" content="it_IT">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="../icon.png">
   <link rel="stylesheet" href="../styles.css">
   <script src="../nav.js" defer></script>
   <script type="application/ld+json">
@@ -93,7 +94,7 @@
       <div class="header-controls">
         <nav class="site-nav" aria-label="Navegação principal">
           <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
             <span>Menu</span>
           </button>
           <ul id="site-menu" class="site-menu" popover="auto">
@@ -110,7 +111,7 @@
         <div class="lang-switcher">
           <button class="lang-button" type="button" popovertarget="lang-menu" popovertargetaction="toggle" aria-controls="lang-menu" aria-expanded="false" aria-label="Escolher idioma">
             <span>PT-BR</span>
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <ul id="lang-menu" class="lang-menu" popover="auto" aria-label="Idioma">
             <li><a href="../" hreflang="en" lang="en"><span>English</span><span class="lang-code">EN</span></a></li>
@@ -157,40 +158,49 @@
     </section>
 
     <section class="steps-section">
-      <div class="steps-container">
-        <div class="section-header center">
+      <div class="steps-container steps-layout">
+        <div class="section-header steps-intro">
           <h2>Como cada link é verificado em três passos simples</h2>
           <p>Golpistas escondem sites falsos atrás de links encurtados e adesivos colados por cima de códigos QR reais. O Secure QR Scanner mostra o destino real antes de abrir qualquer página.</p>
         </div>
-        <div class="steps-grid">
-          <article class="step-card">
-            <div class="step-header">
-              <span class="step-number">Passo 1 · Leitura</span>
-              <span class="step-badge">Pausado com segurança</span>
+        <ol class="steps-flow">
+          <li class="step-item">
+            <div class="step-index" aria-hidden="true">01</div>
+            <div class="step-content">
+              <div class="step-header">
+                <span class="step-number">Passo 1 · Leitura</span>
+                <span class="step-badge">Pausado com segurança</span>
+              </div>
+              <h3>Leitura sem abrir o navegador</h3>
+              <p>Ao escanear um código em parquímetro, encomenda ou cardápio, o endereço fica apenas no celular sem abrir páginas sozinho.</p>
+              <div class="step-example"><code>https://<span class="shortlink">bit.ly/3xEstacionamento</span></code></div>
             </div>
-            <h3>Leitura sem abrir o navegador</h3>
-            <p>Ao escanear um código em parquímetro, encomenda ou cardápio, o endereço fica apenas no celular sem abrir páginas sozinho.</p>
-            <div class="step-example"><code>https://<span class="shortlink">bit.ly/3xEstacionamento</span></code></div>
-          </article>
-          <article class="step-card">
-            <div class="step-header">
-              <span class="step-number">Passo 2 · Redirecionamentos</span>
-              <span class="step-badge warn">Destino revelado</span>
+          </li>
+          <li class="step-item">
+            <div class="step-index" aria-hidden="true">02</div>
+            <div class="step-content">
+              <div class="step-header">
+                <span class="step-number">Passo 2 · Redirecionamentos</span>
+                <span class="step-badge warn">Destino revelado</span>
+              </div>
+              <h3>Links encurtados revelados</h3>
+              <p>No modo normal, os redirecionamentos são seguidos antes para revelar desvios ocultos e subdomínios enganosos.</p>
+              <div class="step-example"><code>&rarr; <span class="subdomain">pagamento-zona.</span><span class="domain-highlight">portal-falso.example</span>/pay</code></div>
             </div>
-            <h3>Links encurtados revelados</h3>
-            <p>No modo normal, os redirecionamentos são seguidos antes para revelar desvios ocultos e subdomínios enganosos.</p>
-            <div class="step-example"><code>&rarr; <span class="subdomain">pagamento-zona.</span><span class="domain-highlight">portal-falso.example</span>/pay</code></div>
-          </article>
-          <article class="step-card">
-            <div class="step-header">
-              <span class="step-number">Passo 3 · Conferência</span>
-              <span class="step-badge danger">Destaque claro</span>
+          </li>
+          <li class="step-item">
+            <div class="step-index" aria-hidden="true">03</div>
+            <div class="step-content">
+              <div class="step-header">
+                <span class="step-number">Passo 3 · Conferência</span>
+                <span class="step-badge danger">Destaque claro</span>
+              </div>
+              <h3>Domínio principal destacado</h3>
+              <p>O domínio verdadeiro aparece em destaque junto com Safe Browsing e verificações locais contra golpes para você decidir com calma.</p>
+              <div class="step-example"><code>Domínio principal: <span class="domain-highlight">portal-falso.example</span></code></div>
             </div>
-            <h3>Domínio principal destacado</h3>
-            <p>O domínio verdadeiro aparece em destaque junto com Safe Browsing e verificações locais contra golpes para você decidir com calma.</p>
-            <div class="step-example"><code>Domínio principal: <span class="domain-highlight">portal-falso.example</span></code></div>
-          </article>
-        </div>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -213,7 +223,7 @@
       </div>
       <div class="narrative-capabilities">
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="3" y="15" width="6" height="6" rx="1"/><path d="m14 17 2 2 5-5"/></svg></div>
           <div class="capability-heading">
             <h3>Proteção contra Quishing e Phishing</h3>
           </div>
@@ -222,7 +232,7 @@
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
           <div class="capability-heading">
             <h3>Verifique links de qualquer aplicativo</h3>
           </div>
@@ -231,7 +241,7 @@
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 20 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 20 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div>
           <div class="capability-heading">
             <h3>Conferência de Wi-Fi, contatos e agenda</h3>
           </div>
@@ -240,7 +250,7 @@
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5v14"/><path d="M8 5v14"/><path d="M12 5v14"/><path d="M17 5v14"/><path d="M21 5v14"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5v14"/><path d="M8 5v14"/><path d="M12 5v14"/><path d="M17 5v14"/><path d="M21 5v14"/></svg></div>
           <div class="capability-heading">
             <h3>Códigos de barras, alergênicos e recalls</h3>
           </div>
@@ -249,7 +259,7 @@
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
           <div class="capability-heading">
             <h3>Pix, Boleto, faturas QR e PDFs A4</h3>
           </div>
@@ -258,7 +268,7 @@
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
           <div class="capability-heading">
             <h3>Histórico criptografado no celular</h3>
           </div>
@@ -268,7 +278,7 @@
         </div>
       </div>
 
-      <div class="section-header" style="margin-block-start: 3rem;">
+      <div class="section-header section-header-spaced">
         <h2>Guias práticos para usar todos os dias</h2>
         <p>Entenda como cada verificação integrada protege você no cotidiano.</p>
       </div>
@@ -299,6 +309,27 @@
         </article>
       </div>
 
+      <section class="faq-section" aria-labelledby="faq-heading">
+        <div class="section-header">
+          <h2 id="faq-heading">Perguntas frequentes</h2>
+          <p>Respostas diretas sobre privacidade, verificações offline e abertura de links.</p>
+        </div>
+        <dl class="faq-list">
+        <div class="faq-item">
+          <dt class="faq-question">O Secure QR Scanner abre links automaticamente?</dt>
+          <dd class="faq-answer">Não. Todo link para em uma tela de revisão que mostra o domínio verdadeiro e o status de segurança até você confirmar.</dd>
+        </div>
+        <div class="faq-item">
+          <dt class="faq-question">O aplicativo funciona offline?</dt>
+          <dd class="faq-answer">Sim. Leitura de códigos QR, checagem de Wi-Fi, Pix e Boletos, PDFs A4 com reconhecimento de texto, verificações locais contra golpes e o modo de verificação local funcionam sem internet.</dd>
+        </div>
+        <div class="faq-item">
+          <dt class="faq-question">Tem anúncios ou rastreamento?</dt>
+          <dd class="faq-answer">Não. Zero anúncios, zero rastreadores de análise e zero contas. Seu histórico fica criptografado localmente no celular.</dd>
+        </div>
+        </dl>
+      </section>
+
       <div class="cta-banner">
         <div class="cta-banner-content">
           <h2>Escaneie com tranquilidade todos os dias</h2>
@@ -308,9 +339,7 @@
           <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
             <span>Baixar no Google Play &rarr;</span>
           </a>
-          <a href="https://ko-fi.com/steee001" class="btn-secondary" target="_blank" rel="noopener">
-            <span>Apoiar no Ko-fi</span>
-          </a>
+          <a href="https://ko-fi.com/steee001" class="btn-quiet" target="_blank" rel="noopener">Apoiar no Ko-fi &rarr;</a>
         </div>
       </div>
     </section>

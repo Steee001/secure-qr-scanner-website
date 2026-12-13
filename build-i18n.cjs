@@ -79,6 +79,7 @@ ${hreflangs}
   <meta property="og:locale" content="${locale.ogLocale}">
 ${ogAlternates}
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="${assetHref(locale.pathPrefix, "icon.png")}">
   <link rel="stylesheet" href="${assetHref(locale.pathPrefix, "styles.css")}">
   <script src="${assetHref(locale.pathPrefix, "nav.js")}" defer></script>
 ${jsonLdScripts.join("\n")}
@@ -123,7 +124,7 @@ function renderHeader(locale, allLocales, currentPage) {
       <div class="header-controls">
         <nav class="site-nav" aria-label="${escapeHtml(locale.common.navAria)}">
           <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
             <span>${escapeHtml(locale.common.menuLabel)}</span>
           </button>
           <ul id="site-menu" class="site-menu" popover="auto">
@@ -134,7 +135,7 @@ ${navLinksHtml}
         <div class="lang-switcher">
           <button class="lang-button" type="button" popovertarget="lang-menu" popovertargetaction="toggle" aria-controls="lang-menu" aria-expanded="false" aria-label="${escapeHtml(locale.common.langNavAria)}">
             <span>${escapeHtml(locale.shortCode)}</span>
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <ul id="lang-menu" class="lang-menu" popover="auto" aria-label="${escapeHtml(locale.common.langLabel)}">
 ${langItemsHtml}
@@ -220,12 +221,12 @@ function faqJsonLd(faqList) {
 }
 
 const CAPABILITY_ICONS = [
-  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>`,
-  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>`,
-  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 20 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>`,
-  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5v14"/><path d="M8 5v14"/><path d="M12 5v14"/><path d="M17 5v14"/><path d="M21 5v14"/></svg>`,
-  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`,
-  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`,
+  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="3" y="15" width="6" height="6" rx="1"/><path d="m14 17 2 2 5-5"/></svg>`,
+  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>`,
+  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 20 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>`,
+  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5v14"/><path d="M8 5v14"/><path d="M12 5v14"/><path d="M17 5v14"/><path d="M21 5v14"/></svg>`,
+  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`,
+  `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`,
 ];
 
 function renderIndexPage(locale, allLocales, appVersion) {
@@ -255,17 +256,21 @@ function renderIndexPage(locale, allLocales, appVersion) {
 
   const trustHtml = d.heroTrust.map((t) => `          <li>${escapeHtml(t)}</li>`).join("\n");
   const stepsHtml = d.steps
-    .map((s) => {
+    .map((s, idx) => {
       const badgeClass = s.statusType === "warn" ? " warn" : s.statusType === "danger" ? " danger" : "";
-      return `          <article class="step-card">
-            <div class="step-header">
-              <span class="step-number">${escapeHtml(s.tag)}</span>
-              <span class="step-badge${badgeClass}">${escapeHtml(s.status)}</span>
+      const stepNum = String(idx + 1).padStart(2, "0");
+      return `          <li class="step-item">
+            <div class="step-index" aria-hidden="true">${stepNum}</div>
+            <div class="step-content">
+              <div class="step-header">
+                <span class="step-number">${escapeHtml(s.tag)}</span>
+                <span class="step-badge${badgeClass}">${escapeHtml(s.status)}</span>
+              </div>
+              <h3>${escapeHtml(s.title)}</h3>
+              <p>${escapeHtml(s.body)}</p>
+              <div class="step-example">${s.codeHtml}</div>
             </div>
-            <h3>${escapeHtml(s.title)}</h3>
-            <p>${escapeHtml(s.body)}</p>
-            <div class="step-example">${s.codeHtml}</div>
-          </article>`;
+          </li>`;
     })
     .join("\n");
 
@@ -288,6 +293,13 @@ function renderIndexPage(locale, allLocales, appVersion) {
           <p>${escapeHtml(g.body)}</p>
           <a href="${g.href}">${escapeHtml(g.linkLabel)} &rarr;</a>
         </article>`)
+    .join("\n");
+
+  const faqHtml = d.faq
+    .map((item) => `        <div class="faq-item">
+          <dt class="faq-question">${escapeHtml(item.q)}</dt>
+          <dd class="faq-answer">${escapeHtml(item.a)}</dd>
+        </div>`)
     .join("\n");
 
   return `${head}
@@ -324,14 +336,14 @@ ${trustHtml}
     </section>
 
     <section class="steps-section">
-      <div class="steps-container">
-        <div class="section-header center">
+      <div class="steps-container steps-layout">
+        <div class="section-header steps-intro">
           <h2>${escapeHtml(d.stepsHeading)}</h2>
           <p>${escapeHtml(d.stepsLead)}</p>
         </div>
-        <div class="steps-grid">
+        <ol class="steps-flow">
 ${stepsHtml}
-        </div>
+        </ol>
       </div>
     </section>
 
@@ -356,13 +368,23 @@ ${stepsHtml}
 ${capsHtml}
       </div>
 
-      <div class="section-header" style="margin-block-start: 3rem;">
+      <div class="section-header section-header-spaced">
         <h2>${escapeHtml(d.guidesHeading)}</h2>
         <p>${escapeHtml(d.guidesLead)}</p>
       </div>
       <div class="topic-grid">
 ${guidesHtml}
       </div>
+
+      <section class="faq-section" aria-labelledby="faq-heading">
+        <div class="section-header">
+          <h2 id="faq-heading">${escapeHtml(d.faqHeading)}</h2>
+          <p>${escapeHtml(d.faqLead)}</p>
+        </div>
+        <dl class="faq-list">
+${faqHtml}
+        </dl>
+      </section>
 
       <div class="cta-banner">
         <div class="cta-banner-content">
@@ -373,9 +395,7 @@ ${guidesHtml}
           <a href="${PLAY_URL}" class="btn-primary" target="_blank" rel="noopener">
             <span>${escapeHtml(locale.common.cta.googlePlay)} &rarr;</span>
           </a>
-          <a href="${KOFI_URL}" class="btn-secondary" target="_blank" rel="noopener">
-            <span>${escapeHtml(locale.common.cta.kofi)}</span>
-          </a>
+          <a href="${KOFI_URL}" class="btn-quiet" target="_blank" rel="noopener">${escapeHtml(locale.common.cta.kofi)} &rarr;</a>
         </div>
       </div>
     </section>

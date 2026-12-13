@@ -26,6 +26,7 @@
   <meta property="og:locale:alternate" content="pt_BR">
   <meta property="og:locale:alternate" content="it_IT">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/png" href="icon.png">
   <link rel="stylesheet" href="styles.css">
   <script src="nav.js" defer></script>
   <script type="application/ld+json">
@@ -93,7 +94,7 @@
       <div class="header-controls">
         <nav class="site-nav" aria-label="Primary">
           <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
             <span>Menu</span>
           </button>
           <ul id="site-menu" class="site-menu" popover="auto">
@@ -110,7 +111,7 @@
         <div class="lang-switcher">
           <button class="lang-button" type="button" popovertarget="lang-menu" popovertargetaction="toggle" aria-controls="lang-menu" aria-expanded="false" aria-label="Choose language">
             <span>EN</span>
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <ul id="lang-menu" class="lang-menu" popover="auto" aria-label="Language">
             <li><a href="index.html" hreflang="en" lang="en" aria-current="true"><span>English</span><span class="lang-code">EN</span></a></li>
@@ -157,40 +158,49 @@
     </section>
 
     <section class="steps-section">
-      <div class="steps-container">
-        <div class="section-header center">
+      <div class="steps-container steps-layout">
+        <div class="section-header steps-intro">
           <h2>How every link check works in three calm steps</h2>
           <p>Fraudsters hide fake websites behind shortened links and pasted stickers. Secure QR Scanner shows where a link actually goes before anything opens.</p>
         </div>
-        <div class="steps-grid">
-          <article class="step-card">
-            <div class="step-header">
-              <span class="step-number">Step 1 · Capture</span>
-              <span class="step-badge">Paused safely</span>
+        <ol class="steps-flow">
+          <li class="step-item">
+            <div class="step-index" aria-hidden="true">01</div>
+            <div class="step-content">
+              <div class="step-header">
+                <span class="step-number">Step 1 · Capture</span>
+                <span class="step-badge">Paused safely</span>
+              </div>
+              <h3>Code read without opening</h3>
+              <p>Scanning a parking meter, parcel slip, or table menu reads the raw address locally without launching your browser right away.</p>
+              <div class="step-example"><code>https://<span class="shortlink">bit.ly/3xParkMeter</span></code></div>
             </div>
-            <h3>Code read without opening</h3>
-            <p>Scanning a parking meter, parcel slip, or table menu reads the raw address locally without launching your browser right away.</p>
-            <div class="step-example"><code>https://<span class="shortlink">bit.ly/3xParkMeter</span></code></div>
-          </article>
-          <article class="step-card">
-            <div class="step-header">
-              <span class="step-number">Step 2 · Follow redirects</span>
-              <span class="step-badge warn">Destination shown</span>
+          </li>
+          <li class="step-item">
+            <div class="step-index" aria-hidden="true">02</div>
+            <div class="step-content">
+              <div class="step-header">
+                <span class="step-number">Step 2 · Follow redirects</span>
+                <span class="step-badge warn">Destination shown</span>
+              </div>
+              <h3>Short links unmasked</h3>
+              <p>In Normal Mode, redirects are followed cleanly so hidden detours and look-alike subdomains cannot surprise you.</p>
+              <div class="step-example"><code>&rarr; <span class="subdomain">parking-pay.</span><span class="domain-highlight">fake-portal.example</span>/pay</code></div>
             </div>
-            <h3>Short links unmasked</h3>
-            <p>In Normal Mode, redirects are followed cleanly so hidden detours and look-alike subdomains cannot surprise you.</p>
-            <div class="step-example"><code>&rarr; <span class="subdomain">parking-pay.</span><span class="domain-highlight">fake-portal.example</span>/pay</code></div>
-          </article>
-          <article class="step-card">
-            <div class="step-header">
-              <span class="step-number">Step 3 · Verify</span>
-              <span class="step-badge danger">Flagged clearly</span>
+          </li>
+          <li class="step-item">
+            <div class="step-index" aria-hidden="true">03</div>
+            <div class="step-content">
+              <div class="step-header">
+                <span class="step-number">Step 3 · Verify</span>
+                <span class="step-badge danger">Flagged clearly</span>
+              </div>
+              <h3>Real domain highlighted</h3>
+              <p>The true main domain is highlighted alongside Safe Browsing and offline scam checks so you can decide calmly.</p>
+              <div class="step-example"><code>Main domain: <span class="domain-highlight">fake-portal.example</span></code></div>
             </div>
-            <h3>Real domain highlighted</h3>
-            <p>The true main domain is highlighted alongside Safe Browsing and offline scam checks so you can decide calmly.</p>
-            <div class="step-example"><code>Main domain: <span class="domain-highlight">fake-portal.example</span></code></div>
-          </article>
-        </div>
+          </li>
+        </ol>
       </div>
     </section>
 
@@ -213,54 +223,54 @@
       </div>
       <div class="narrative-capabilities">
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="3" y="15" width="6" height="6" rx="1"/><path d="m14 17 2 2 5-5"/></svg></div>
           <div class="capability-heading">
-            <h3>Link &amp; Sticker Protection</h3>
+            <h3>Link and sticker protection</h3>
           </div>
           <div class="capability-text">
             <p>Resolves shortened links, highlights the true main domain, and runs Safe Browsing plus offline checks for look-alike letters and deceptive redirects.</p>
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
           <div class="capability-heading">
-            <h3>Check Links from Any App</h3>
+            <h3>Check links from any app</h3>
           </div>
           <div class="capability-text">
             <p>Got a suspicious link in SMS or WhatsApp? Share it straight to &quot;Check link&quot;, or jump in from the homescreen widget and Quick Settings tile.</p>
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 20 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 20 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div>
           <div class="capability-heading">
-            <h3>Wi-Fi, Contacts &amp; Calendar Review</h3>
+            <h3>Wi-Fi, contacts and calendar review</h3>
           </div>
           <div class="capability-text">
             <p>See Wi-Fi security (with warnings for open or WEP networks), contact cards, and calendar invites clearly before saving anything to your phone.</p>
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5v14"/><path d="M8 5v14"/><path d="M12 5v14"/><path d="M17 5v14"/><path d="M21 5v14"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5v14"/><path d="M8 5v14"/><path d="M12 5v14"/><path d="M17 5v14"/><path d="M21 5v14"/></svg></div>
           <div class="capability-heading">
-            <h3>Barcodes, Allergens &amp; Recall Alerts</h3>
+            <h3>Barcodes, allergens and recall alerts</h3>
           </div>
           <div class="capability-text">
             <p>Check Nutri-Score, your personal 14-allergen alert, GS1 expiry dates, book/music ISBNs, and official recall alerts from EU Safety Gate, RASFF, lebensmittelwarnung.de, openFDA, CPSC, RappelConso, and UK FSA.</p>
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
           <div class="capability-heading">
-            <h3>Paper Invoices &amp; Searchable A4 PDFs</h3>
+            <h3>Paper invoices and searchable A4 PDFs</h3>
           </div>
           <div class="capability-text">
             <p>Verify SEPA GiroCode, Swiss QR-Bill, PagoPA, Pix, UPI, and SPAYD payments offline, scan multi-page documents to searchable A4 PDFs, and print clean A4 QR cards.</p>
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
           <div class="capability-heading">
-            <h3>Encrypted On-Device History</h3>
+            <h3>Encrypted on-device history</h3>
           </div>
           <div class="capability-text">
             <p>Your scan history stays strongly encrypted on your phone, never in the cloud. Privacy Mode blocks screenshots, and optional Local Checks Mode disables automatic network requests.</p>
@@ -268,36 +278,57 @@
         </div>
       </div>
 
-      <div class="section-header" style="margin-block-start: 3rem;">
+      <div class="section-header section-header-spaced">
         <h2>Practical guides for everyday scanning</h2>
         <p>See how each built-in check protects you in daily life.</p>
       </div>
       <div class="topic-grid">
         <article class="topic-card">
           <span class="topic-card-tag">Link safety</span>
-          <h3>Quishing Defense Guide</h3>
+          <h3>Quishing defense guide</h3>
           <p>How fake QR stickers, short links, and look-alike domains are caught before your browser connects.</p>
-          <a href="quishing.html">Read the Quishing Guide &rarr;</a>
+          <a href="quishing.html">Read the quishing guide &rarr;</a>
         </article>
         <article class="topic-card">
           <span class="topic-card-tag">Supermarket &amp; pharmacy</span>
-          <h3>Allergens &amp; Product Recalls</h3>
+          <h3>Allergens &amp; product recalls</h3>
           <p>Set your personal 14-allergen profile once and get clear recall checks across 7 official authorities.</p>
-          <a href="allergen.html">Explore Allergen &amp; Recall Checks &rarr;</a>
+          <a href="allergen.html">Explore allergen &amp; recall checks &rarr;</a>
         </article>
         <article class="topic-card">
           <span class="topic-card-tag">Bill verification</span>
-          <h3>QR Invoices &amp; GiroCode</h3>
+          <h3>QR invoices &amp; GiroCode</h3>
           <p>Inspect SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix, and UPI offline with IBAN and receipt checks.</p>
-          <a href="invoice.html">Inspect Invoice Protection &rarr;</a>
+          <a href="invoice.html">Inspect invoice protection &rarr;</a>
         </article>
         <article class="topic-card">
           <span class="topic-card-tag">Offline documents</span>
-          <h3>Offline A4 PDF Scanner</h3>
+          <h3>Offline A4 PDF scanner</h3>
           <p>Turn paper pages into searchable A4 PDFs locally on your phone — works even without Google Play Services.</p>
-          <a href="pdf-scanner.html">See Offline PDF Scanning &rarr;</a>
+          <a href="pdf-scanner.html">See offline PDF scanning &rarr;</a>
         </article>
       </div>
+
+      <section class="faq-section" aria-labelledby="faq-heading">
+        <div class="section-header">
+          <h2 id="faq-heading">Frequently asked questions</h2>
+          <p>Straight answers on privacy, offline checks, and how links are handled.</p>
+        </div>
+        <dl class="faq-list">
+        <div class="faq-item">
+          <dt class="faq-question">Does Secure QR Scanner open links automatically?</dt>
+          <dd class="faq-answer">No. Every scanned link stops in a clear review card showing the destination domain and safety check results until you tap to open it.</dd>
+        </div>
+        <div class="faq-item">
+          <dt class="faq-question">Does the app work offline?</dt>
+          <dd class="faq-answer">Yes. QR decoding, Wi-Fi and payment checks, searchable A4 PDF scanning, offline scam checks, and the optional Local Checks Mode all work offline on your device.</dd>
+        </div>
+        <div class="faq-item">
+          <dt class="faq-question">Is there any advertising or user tracking?</dt>
+          <dd class="faq-answer">No. Secure QR Scanner has no ads, no analytics trackers, and no user accounts. Your scan history is encrypted locally on your device.</dd>
+        </div>
+        </dl>
+      </section>
 
       <div class="cta-banner">
         <div class="cta-banner-content">
@@ -308,9 +339,7 @@
           <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
             <span>Get it on Google Play &rarr;</span>
           </a>
-          <a href="https://ko-fi.com/steee001" class="btn-secondary" target="_blank" rel="noopener">
-            <span>Support on Ko-fi</span>
-          </a>
+          <a href="https://ko-fi.com/steee001" class="btn-quiet" target="_blank" rel="noopener">Support on Ko-fi &rarr;</a>
         </div>
       </div>
     </section>
