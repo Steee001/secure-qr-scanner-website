@@ -38,7 +38,15 @@
     "ogDescription": "Révèle la vraie destination des liens courts, vérifie allergènes et rappels RappelConso/UE, contrôle les factures QR et scanne des PDF A4 hors ligne.",
     "heroBadge": "Privé sur votre téléphone · Sans publicité",
     "heroTitle": "Vérifiez les codes QR et codes-barres avant de les ouvrir",
-    "heroLead": "Chaque lien scanné est d'abord vérifié en arrière-plan pour afficher la vraie adresse du site avant d'ouvrir votre navigateur. Vérifie aussi allergènes, rappels de produits, factures QR et documents PDF.",
+    "heroLead": "Chaque lien scanné est d'abord vérifié en arrière-plan pour afficher la vraie adresse du site avant d'ouvrir votre navigateur. Vérifie aussi allergènes, rappels de produits, factures QR et documents PDF, sans publicité ni compte.",
+    "heroReview": {
+      "sourceLabel": "Lien scanné",
+      "redirectLabel": "Destination finale",
+      "checksLabel": "Contrôles",
+      "checksValue": "Redirection révélée · Domaine signalé",
+      "cancelLabel": "Annuler",
+      "openLabel": "Ouvrir quand même"
+    },
     "heroTrust": [
       "Sans création de compte",
       "Vérifications hors ligne intégrées",
@@ -76,12 +84,12 @@
       }
     ],
     "realworldAlt": "Code QR public affiché dans l'espace urbain",
-    "realworldCaption": "Les codes QR publics sur les horodateurs ou affiches peuvent facilement être recouverts d'autocollants frauduleux.",
+    "realworldCaption": "Les codes QR publics sur les horodateurs ou affiches peuvent facilement être recouverts d'autocollants frauduleux",
     "realworldHeading": "Repérez les faux autocollants au quotidien",
     "realworldP1": "Des fraudeurs collent de faux codes QR sur les horodateurs, bornes de recharge et tables de restaurant. Une caméra classique ouvre immédiatement la fausse page de paiement.",
     "realworldP2": "Secure QR Scanner s'arrête d'abord sur une fiche claire, affiche le vrai domaine et attend votre accord explicite.",
     "capHeading": "Des outils du quotidien pensés pour la clarté et la vie privée",
-    "capLead": "Une application simple pour vos liens, courses, factures et documents privés — rien ne s'exécute à votre insu.",
+    "capLead": "Une application pour vos liens, courses, factures et documents privés",
     "capabilities": [
       {
         "title": "Protection contre le quishing et le phishing",
@@ -109,41 +117,41 @@
       }
     ],
     "guidesHeading": "Guides pratiques pour le quotidien",
-    "guidesLead": "Découvrez en détail comment chaque vérification vous protège.",
+    "guidesLead": "Découvrez en détail comment chaque vérification vous protège",
     "guides": [
       {
         "tag": "Sécurité des liens",
         "title": "Guide anti-quishing",
-        "body": "Comment les faux autocollants QR, liens courts et domaines trompeurs sont bloqués avant connexion.",
+        "body": "Comment les faux autocollants QR, liens courts et domaines trompeurs sont bloqués avant connexion",
         "linkLabel": "Lire le guide quishing",
         "href": "quishing.html"
       },
       {
         "tag": "Supermarché et pharmacie",
         "title": "Allergènes et rappels produits",
-        "body": "Réglez votre profil de 14 allergènes UE une fois et vérifiez les rappels de 7 autorités officielles.",
+        "body": "Réglez votre profil de 14 allergènes UE une fois et vérifiez les rappels de 7 autorités officielles",
         "linkLabel": "Voir allergènes et rappels",
         "href": "allergen.html"
       },
       {
         "tag": "Sécurité des paiements",
         "title": "Factures QR et GiroCode",
-        "body": "Contrôlez SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix et UPI hors ligne avec vérification IBAN.",
+        "body": "Contrôlez SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix et UPI hors ligne avec vérification IBAN",
         "linkLabel": "Voir la protection factures",
         "href": "invoice.html"
       },
       {
         "tag": "Documents hors ligne",
         "title": "Scanner PDF A4 hors ligne",
-        "body": "Numérisez vos documents en PDF A4 consultables sur votre téléphone — même sans Google Play Services.",
+        "body": "Numérisez vos documents en PDF A4 consultables sur votre téléphone, même sans Google Play Services",
         "linkLabel": "Découvrir le scan PDF",
         "href": "pdf-scanner.html"
       }
     ],
     "faqHeading": "Questions fréquentes",
-    "faqLead": "Réponses claires sur la confidentialité, les contrôles hors ligne et l'ouverture des liens.",
+    "faqLead": "Réponses claires sur la confidentialité, les contrôles hors ligne et l'ouverture des liens",
     "ctaHeading": "Scannez sereinement chaque jour",
-    "ctaBody": "Gratuit sur Google Play, sans publicité, sans compte et avec aperçu clair avant chaque ouverture.",
+    "ctaBody": "Gratuit sur Google Play, sans publicité, sans compte et avec aperçu clair avant chaque ouverture",
     "faq": [
       {
         "q": "Secure QR Scanner ouvre-t-il les liens automatiquement ?",

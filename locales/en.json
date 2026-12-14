@@ -38,7 +38,15 @@
     "ogDescription": "Check QR links before your browser opens, inspect food allergens and recalls, verify SEPA GiroCode and Swiss QR-Bill invoices, and scan offline A4 PDFs.",
     "heroBadge": "Private on your phone · Zero ads",
     "heroTitle": "Check QR codes and barcodes before they open",
-    "heroLead": "Every scanned link is checked in the background first, so you always see the real website address before your browser opens. Also checks food allergens, product recalls, QR invoices, and paper PDFs.",
+    "heroLead": "Checks every QR link, redirect chain, and domain on your device before your browser opens. Also inspects food allergens, product recalls, QR invoices, and paper PDFs with zero ads or tracking.",
+    "heroReview": {
+      "sourceLabel": "Scanned URL",
+      "redirectLabel": "Final destination",
+      "checksLabel": "Checks",
+      "checksValue": "Redirect unmasked · Domain flagged",
+      "cancelLabel": "Cancel",
+      "openLabel": "Open anyway"
+    },
     "heroTrust": [
       "Works without an account",
       "Offline checks built in",
@@ -76,12 +84,12 @@
       }
     ],
     "realworldAlt": "Public QR code posted on outdoor street infrastructure",
-    "realworldCaption": "Public QR codes on parking meters or posters can easily be covered with fake stickers.",
+    "realworldCaption": "Public QR codes on parking meters or posters can easily be covered with fake stickers",
     "realworldHeading": "Spot sticker scams in everyday places",
     "realworldP1": "Scammers increasingly paste fake QR stickers over real parking meters, EV chargers, and restaurant menus. A regular camera app opens the fake payment page immediately.",
     "realworldP2": "Secure QR Scanner stops at a clear review card first, shows the true destination domain, and waits for your explicit tap before opening anything.",
-    "capHeading": "Everyday tools built around clarity and privacy",
-    "capLead": "One clean app for links, groceries, paper bills, and private documents — nothing runs behind your back.",
+    "capHeading": "Everyday tools built for clarity and privacy",
+    "capLead": "One app for links, groceries, paper bills, and private documents",
     "capabilities": [
       {
         "title": "Link and sticker protection",
@@ -109,41 +117,41 @@
       }
     ],
     "guidesHeading": "Practical guides for everyday scanning",
-    "guidesLead": "See how each built-in check protects you in daily life.",
+    "guidesLead": "See how each built-in check protects you in daily life",
     "guides": [
       {
         "tag": "Link safety",
         "title": "Quishing defense guide",
-        "body": "How fake QR stickers, short links, and look-alike domains are caught before your browser connects.",
+        "body": "How fake QR stickers, short links, and look-alike domains are caught before your browser connects",
         "linkLabel": "Read the quishing guide",
         "href": "quishing.html"
       },
       {
         "tag": "Supermarket & pharmacy",
         "title": "Allergens & product recalls",
-        "body": "Set your personal 14-allergen profile once and get clear recall checks across 7 official authorities.",
+        "body": "Set your personal 14-allergen profile once and get clear recall checks across 7 official authorities",
         "linkLabel": "Explore allergen & recall checks",
         "href": "allergen.html"
       },
       {
         "tag": "Bill verification",
         "title": "QR invoices & GiroCode",
-        "body": "Inspect SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix, and UPI offline with IBAN and receipt checks.",
+        "body": "Inspect SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix, and UPI offline with IBAN and receipt checks",
         "linkLabel": "Inspect invoice protection",
         "href": "invoice.html"
       },
       {
         "tag": "Offline documents",
         "title": "Offline A4 PDF scanner",
-        "body": "Turn paper pages into searchable A4 PDFs locally on your phone — works even without Google Play Services.",
+        "body": "Turn paper pages into searchable A4 PDFs locally on your phone, even without Google Play Services",
         "linkLabel": "See offline PDF scanning",
         "href": "pdf-scanner.html"
       }
     ],
     "faqHeading": "Frequently asked questions",
-    "faqLead": "Straight answers on privacy, offline checks, and how links are handled.",
+    "faqLead": "Straight answers on privacy, offline checks, and how links are handled",
     "ctaHeading": "Scan calmly every day",
-    "ctaBody": "Free on Google Play with zero ads, no user accounts, and clear link previews before anything opens.",
+    "ctaBody": "Free on Google Play with zero ads, no user accounts, and clear link previews before anything opens",
     "faq": [
       {
         "q": "Does Secure QR Scanner open links automatically?",

@@ -38,7 +38,15 @@
     "ogDescription": "Zeigt, wohin Kurzlinks wirklich führen, prüft Allergene und Rückrufe, entlarvt manipulierte QR-Rechnungen und scannt A4-PDFs direkt auf dem Gerät.",
     "heroBadge": "Privat auf deinem Gerät · Keine Werbung",
     "heroTitle": "QR-Codes und Barcodes erst prüfen, dann öffnen",
-    "heroLead": "Jeder gescannte Link wird zuerst im Hintergrund geprüft, damit du vor dem Öffnen die echte Zieladresse siehst. Außerdem prüft die App Lebensmittelallergene, amtliche Rückrufe, QR-Rechnungen und Papierdokumente.",
+    "heroLead": "Jeder gescannte Link wird zuerst im Hintergrund geprüft, damit du vor dem Öffnen die echte Zieladresse siehst. Prüft außerdem Lebensmittelallergene, amtliche Rückrufe, QR-Rechnungen und Papierdokumente – ohne Werbung oder Konto.",
+    "heroReview": {
+      "sourceLabel": "Gescannter Link",
+      "redirectLabel": "Endgültiges Ziel",
+      "checksLabel": "Prüfung",
+      "checksValue": "Weiterleitung aufgelöst · Domain markiert",
+      "cancelLabel": "Abbrechen",
+      "openLabel": "Trotzdem öffnen"
+    },
     "heroTrust": [
       "Ohne Konto nutzbar",
       "Auch offline einsatzbereit",
@@ -76,12 +84,12 @@
       }
     ],
     "realworldAlt": "Öffentlich angebrachter QR-Code im Straßenraum",
-    "realworldCaption": "Öffentliche QR-Codes an Parkautomaten oder Plakaten lassen sich leicht mit gefälschten Aufklebern überkleben.",
+    "realworldCaption": "Öffentliche QR-Codes an Parkautomaten oder Plakaten lassen sich leicht mit gefälschten Aufklebern überkleben",
     "realworldHeading": "Überklebte QR-Fallen im Alltag erkennen",
     "realworldP1": "Immer häufiger überkleben Betrüger echte QR-Codes an Parkscheinautomaten, Ladesäulen oder Speisekarten mit eigenen Aufklebern. Eine normale Kamera-App öffnet die gefälschte Bezahlseite sofort.",
     "realworldP2": "Secure QR Scanner hält vor dem Öffnen mit einer übersichtlichen Prüfkarte an, zeigt das echte Ziel und wartet auf deine bewusste Bestätigung.",
-    "capHeading": "Alltagswerkzeuge mit Fokus auf Klarheit und Datenschutz",
-    "capLead": "Eine aufgeräumte App für Links, Einkauf, Rechnungen und private Dokumente — nichts läuft unbemerkt im Hintergrund.",
+    "capHeading": "Alltagswerkzeuge für Klarheit und Datenschutz",
+    "capLead": "Eine App für Links, Einkauf, Rechnungen und private Dokumente",
     "capabilities": [
       {
         "title": "Schutz vor Quishing & Phishing",
@@ -109,41 +117,41 @@
       }
     ],
     "guidesHeading": "Praxisratgeber für den Alltag",
-    "guidesLead": "Erfahre im Detail, wie dich jede eingebaute Schutzfunktion im Alltag unterstützt.",
+    "guidesLead": "Wie dich jede eingebaute Schutzfunktion im Alltag unterstützt",
     "guides": [
       {
         "tag": "Link-Schutz",
         "title": "Quishing-Ratgeber",
-        "body": "Wie gefälschte QR-Aufkleber, Kurzlinks und täuschende Domains vor dem Öffnen entlarvt werden.",
+        "body": "Wie gefälschte QR-Aufkleber, Kurzlinks und täuschende Domains vor dem Öffnen entlarvt werden",
         "linkLabel": "Quishing-Ratgeber lesen",
         "href": "quishing.html"
       },
       {
         "tag": "Supermarkt & Apotheke",
         "title": "Allergene & Produktrückrufe",
-        "body": "Persönlichen 14-Allergene-Wächter einmal einstellen und Rückrufe von 7 Behörden präzise prüfen.",
+        "body": "Persönlichen 14-Allergene-Wächter einmal einstellen und Rückrufe von 7 Behörden präzise prüfen",
         "linkLabel": "Allergen- & Rückruf-Check ansehen",
         "href": "allergen.html"
       },
       {
         "tag": "Zahlungssicherheit",
         "title": "QR-Rechnungen & GiroCode",
-        "body": "SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix und UPI offline mit IBAN- und Belegprüfung kontrollieren.",
+        "body": "SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix und UPI offline mit IBAN- und Belegprüfung kontrollieren",
         "linkLabel": "Rechnungsschutz entdecken",
         "href": "invoice.html"
       },
       {
         "tag": "Offline-Dokumente",
         "title": "Offline-A4-PDF-Scanner",
-        "body": "Mehrseitige Dokumente lokal in durchsuchbare A4-PDFs umwandeln — auch ganz ohne Google Play Services.",
+        "body": "Mehrseitige Dokumente lokal in durchsuchbare A4-PDFs umwandeln — auch ohne Google Play Services",
         "linkLabel": "Offline-PDF-Scan ansehen",
         "href": "pdf-scanner.html"
       }
     ],
     "faqHeading": "Häufige Fragen",
-    "faqLead": "Klare Antworten zu Datenschutz, Offline-Prüfung und dem Öffnen von Links.",
+    "faqLead": "Klare Antworten zu Datenschutz, Offline-Prüfung und dem Öffnen von Links",
     "ctaHeading": "Entspannt scannen im Alltag",
-    "ctaBody": "Kostenlos bei Google Play — ohne Werbung, ohne Nutzerkonto und mit klarer Link-Vorschau vor jedem Öffnen.",
+    "ctaBody": "Kostenlos bei Google Play — ohne Werbung, ohne Nutzerkonto und mit klarer Link-Vorschau vor jedem Öffnen",
     "faq": [
       {
         "q": "Öffnet Secure QR Scanner gescannte Links automatisch?",

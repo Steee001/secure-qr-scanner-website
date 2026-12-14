@@ -88,13 +88,13 @@
     <a href="#main-content" class="skip-link visually-hidden">Ir al contenido principal</a>
     <div class="nav-container">
       <a href="index.html" class="logo">
-        <img src="../icon.png" alt="" width="36" height="36">
+        <img src="../icon.png" alt="" width="28" height="28">
         <span>Secure QR Scanner</span>
       </a>
       <div class="header-controls">
         <nav class="site-nav" aria-label="Navegación principal">
           <button class="menu-button" type="button" popovertarget="site-menu" popovertargetaction="toggle" aria-controls="site-menu" aria-expanded="false">
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><line x1="4" y1="6" x2="20" y2="6"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="18" x2="20" y2="18"/></svg>
             <span>Menú</span>
           </button>
           <ul id="site-menu" class="site-menu" popover="auto">
@@ -105,13 +105,13 @@
           <li><a href="quishing.html">Quishing</a></li>
           <li><a href="../privacy.html">Privacidad</a></li>
           <li><a href="feedback.html">Comentarios</a></li>
-            <li><a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="nav-cta" target="_blank" rel="noopener">Descargar &rarr;</a></li>
+            <li><a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="nav-cta" target="_blank" rel="noopener">Descargar</a></li>
           </ul>
         </nav>
         <div class="lang-switcher">
           <button class="lang-button" type="button" popovertarget="lang-menu" popovertargetaction="toggle" aria-controls="lang-menu" aria-expanded="false" aria-label="Elegir idioma">
             <span>ES</span>
-            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </button>
           <ul id="lang-menu" class="lang-menu" popover="auto" aria-label="Idioma">
             <li><a href="../" hreflang="en" lang="en"><span>English</span><span class="lang-code">EN</span></a></li>
@@ -129,17 +129,11 @@
   <main id="main-content" tabindex="-1">
     <section class="hero">
       <div class="hero-copy">
-        <span class="hero-badge">Privado en tu móvil · Sin anuncios</span>
         <h1>Comprueba códigos QR y de barras antes de abrirlos</h1>
-        <p class="hero-lead">Cada enlace escaneado se revisa primero en segundo plano para que veas la dirección web real antes de abrir el navegador. También revisa alérgenos, retiradas de productos, facturas QR y documentos PDF.</p>
-        <ul class="hero-trust-list">
-          <li>Sin cuenta de usuario</li>
-          <li>Comprobaciones sin conexión</li>
-          <li>Sin anuncios ni rastreo</li>
-        </ul>
+        <p class="hero-lead">Cada enlace escaneado se revisa primero en segundo plano para que veas la dirección web real antes de abrir el navegador. También revisa alérgenos, retiradas de productos, facturas QR y documentos PDF, sin anuncios ni cuentas.</p>
         <div class="hero-actions">
           <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
-            <span>Disponible en Google Play &rarr;</span>
+            <span>Disponible en Google Play</span>
           </a>
           <a href="https://ko-fi.com/steee001" class="btn-secondary" target="_blank" rel="noopener">
             <span>Apoyar en Ko-fi</span>
@@ -147,11 +141,32 @@
         </div>
       </div>
       <div class="hero-showcase">
-        <div class="phone-showcase">
-          <img src="../preview.png" alt="Pantalla de Secure QR Scanner mostrando un aviso claro antes de abrir un enlace" width="340" height="604" fetchpriority="high">
-          <div class="phone-showcase-caption">
-            <span>Revisión antes de abrir</span>
-            <span class="phone-showcase-status">Resumen claro</span>
+        <div class="review-card" role="region" aria-label="Revisión antes de abrir">
+          <div class="review-card-head">
+            <span class="review-card-title">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+              <span>Revisión antes de abrir</span>
+            </span>
+            <span class="review-status-tag">En pausa segura</span>
+          </div>
+          <div class="review-card-body">
+            <div class="review-field">
+              <span class="review-label">Enlace escaneado</span>
+              <div class="review-url-line muted"><code>https://<span class="shortlink">bit.ly/3xParquimetro</span></code></div>
+            </div>
+            <div class="review-field">
+              <span class="review-label">Destino final</span>
+              <div class="review-url-line"><code>&rarr; <span class="subdomain">pago-parking.</span><span class="domain-highlight">portal-falso.example</span>/pay</code></div>
+            </div>
+            <div class="review-domain-banner"><code>Dominio principal: <span class="domain-highlight">portal-falso.example</span></code></div>
+            <div class="review-check-row">
+              <span class="review-check-label">Análisis</span>
+              <span class="review-check-val"><span class="status-dot" aria-hidden="true"></span>Redirección revelada · Dominio marcado</span>
+            </div>
+          </div>
+          <div class="review-card-actions" aria-hidden="true">
+            <span class="review-btn-ghost">Cancelar</span>
+            <span class="review-btn-blocked">Abrir de todos modos</span>
           </div>
         </div>
       </div>
@@ -208,7 +223,7 @@
       <div class="realworld-section">
         <figure class="realworld-image-card">
           <img src="../assets/sanisale-com-quick-response-code-groningen-2019.jpg" width="1920" height="1080" alt="Código QR público colocado en mobiliario urbano" loading="lazy" decoding="async">
-          <figcaption>Los códigos QR en parquímetros o carteles pueden cubrirse fácilmente con pegatinas falsas.</figcaption>
+          <figcaption>Los códigos QR en parquímetros o carteles pueden cubrirse fácilmente con pegatinas falsas</figcaption>
         </figure>
         <div class="realworld-copy">
           <h3>Detecta trampas con pegatinas en el día a día</h3>
@@ -219,11 +234,11 @@
 
       <div class="section-header">
         <h2>Herramientas cotidianas centradas en claridad y privacidad</h2>
-        <p>Una sola app limpia para enlaces, supermercado, facturas y documentos privados — nada se ejecuta a tus espaldas.</p>
+        <p>Una sola app para enlaces, supermercado, facturas y documentos privados</p>
       </div>
       <div class="narrative-capabilities">
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="3" y="15" width="6" height="6" rx="1"/><path d="m14 17 2 2 5-5"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="3" y="15" width="6" height="6" rx="1"/><path d="m14 17 2 2 5-5"/></svg></div>
           <div class="capability-heading">
             <h3>Protección contra Quishing y Phishing</h3>
           </div>
@@ -232,7 +247,7 @@
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
           <div class="capability-heading">
             <h3>Revisa enlaces desde cualquier app</h3>
           </div>
@@ -241,7 +256,7 @@
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 20 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13a10 10 0 0 1 14 0"/><path d="M8.5 16.5a5 5 0 0 1 7 0"/><path d="M2 8.82a15 15 0 0 1 20 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg></div>
           <div class="capability-heading">
             <h3>Revisión de Wi-Fi, contactos y calendario</h3>
           </div>
@@ -250,7 +265,7 @@
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5v14"/><path d="M8 5v14"/><path d="M12 5v14"/><path d="M17 5v14"/><path d="M21 5v14"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5v14"/><path d="M8 5v14"/><path d="M12 5v14"/><path d="M17 5v14"/><path d="M21 5v14"/></svg></div>
           <div class="capability-heading">
             <h3>Códigos de barras, alérgenos y retiradas</h3>
           </div>
@@ -259,7 +274,7 @@
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
           <div class="capability-heading">
             <h3>Facturas QR y PDF A4 con búsqueda</h3>
           </div>
@@ -268,7 +283,7 @@
           </div>
         </div>
         <div class="capability-row">
-          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
+          <div class="capability-glyph" aria-hidden="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
           <div class="capability-heading">
             <h3>Historial cifrado en el dispositivo</h3>
           </div>
@@ -280,31 +295,31 @@
 
       <div class="section-header section-header-spaced">
         <h2>Guías prácticas para el uso diario</h2>
-        <p>Descubre cómo te protege cada comprobación en la vida cotidiana.</p>
+        <p>Descubre cómo te protege cada comprobación en la vida cotidiana</p>
       </div>
       <div class="topic-grid">
         <article class="topic-card">
           <span class="topic-card-tag">Seguridad de enlaces</span>
           <h3>Guía contra el Quishing</h3>
-          <p>Cómo detectar pegatinas QR falsas, enlaces acortados y dominios engañosos antes de conectar.</p>
+          <p>Cómo detectar pegatinas QR falsas, enlaces acortados y dominios engañosos antes de conectar</p>
           <a href="quishing.html">Leer guía de Quishing &rarr;</a>
         </article>
         <article class="topic-card">
           <span class="topic-card-tag">Supermercado y farmacia</span>
           <h3>Alérgenos y retiradas</h3>
-          <p>Configura tus 14 alérgenos UE una vez y consulta retiradas oficiales de 7 autoridades.</p>
+          <p>Configura tus 14 alérgenos UE una vez y consulta retiradas oficiales de 7 autoridades</p>
           <a href="allergen.html">Ver alérgenos y retiradas &rarr;</a>
         </article>
         <article class="topic-card">
           <span class="topic-card-tag">Pagos seguros</span>
           <h3>Facturas QR y GiroCode</h3>
-          <p>Revisa SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix y UPI sin conexión con validación IBAN.</p>
+          <p>Revisa SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix y UPI sin conexión con validación IBAN</p>
           <a href="invoice.html">Ver protección de facturas &rarr;</a>
         </article>
         <article class="topic-card">
           <span class="topic-card-tag">Documentos sin conexión</span>
           <h3>Escáner PDF A4 sin conexión</h3>
-          <p>Convierte páginas en papel en PDF A4 con búsqueda en tu teléfono — incluso sin Google Play Services.</p>
+          <p>Convierte páginas en papel en PDF A4 con búsqueda en tu teléfono, incluso sin Google Play Services</p>
           <a href="pdf-scanner.html">Ver escáner PDF sin conexión &rarr;</a>
         </article>
       </div>
@@ -312,7 +327,7 @@
       <section class="faq-section" aria-labelledby="faq-heading">
         <div class="section-header">
           <h2 id="faq-heading">Preguntas frecuentes</h2>
-          <p>Respuestas claras sobre privacidad, funciones sin conexión y revisión de enlaces.</p>
+          <p>Respuestas claras sobre privacidad, funciones sin conexión y revisión de enlaces</p>
         </div>
         <dl class="faq-list">
         <div class="faq-item">
@@ -333,13 +348,13 @@
       <div class="cta-banner">
         <div class="cta-banner-content">
           <h2>Escanea con tranquilidad cada día</h2>
-          <p>Gratis en Google Play, sin anuncios, sin cuentas y con vista previa clara antes de abrir nada.</p>
+          <p>Gratis en Google Play, sin anuncios, sin cuentas y con vista previa clara antes de abrir nada</p>
         </div>
         <div class="cta-banner-actions">
           <a href="https://play.google.com/store/apps/details?id=com.steee001.secureqrscanner" class="btn-primary" target="_blank" rel="noopener">
-            <span>Disponible en Google Play &rarr;</span>
+            <span>Disponible en Google Play</span>
           </a>
-          <a href="https://ko-fi.com/steee001" class="btn-quiet" target="_blank" rel="noopener">Apoyar en Ko-fi &rarr;</a>
+          <a href="https://ko-fi.com/steee001" class="btn-quiet" target="_blank" rel="noopener">Apoyar en Ko-fi</a>
         </div>
       </div>
     </section>

@@ -38,7 +38,15 @@
     "ogDescription": "Descubre a dónde llevan los enlaces acortados, revisa alérgenos y retiradas de productos, verifica facturas QR y escanea PDF A4 sin conexión.",
     "heroBadge": "Privado en tu móvil · Sin anuncios",
     "heroTitle": "Comprueba códigos QR y de barras antes de abrirlos",
-    "heroLead": "Cada enlace escaneado se revisa primero en segundo plano para que veas la dirección web real antes de abrir el navegador. También revisa alérgenos, retiradas de productos, facturas QR y documentos PDF.",
+    "heroLead": "Cada enlace escaneado se revisa primero en segundo plano para que veas la dirección web real antes de abrir el navegador. También revisa alérgenos, retiradas de productos, facturas QR y documentos PDF, sin anuncios ni cuentas.",
+    "heroReview": {
+      "sourceLabel": "Enlace escaneado",
+      "redirectLabel": "Destino final",
+      "checksLabel": "Análisis",
+      "checksValue": "Redirección revelada · Dominio marcado",
+      "cancelLabel": "Cancelar",
+      "openLabel": "Abrir de todos modos"
+    },
     "heroTrust": [
       "Sin cuenta de usuario",
       "Comprobaciones sin conexión",
@@ -76,12 +84,12 @@
       }
     ],
     "realworldAlt": "Código QR público colocado en mobiliario urbano",
-    "realworldCaption": "Los códigos QR en parquímetros o carteles pueden cubrirse fácilmente con pegatinas falsas.",
+    "realworldCaption": "Los códigos QR en parquímetros o carteles pueden cubrirse fácilmente con pegatinas falsas",
     "realworldHeading": "Detecta trampas con pegatinas en el día a día",
     "realworldP1": "Cada vez más estafadores colocan pegatinas QR falsas sobre parquímetros, cargadores eléctricos o mesas de restaurantes. Una cámara normal abre la web falsa al instante.",
     "realworldP2": "Secure QR Scanner se detiene primero en una tarjeta clara, muestra el dominio real y espera tu confirmación antes de abrir nada.",
     "capHeading": "Herramientas cotidianas centradas en claridad y privacidad",
-    "capLead": "Una sola app limpia para enlaces, supermercado, facturas y documentos privados — nada se ejecuta a tus espaldas.",
+    "capLead": "Una sola app para enlaces, supermercado, facturas y documentos privados",
     "capabilities": [
       {
         "title": "Protección contra Quishing y Phishing",
@@ -109,41 +117,41 @@
       }
     ],
     "guidesHeading": "Guías prácticas para el uso diario",
-    "guidesLead": "Descubre cómo te protege cada comprobación en la vida cotidiana.",
+    "guidesLead": "Descubre cómo te protege cada comprobación en la vida cotidiana",
     "guides": [
       {
         "tag": "Seguridad de enlaces",
         "title": "Guía contra el Quishing",
-        "body": "Cómo detectar pegatinas QR falsas, enlaces acortados y dominios engañosos antes de conectar.",
+        "body": "Cómo detectar pegatinas QR falsas, enlaces acortados y dominios engañosos antes de conectar",
         "linkLabel": "Leer guía de Quishing",
         "href": "quishing.html"
       },
       {
         "tag": "Supermercado y farmacia",
         "title": "Alérgenos y retiradas",
-        "body": "Configura tus 14 alérgenos UE una vez y consulta retiradas oficiales de 7 autoridades.",
+        "body": "Configura tus 14 alérgenos UE una vez y consulta retiradas oficiales de 7 autoridades",
         "linkLabel": "Ver alérgenos y retiradas",
         "href": "allergen.html"
       },
       {
         "tag": "Pagos seguros",
         "title": "Facturas QR y GiroCode",
-        "body": "Revisa SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix y UPI sin conexión con validación IBAN.",
+        "body": "Revisa SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix y UPI sin conexión con validación IBAN",
         "linkLabel": "Ver protección de facturas",
         "href": "invoice.html"
       },
       {
         "tag": "Documentos sin conexión",
         "title": "Escáner PDF A4 sin conexión",
-        "body": "Convierte páginas en papel en PDF A4 con búsqueda en tu teléfono — incluso sin Google Play Services.",
+        "body": "Convierte páginas en papel en PDF A4 con búsqueda en tu teléfono, incluso sin Google Play Services",
         "linkLabel": "Ver escáner PDF sin conexión",
         "href": "pdf-scanner.html"
       }
     ],
     "faqHeading": "Preguntas frecuentes",
-    "faqLead": "Respuestas claras sobre privacidad, funciones sin conexión y revisión de enlaces.",
+    "faqLead": "Respuestas claras sobre privacidad, funciones sin conexión y revisión de enlaces",
     "ctaHeading": "Escanea con tranquilidad cada día",
-    "ctaBody": "Gratis en Google Play, sin anuncios, sin cuentas y con vista previa clara antes de abrir nada.",
+    "ctaBody": "Gratis en Google Play, sin anuncios, sin cuentas y con vista previa clara antes de abrir nada",
     "faq": [
       {
         "q": "¿Secure QR Scanner abre enlaces automáticamente?",

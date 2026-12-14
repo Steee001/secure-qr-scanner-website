@@ -38,7 +38,15 @@
     "ogDescription": "Mostra para onde links encurtados levam, confere alergênicos e recalls, valida Pix e Boletos offline e gera PDFs A4 no celular.",
     "heroBadge": "Privado no seu celular · Sem anúncios",
     "heroTitle": "Confira códigos QR e códigos de barras antes de abrir",
-    "heroLead": "Todo link escaneado passa primeiro por uma verificação em segundo plano para você enxergar o site real antes de abrir o navegador. Também confere alergênicos, recalls, Pix, boletos e documentos PDF.",
+    "heroLead": "Todo link escaneado passa primeiro por uma verificação em segundo plano para você enxergar o site real antes de abrir o navegador. Também confere alergênicos, recalls, Pix, boletos e documentos PDF, sem anúncios nem conta.",
+    "heroReview": {
+      "sourceLabel": "Link escaneado",
+      "redirectLabel": "Destino final",
+      "checksLabel": "Verificação",
+      "checksValue": "Redirecionamento revelado · Domínio marcado",
+      "cancelLabel": "Cancelar",
+      "openLabel": "Abrir mesmo assim"
+    },
     "heroTrust": [
       "Sem precisar de conta",
       "Funciona também offline",
@@ -76,12 +84,12 @@
       }
     ],
     "realworldAlt": "Código QR público em mobiliário urbano",
-    "realworldCaption": "Códigos QR em parquímetros ou cartazes podem ser facilmente cobertos com adesivos falsos.",
+    "realworldCaption": "Códigos QR em parquímetros ou cartazes podem ser facilmente cobertos com adesivos falsos",
     "realworldHeading": "Identifique adesivos falsos no dia a dia",
     "realworldP1": "Golpistas colam adesivos falsos sobre códigos QR verdadeiros em estacionamentos, carregadores e mesas de restaurantes. A câmera comum abre a página falsa na hora.",
     "realworldP2": "O Secure QR Scanner para antes em um cartão claro, mostra o domínio real e aguarda seu toque para abrir.",
     "capHeading": "Recursos do dia a dia com foco em clareza e privacidade",
-    "capLead": "Um aplicativo organizado para links, mercado, pagamentos e documentos pessoais — nada roda escondido.",
+    "capLead": "Um aplicativo para links, mercado, pagamentos e documentos pessoais",
     "capabilities": [
       {
         "title": "Proteção contra Quishing e Phishing",
@@ -109,41 +117,41 @@
       }
     ],
     "guidesHeading": "Guias práticos para usar todos os dias",
-    "guidesLead": "Entenda como cada verificação integrada protege você no cotidiano.",
+    "guidesLead": "Entenda como cada verificação integrada protege você no cotidiano",
     "guides": [
       {
         "tag": "Segurança de links",
         "title": "Guia contra Quishing",
-        "body": "Como adesivos falsos, links curtos e domínios imitadores são identificados antes da conexão.",
+        "body": "Como adesivos falsos, links curtos e domínios imitadores são identificados antes da conexão",
         "linkLabel": "Ler guia de Quishing",
         "href": "quishing.html"
       },
       {
         "tag": "Mercado e farmácia",
         "title": "Alergênicos e recalls",
-        "body": "Configure seus 14 alergênicos uma vez e confira alertas oficiais de 7 autoridades.",
+        "body": "Configure seus 14 alergênicos uma vez e confira alertas oficiais de 7 autoridades",
         "linkLabel": "Ver alergênicos e recalls",
         "href": "allergen.html"
       },
       {
         "tag": "Segurança em pagamentos",
         "title": "Pix, Boleto e faturas QR",
-        "body": "Valide Pix, Boleto, SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD e UPI offline antes de transferir.",
+        "body": "Valide Pix, Boleto, SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD e UPI offline antes de transferir",
         "linkLabel": "Ver proteção de pagamentos",
         "href": "invoice.html"
       },
       {
         "tag": "Documentos offline",
         "title": "Scanner PDF A4 offline",
-        "body": "Transforme páginas em papel em PDFs A4 pesquisáveis no celular — funciona até sem Google Play Services.",
+        "body": "Transforme páginas em papel em PDFs A4 pesquisáveis no celular, até sem Google Play Services",
         "linkLabel": "Ver scanner PDF offline",
         "href": "pdf-scanner.html"
       }
     ],
     "faqHeading": "Perguntas frequentes",
-    "faqLead": "Respostas diretas sobre privacidade, verificações offline e abertura de links.",
+    "faqLead": "Respostas diretas sobre privacidade, verificações offline e abertura de links",
     "ctaHeading": "Escaneie com tranquilidade todos os dias",
-    "ctaBody": "Gratuito no Google Play, sem anúncios, sem conta e com prévia clara antes de abrir qualquer link.",
+    "ctaBody": "Gratuito no Google Play, sem anúncios, sem conta e com prévia clara antes de abrir qualquer link",
     "faq": [
       {
         "q": "O Secure QR Scanner abre links automaticamente?",
