@@ -36,7 +36,6 @@
     "description": "Aplicativo Android gratuito para escanear códigos QR e códigos de barras que verifica links antes de abrir, alerta sobre alergênicos e recalls, confere Pix e boletos offline e cria PDFs A4 pesquisáveis sem anúncios.",
     "ogTitle": "Secure QR Scanner | Confira códigos QR, códigos de barras e links antes de abrir",
     "ogDescription": "Mostra para onde links encurtados levam, confere alergênicos e recalls, valida Pix e Boletos offline e gera PDFs A4 no celular.",
-    "heroBadge": "Privado no seu celular · Sem anúncios",
     "heroTitle": "Confira códigos QR e códigos de barras antes de abrir",
     "heroLead": "Todo link escaneado passa primeiro por uma verificação em segundo plano para você enxergar o site real antes de abrir o navegador. Também confere alergênicos, recalls, Pix, boletos e documentos PDF, sem anúncios nem conta.",
     "heroReview": {
@@ -47,14 +46,7 @@
       "cancelLabel": "Cancelar",
       "openLabel": "Abrir mesmo assim"
     },
-    "heroTrust": [
-      "Sem precisar de conta",
-      "Funciona também offline",
-      "Zero anúncios ou rastreamento"
-    ],
-    "heroPreviewAlt": "Tela do Secure QR Scanner exibindo aviso claro antes de abrir um link",
     "heroPreviewLabel": "Conferência antes de abrir",
-    "heroPreviewStatus": "Resumo claro",
     "stepsHeading": "Como cada link é verificado em três passos simples",
     "stepsLead": "Golpistas escondem sites falsos atrás de links encurtados e adesivos colados por cima de códigos QR reais. O Secure QR Scanner mostra o destino real antes de abrir qualquer página.",
     "steps": [
@@ -105,7 +97,7 @@
       },
       {
         "title": "Códigos de barras, alergênicos e recalls",
-        "body": "Consulte Nutri-Score, seu alerta pessoal de 14 alergênicos, validade GS1, ISBN de livros e música e recalls de EU Safety Gate, RASFF, openFDA, CPSC, lebensmittelwarnung.de, RappelConso e UK FSA."
+        "body": "Consulte Nutri-Score, seu alerta pessoal de 14 alergênicos, validade GS1, livros por ISBN, códigos de música e recalls de EU Safety Gate, RASFF, openFDA, CPSC, lebensmittelwarnung.de, RappelConso e UK FSA."
       },
       {
         "title": "Pix, Boleto, faturas QR e PDFs A4",
@@ -113,7 +105,7 @@
       },
       {
         "title": "Histórico criptografado no celular",
-        "body": "Seu histórico fica fortemente criptografado no seu celular, nunca na nuvem. O modo de privacidade bloqueia capturas de tela e o modo de verificação local desativa acessos automáticos à internet."
+        "body": "Seu histórico fica criptografado no seu celular, nunca na nuvem. O modo de privacidade bloqueia capturas de tela e o modo de verificação local desativa acessos automáticos à internet."
       }
     ],
     "guidesHeading": "Guias práticos para usar todos os dias",
@@ -196,7 +188,7 @@
     ],
     "callout": "<strong>Compatível com o modo de verificação local:</strong> Formatos de código, validade GS1 e histórico continuam legíveis offline. No modo local, buscas externas ficam desativadas.",
     "ctaHeading": "Faça compras com mais clareza",
-    "ctaBody": "Gratuito no Google Play, sem rastreadores, sem anúncios e com fontes oficiais.",
+    "ctaBody": "Gratuito no Google Play, sem rastreadores, sem anúncios e com fontes oficiais",
     "ctaSecondary": "Voltar à visão geral"
   },
   "invoice": {
@@ -231,7 +223,7 @@
     "sec3Heading": "Crie cartões de pagamento Pix e placas A4 offline",
     "sec3Body": "Pequenos negócios, associações e anfitriões podem gerar códigos QR Pix, SEPA GiroCode, Swiss QR-Bill, UPI e SPAYD no aplicativo e exportar como PNG rotulado ou PDF A4 para imprimir e dobrar.",
     "ctaHeading": "Confira cobranças antes de transferir",
-    "ctaBody": "Inspeção 100 % offline, sem anúncios e sem rastreamento.",
+    "ctaBody": "Inspeção 100 % offline, sem anúncios e sem rastreamento",
     "ctaSecondary": "Explorar scanner PDF offline"
   },
   "pdf": {
@@ -259,9 +251,9 @@
       ["Android padrão (Google Play Services, Modo normal)", "Scanner inteligente de documentos com recorte automático e filtros", "Páginas ficam em armazenamento privado até exportar; sem envio para a nuvem"],
       ["GrapheneOS, CalyxOS, Android sem Google, celulares com pouca memória ou Modo local", "Captura por câmera integrada com contraste A4 e giro de 90°", "Sem Play Services; nenhuma conexão com a internet"]
     ],
-    "callout": "<strong>Arquivos limpos sem marca imposta:</strong> Imagens temporárias ficam isoladas e são apagadas automaticamente após a exportação.",
+    "callout": "<strong>Arquivos sem marca imposta:</strong> Imagens temporárias ficam isoladas e são apagadas automaticamente após a exportação.",
     "ctaHeading": "Um aplicativo para proteção QR e PDFs em papel",
-    "ctaBody": "Gratuito no Google Play. Reconhecimento de texto offline, zero rastreadores, zero marcas d'água.",
+    "ctaBody": "Gratuito no Google Play, reconhecimento de texto offline, zero rastreadores e zero marcas d'água",
     "ctaSecondary": "Conferir Pix, Boleto e faturas QR"
   },
   "quishing": {
@@ -294,7 +286,7 @@
       "<strong>Confira links de SMS e WhatsApp:</strong> Compartilhe links suspeitos para <em>Verificar link</em> no Secure QR Scanner antes de abrir."
     ],
     "ctaHeading": "Inspecione todo link QR antes de abrir",
-    "ctaBody": "Gratuito no Google Play. Revela redirecionamentos e confere domínios sem rastreamento.",
+    "ctaBody": "Gratuito no Google Play — revela redirecionamentos e confere domínios sem rastreamento",
     "ctaSecondary": "Conferir Pix, Boleto e faturas QR"
   },
   "feedback": {

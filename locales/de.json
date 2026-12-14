@@ -36,7 +36,6 @@
     "description": "Kostenloser Android-Scanner für QR-Codes und Barcodes: Prüft Links vor dem Öffnen, warnt vor persönlichen Allergenen und Produktrückrufen, prüft QR-Rechnungen und erstellt durchsuchbare A4-PDFs.",
     "ogTitle": "Secure QR Scanner | QR-Codes, Barcodes & Links sicher vor dem Öffnen prüfen",
     "ogDescription": "Zeigt, wohin Kurzlinks wirklich führen, prüft Allergene und Rückrufe, entlarvt manipulierte QR-Rechnungen und scannt A4-PDFs direkt auf dem Gerät.",
-    "heroBadge": "Privat auf deinem Gerät · Keine Werbung",
     "heroTitle": "QR-Codes und Barcodes erst prüfen, dann öffnen",
     "heroLead": "Jeder gescannte Link wird zuerst im Hintergrund geprüft, damit du vor dem Öffnen die echte Zieladresse siehst. Prüft außerdem Lebensmittelallergene, amtliche Rückrufe, QR-Rechnungen und Papierdokumente – ohne Werbung oder Konto.",
     "heroReview": {
@@ -47,14 +46,7 @@
       "cancelLabel": "Abbrechen",
       "openLabel": "Trotzdem öffnen"
     },
-    "heroTrust": [
-      "Ohne Konto nutzbar",
-      "Auch offline einsatzbereit",
-      "Keine Werbung, kein Tracking"
-    ],
-    "heroPreviewAlt": "Ansicht von Secure QR Scanner mit deutlicher Link-Warnung vor dem Öffnen",
     "heroPreviewLabel": "Prüfung vor dem Öffnen",
-    "heroPreviewStatus": "Klare Übersicht",
     "stepsHeading": "So funktioniert die Link-Prüfung in drei klaren Schritten",
     "stepsLead": "Betrüger verstecken gefälschte Webseiten hinter Kurzlinks und überklebten QR-Aufklebern. Secure QR Scanner zeigt zuerst, wohin ein Code wirklich führt.",
     "steps": [
@@ -105,7 +97,7 @@
       },
       {
         "title": "Barcodes, Allergene & Rückrufe",
-        "body": "Zeigt Nutri-Score, persönlichen 14-Allergene-Wächter, GS1-Verfallsdaten, Bücher und Musik per ISBN sowie treffsichere Rückrufe über lebensmittelwarnung.de, EU Safety Gate, RASFF, RappelConso, UK FSA, openFDA und CPSC."
+        "body": "Zeigt Nutri-Score, persönlichen 14-Allergene-Wächter, GS1-Verfallsdaten, Bücher per ISBN, Musik-Barcodes sowie treffsichere Rückrufe über lebensmittelwarnung.de, EU Safety Gate, RASFF, RappelConso, UK FSA, openFDA und CPSC."
       },
       {
         "title": "QR-Rechnungen & durchsuchbare A4-PDFs",
@@ -113,7 +105,7 @@
       },
       {
         "title": "Verschlüsselter Scan-Verlauf auf dem Gerät",
-        "body": "Dein Scan-Verlauf bleibt direkt auf deinem Smartphone stark verschlüsselt, niemals in der Cloud. Der Privatsphäre-Modus sperrt Screenshots, und der optionale Modus „Lokal prüfen“ blockiert automatische Netzzugriffe."
+        "body": "Dein Scan-Verlauf bleibt direkt auf deinem Smartphone verschlüsselt, niemals in der Cloud. Der Privatsphäre-Modus sperrt Screenshots, und der optionale Modus „Lokal prüfen“ blockiert automatische Netzzugriffe."
       }
     ],
     "guidesHeading": "Praxisratgeber für den Alltag",
@@ -175,10 +167,10 @@
     "breadcrumb": "Allergene & Rückrufe",
     "kicker": "Supermarkt & Apotheke",
     "h1": "Allergen- & Rückruf-Scanner ohne Werbung oder Konto",
-    "lead": "Stelle deinen persönlichen 14-Allergene-Wächter einmal auf deinem Smartphone ein. Beim Scannen im Supermarkt oder im Serien-Scan siehst du Allergene, Nutri-Score, GS1-Haltbarkeit und amtliche Rückrufe in Sekunden.",
+    "lead": "Stelle deinen persönlichen 14-Allergene-Wächter einmal auf deinem Smartphone ein. Beim Scannen im Supermarkt oder im Serien-Scan siehst du Allergene, Nutri-Score, GS1-Haltbarkeit und amtliche Rückrufe direkt beim Scannen.",
     "secondaryCta": "Datenschutzerklärung lesen",
     "sec1Heading": "Persönlicher 14-Allergene-Wächter auf jeder Produktkarte",
-    "sec1Body": "Für die Zutatenprüfung beim Einkaufen brauchst du kein Cloud-Profil. Deine Allergen-Auswahl bleibt lokal und sicher verschlüsselt auf deinem Smartphone.",
+    "sec1Body": "Für die Zutatenprüfung beim Einkaufen brauchst du kein Cloud-Profil. Deine Allergen-Auswahl bleibt lokal verschlüsselt auf deinem Smartphone.",
     "sec1Bullets": [
       "<strong>Vorab einstellbar:</strong> Wähle beliebige der 14 EU-Allergene (Gluten, Krebstiere, Eier, Fisch, Erdnüsse, Soja, Milch, Schalenfrüchte, Sellerie, Senf, Sesam, Sulfite, Lupinen, Weichtiere) in den Einstellungen oder direkt auf einer Produktkarte.",
       "<strong>Serien-Scan beim Einkauf:</strong> Erfasse mehrere Artikel nacheinander; jede Zeile markiert sofort passende Allergene und den Nutri-Score.",
@@ -196,7 +188,7 @@
     ],
     "callout": "<strong>Kompatibel mit „Lokal prüfen“:</strong> Barcode-Formate, GS1-Daten und Scan-Verlauf bleiben offline lesbar. Im Lokal-Modus sendet die App keine Produkt- oder Rückrufanfragen ins Netz.",
     "ctaHeading": "Einkäufe entspannt prüfen",
-    "ctaBody": "Kostenlos bei Google Play — ohne Tracker, ohne Werbung und mit amtlichen Rückrufquellen.",
+    "ctaBody": "Kostenlos bei Google Play — ohne Tracker, ohne Werbung und mit amtlichen Rückrufquellen",
     "ctaSecondary": "Zurück zum Überblick"
   },
   "invoice": {
@@ -231,7 +223,7 @@
     "sec3Heading": "Geprüfte Zahlungskarten & A4-Aufsteller offline erstellen",
     "sec3Body": "Vereine, kleine Betriebe und Gastgeber können SEPA GiroCode, Swiss QR-Bill, UPI, Pix und SPAYD direkt in der App offline erzeugen und als beschriftete PNG-Karte oder druckfertiges A4-Faltaufsteller-PDF speichern.",
     "ctaHeading": "Rechnungen vor der Überweisung prüfen",
-    "ctaBody": "100 % Offline-Rechnungsprüfung mit IBAN-Kontrolle, ohne Werbung und ohne Tracking.",
+    "ctaBody": "100 % Offline-Rechnungsprüfung mit IBAN-Kontrolle, ohne Werbung und ohne Tracking",
     "ctaSecondary": "Offline-PDF-Scanner ansehen"
   },
   "pdf": {
@@ -259,9 +251,9 @@
       ["Standard-Android (Google Play Services, Normalmodus)", "Intelligenter Dokumentenscanner mit Randzuschnitt & Filtern", "Seiten bleiben bis zum Export im privaten App-Speicher; kein Cloud-Upload"],
       ["GrapheneOS, CalyxOS, Android ohne Google-Dienste, ältere Geräte oder Lokal-Modus", "Integrierte Kamera-Aufnahme mit A4-Kontrast & 90°-Drehung", "Keine Google Play Services nötig; keine ausgehenden Netzanfragen"]
     ],
-    "callout": "<strong>Saubere Dateien ohne Zwangswerbung:</strong> Temporäre Seitenbilder bleiben im privaten App-Speicher und werden nach dem Export automatisch gelöscht.",
+    "callout": "<strong>Unverfälschte Dateien ohne Zwangswerbung:</strong> Temporäre Seitenbilder bleiben im privaten App-Speicher und werden nach dem Export automatisch gelöscht.",
     "ctaHeading": "Eine App für QR-Schutz und Papier-PDFs",
-    "ctaBody": "Kostenlos bei Google Play. Offline-Texterkennung, ohne Tracker, ohne Wasserzeichen.",
+    "ctaBody": "Kostenlos bei Google Play — Offline-Texterkennung, ohne Tracker und ohne Wasserzeichen",
     "ctaSecondary": "QR-Rechnungen & GiroCode prüfen"
   },
   "quishing": {
@@ -294,7 +286,7 @@
       "<strong>Chat- &amp; SMS-Links teilen:</strong> Verdächtige Links direkt aus Messenger oder SMS an <em>Link prüfen</em> in Secure QR Scanner senden."
     ],
     "ctaHeading": "Jeden QR-Link vor dem Öffnen prüfen",
-    "ctaBody": "Kostenlos bei Google Play. Löst Weiterleitungen auf und prüft Domains ohne Tracking.",
+    "ctaBody": "Kostenlos bei Google Play — löst Weiterleitungen auf und prüft Domains ohne Tracking",
     "ctaSecondary": "QR-Rechnungen & GiroCode prüfen"
   },
   "feedback": {

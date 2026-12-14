@@ -36,7 +36,6 @@
     "description": "Scanner Android gratuito per codici QR e codici a barre che controlla i link prima di aprirli, segnala allergeni e richiami prodotti, verifica avvisi PagoPA e GiroCode e crea PDF A4 ricercabili senza pubblicità.",
     "ogTitle": "Secure QR Scanner | Controlla codici QR, codici a barre e link prima di aprirli",
     "ogDescription": "Scopri dove portano i link abbreviati, verifica allergeni e richiami, controlla PagoPA e GiroCode offline e scansiona PDF A4 sul telefono.",
-    "heroBadge": "Privato sul dispositivo · Zero pubblicità",
     "heroTitle": "Controlla codici QR e a barre prima di aprirli",
     "heroLead": "Ogni link scansionato viene controllato in background prima di aprire il browser, così vedi subito il vero indirizzo del sito. Verifica anche allergeni alimentari, richiami, avvisi PagoPA e documenti PDF, senza pubblicità né account.",
     "heroReview": {
@@ -47,14 +46,7 @@
       "cancelLabel": "Annulla",
       "openLabel": "Apri comunque"
     },
-    "heroTrust": [
-      "Senza account",
-      "Controlli offline integrati",
-      "Zero pubblicità o tracciamento"
-    ],
-    "heroPreviewAlt": "Schermata di Secure QR Scanner con avviso chiaro prima di aprire un link",
     "heroPreviewLabel": "Controllo prima di aprire",
-    "heroPreviewStatus": "Riepilogo chiaro",
     "stepsHeading": "Come viene verificato ogni link in tre semplici passaggi",
     "stepsLead": "I truffatori nascondono siti falsi dietro link abbreviati e adesivi incollati sopra i codici reali. Secure QR Scanner mostra la destinazione reale prima di aprire qualsiasi pagina.",
     "steps": [
@@ -105,7 +97,7 @@
       },
       {
         "title": "Codici a barre, allergeni e richiami",
-        "body": "Visualizza Nutri-Score, il profilo personale dei 14 allergeni, scadenze GS1, ISBN di libri e musica e richiami ufficiali da EU Safety Gate, RASFF, openFDA, CPSC, lebensmittelwarnung.de, RappelConso e UK FSA."
+        "body": "Visualizza Nutri-Score, il profilo personale dei 14 allergeni, scadenze GS1, libri tramite ISBN, codici musicali e richiami ufficiali da EU Safety Gate, RASFF, openFDA, CPSC, lebensmittelwarnung.de, RappelConso e UK FSA."
       },
       {
         "title": "PagoPA, GiroCode e PDF A4 ricercabili",
@@ -113,7 +105,7 @@
       },
       {
         "title": "Cronologia cifrata sul dispositivo",
-        "body": "La cronologia resta fortemente cifrata sul tuo telefono, mai nel cloud. La modalità privacy blocca gli screenshot e la modalità controlli locali disattiva le richieste automatiche di rete."
+        "body": "La cronologia resta cifrata sul tuo telefono, mai nel cloud. La modalità privacy blocca gli screenshot e la modalità controlli locali disattiva le richieste automatiche di rete."
       }
     ],
     "guidesHeading": "Guide pratiche per l'uso quotidiano",
@@ -196,7 +188,7 @@
     ],
     "callout": "<strong>Compatibile con la modalità controlli locali:</strong> Formati, date GS1 e cronologia restano leggibili offline. In modalità locale le richieste esterne sono disattivate.",
     "ctaHeading": "Fai la spesa con maggiore chiarezza",
-    "ctaBody": "Gratuito su Google Play, senza tracker, senza pubblicità e con fonti ufficiali.",
+    "ctaBody": "Gratuito su Google Play, senza tracker, senza pubblicità e con fonti ufficiali",
     "ctaSecondary": "Torna alla panoramica"
   },
   "invoice": {
@@ -231,7 +223,7 @@
     "sec3Heading": "Genera schede di pagamento e cartelli A4 offline",
     "sec3Body": "Piccole attività, associazioni e strutture ricettive possono creare codici QR SEPA GiroCode, Swiss QR-Bill, UPI, Pix e SPAYD direttamente nell'app ed esportarli come schede PNG o PDF A4 pieghevoli.",
     "ctaHeading": "Verifica gli avvisi prima del bonifico",
-    "ctaBody": "Controllo 100 % offline con verifica IBAN, zero pubblicità e zero tracciamento.",
+    "ctaBody": "Controllo 100 % offline con verifica IBAN, zero pubblicità e zero tracciamento",
     "ctaSecondary": "Scopri lo scanner PDF offline"
   },
   "pdf": {
@@ -259,9 +251,9 @@
       ["Android standard (Google Play Services, Modalità normale)", "Scanner documenti intelligente con ritaglio automatico e filtri", "Le pagine restano in archivio privato fino all'esportazione; nessun caricamento nel cloud"],
       ["GrapheneOS, CalyxOS, Android senza Google, telefoni con poca memoria o Modalità locale", "Scansione integrata con fotocamera, contrasto A4 e rotazione 90°", "Nessun Play Services richiesto; nessuna richiesta di rete"]
     ],
-    "callout": "<strong>File puliti senza loghi imposti:</strong> Le immagini temporanee restano isolate e vengono eliminate automaticamente dopo l'esportazione.",
+    "callout": "<strong>File senza loghi imposti:</strong> Le immagini temporanee restano isolate e vengono eliminate automaticamente dopo l'esportazione.",
     "ctaHeading": "Un'app per difesa QR e PDF cartacei",
-    "ctaBody": "Gratuito su Google Play. Riconoscimento del testo offline, zero tracker, zero filigrane.",
+    "ctaBody": "Gratuito su Google Play, riconoscimento del testo offline, zero tracker e zero filigrane",
     "ctaSecondary": "Verifica PagoPA, GiroCode e fatture QR"
   },
   "quishing": {
@@ -294,7 +286,7 @@
       "<strong>Controlla i link da SMS e chat:</strong> Condividi i link sospetti verso <em>Controlla link</em> in Secure QR Scanner prima di aprirli."
     ],
     "ctaHeading": "Controlla ogni link QR prima di aprirlo",
-    "ctaBody": "Gratuito su Google Play. Svela i reindirizzamenti e controlla i domini senza tracciamento.",
+    "ctaBody": "Gratuito su Google Play — svela i reindirizzamenti e controlla i domini senza tracciamento",
     "ctaSecondary": "Verifica PagoPA, GiroCode e fatture QR"
   },
   "feedback": {

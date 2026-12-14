@@ -36,7 +36,6 @@
     "description": "Free Android QR and barcode scanner that checks every link before opening, spots food allergens and official product recalls, verifies QR invoices, and creates searchable A4 PDFs without ads or tracking.",
     "ogTitle": "Secure QR Scanner | Safe QR, Barcode & Link Checker for Android",
     "ogDescription": "Check QR links before your browser opens, inspect food allergens and recalls, verify SEPA GiroCode and Swiss QR-Bill invoices, and scan offline A4 PDFs.",
-    "heroBadge": "Private on your phone · Zero ads",
     "heroTitle": "Check QR codes and barcodes before they open",
     "heroLead": "Checks every QR link, redirect chain, and domain on your device before your browser opens. Also inspects food allergens, product recalls, QR invoices, and paper PDFs with zero ads or tracking.",
     "heroReview": {
@@ -47,15 +46,8 @@
       "cancelLabel": "Cancel",
       "openLabel": "Open anyway"
     },
-    "heroTrust": [
-      "Works without an account",
-      "Offline checks built in",
-      "Zero ads or tracking"
-    ],
-    "heroPreviewAlt": "Secure QR Scanner screen showing a clear link warning before opening",
     "heroPreviewLabel": "Review before opening",
-    "heroPreviewStatus": "Clear summary",
-    "stepsHeading": "How every link check works in three calm steps",
+    "stepsHeading": "How every link check works in three clear steps",
     "stepsLead": "Fraudsters hide fake websites behind shortened links and pasted stickers. Secure QR Scanner shows where a link actually goes before anything opens.",
     "steps": [
       {
@@ -105,15 +97,15 @@
       },
       {
         "title": "Barcodes, allergens and recall alerts",
-        "body": "Check Nutri-Score, your personal 14-allergen alert, GS1 expiry dates, book/music ISBNs, and official recall alerts from EU Safety Gate, RASFF, lebensmittelwarnung.de, openFDA, CPSC, RappelConso, and UK FSA."
+        "body": "Check Nutri-Score, your personal 14-allergen alert, GS1 expiry dates, book ISBNs and music barcodes, and official recall alerts from EU Safety Gate, RASFF, lebensmittelwarnung.de, openFDA, CPSC, RappelConso, and UK FSA."
       },
       {
         "title": "Paper invoices and searchable A4 PDFs",
-        "body": "Verify SEPA GiroCode, Swiss QR-Bill, PagoPA, Pix, UPI, and SPAYD payments offline, scan multi-page documents to searchable A4 PDFs, and print clean A4 QR cards."
+        "body": "Verify SEPA GiroCode, Swiss QR-Bill, PagoPA, Pix, UPI, and SPAYD payments offline, scan multi-page documents to searchable A4 PDFs, and print labeled A4 QR cards."
       },
       {
         "title": "Encrypted on-device history",
-        "body": "Your scan history stays strongly encrypted on your phone, never in the cloud. Privacy Mode blocks screenshots, and optional Local Checks Mode disables automatic network requests."
+        "body": "Your scan history stays encrypted on your phone, never in the cloud. Privacy Mode blocks screenshots, and optional Local Checks Mode disables automatic network requests."
       }
     ],
     "guidesHeading": "Practical guides for everyday scanning",
@@ -172,10 +164,10 @@
     "description": "Ad-free Android barcode scanner for EU-14 food allergens, Nutri-Score, GS1 expiry dates, US FDA medicine codes (NDC), and official product recall alerts with zero tracking.",
     "ogTitle": "Food Allergen & Product Recall Scanner for Android | Secure QR Scanner",
     "ogDescription": "Set up your personal EU-14 allergen profile once on your phone, scan supermarket barcodes, and check official recall alerts across 7 authorities.",
-    "breadcrumb": "Allergens & Recalls",
-    "kicker": "Supermarket & Pharmacy Safety",
+    "breadcrumb": "Allergens & recalls",
+    "kicker": "Supermarket & pharmacy safety",
     "h1": "Allergen & product recall scanner without ads or accounts",
-    "lead": "Set up your personal 14-allergen profile once on your phone. Scan supermarket barcodes or multiple shopping items in a row to see allergen matches, Nutri-Score, GS1 expiry dates, and verified recalls in seconds.",
+    "lead": "Set up your personal 14-allergen profile once on your phone. Scan supermarket barcodes or multiple shopping items in a row to see allergen matches, Nutri-Score, GS1 expiry dates, and verified recalls while you shop.",
     "secondaryCta": "Read privacy policy",
     "sec1Heading": "Personal 14-allergen alert on every product card",
     "sec1Body": "You do not need an account or cloud profile to check ingredients while shopping. Your allergen choices stay encrypted locally on your phone.",
@@ -187,16 +179,16 @@
     ],
     "sec2Heading": "3-tier precision recall matching across 7 official sources",
     "sec2Body": "Generic keyword searches flood shoppers with false alarms. Secure QR Scanner combines your device language and barcode country prefix with a 3-tier matching engine across <strong>EU Safety Gate</strong>, <strong>EU RASFF</strong>, <strong>lebensmittelwarnung.de</strong>, <strong>openFDA</strong>, <strong>US CPSC</strong>, <strong>RappelConso</strong>, and <strong>UK FSA</strong>.",
-    "tableCaption": "How Recall Confidence Levels Protect Against False Positives",
-    "tableHeaders": ["Confidence Level", "Matching Criterion", "App Behavior"],
+    "tableCaption": "How recall confidence levels prevent false positives",
+    "tableHeaders": ["Confidence level", "Matching criterion", "App behavior"],
     "tableRows": [
-      ["Exact Product Code", "Exact match on the product or medicine number (GTIN, EAN, UPC, PZN, or NDC; required for EU RASFF)", "High-visibility red recall alert with the official risk reason"],
-      ["Brand + Product Match", "Matching brand name plus at least two specific product words", "Amber notice prompting you to check the batch or lot number"],
-      ["Generic Keyword Match", "Single category word without a brand or barcode match", "Automatically hidden to prevent noisy false warnings"]
+      ["Exact product code", "Exact match on the product or medicine number (GTIN, EAN, UPC, PZN, or NDC; required for EU RASFF)", "High-visibility red recall alert with the official risk reason"],
+      ["Brand + product match", "Matching brand name plus at least two specific product words", "Amber notice prompting you to check the batch or lot number"],
+      ["Generic keyword match", "Single category word without a brand or barcode match", "Automatically hidden to prevent noisy false warnings"]
     ],
     "callout": "<strong>Works in Local Checks Mode:</strong> Barcode formats, GS1 expiry dates, batch numbers, and scan history stay readable offline. In Local Mode, outbound product and recall lookups remain disabled.",
     "ctaHeading": "Scan groceries with clarity",
-    "ctaBody": "Free on Google Play with zero trackers, zero ads, and official recall sources.",
+    "ctaBody": "Free on Google Play with zero trackers, zero ads, and official recall sources",
     "ctaSecondary": "Back to Overview"
   },
   "invoice": {
@@ -204,8 +196,8 @@
     "description": "Inspect SEPA GiroCode, Swiss QR-Bill, PagoPA, SPAYD, Pix, and UPI payment QR codes offline with IBAN check-digit verification and printed invoice text cross-checking.",
     "ogTitle": "Verify QR Invoices, GiroCode & Swiss QR-Bill Safely | Secure QR Scanner",
     "ogDescription": "Check recipient, IBAN check digits, and amount offline, and cross-check printed invoice text before paying.",
-    "breadcrumb": "QR Invoices & Payment Protection",
-    "kicker": "Invoice Quishing & Payment Verification",
+    "breadcrumb": "QR invoices & payment protection",
+    "kicker": "Invoice quishing & payment verification",
     "h1": "Inspect GiroCode, QR-Bill & payment QR codes offline before paying",
     "lead": "Attackers swap invoice QR stickers or hide fake checkout links inside bills. Secure QR Scanner reads regional payment standards locally on your phone, checks IBAN check digits, and compares printed invoice text against the QR code data.",
     "secondaryCta": "Learn about quishing scams",
@@ -219,7 +211,7 @@
     ],
     "sec2Heading": "Supported global payment & invoice standards",
     "tableCaption": "Offline payment QR & barcode checks included in Secure QR Scanner",
-    "tableHeaders": ["Standard / Region", "Code Format", "Offline Checks"],
+    "tableHeaders": ["Standard / region", "Code format", "Offline checks"],
     "tableRows": [
       ["SEPA GiroCode (EU / DACH)", "SEPA EPC QR code", "IBAN check digit, bank code (BIC), recipient, EUR amount, payment reference"],
       ["Swiss QR-Bill (Switzerland)", "Swiss QR-Bill code", "QR-IBAN / IBAN check digit, payment reference (SCOR / QRR), CHF / EUR currency"],
@@ -231,16 +223,16 @@
     "sec3Heading": "Generate verified payment cards & A4 tent stands offline",
     "sec3Body": "Small businesses, clubs, and hosts can generate SEPA GiroCode, Swiss QR-Bill, UPI, Pix, and SPAYD QR codes directly inside the app and export them as labeled PNG cards or printable A4 folded table-stand PDFs.",
     "ctaHeading": "Verify bills before transferring",
-    "ctaBody": "100% offline invoice inspection with IBAN validation, zero ads, and zero tracking.",
-    "ctaSecondary": "Explore Offline PDF Scanner"
+    "ctaBody": "100% offline invoice inspection with IBAN validation, zero ads, and zero tracking",
+    "ctaSecondary": "Explore offline PDF scanner"
   },
   "pdf": {
     "title": "Offline Searchable A4 PDF Document Scanner for Android | Secure QR Scanner",
     "description": "Scan multi-page paper documents to searchable A4 PDFs offline on Android. On-device text recognition, zero watermarks or ads, and built-in camera scanning for GrapheneOS and de-Googled Android.",
     "ogTitle": "Offline Searchable A4 PDF Document Scanner for Android | Secure QR Scanner",
     "ogDescription": "Create searchable multi-page A4 PDFs on your phone with on-device text recognition, system folder export, and support for de-Googled Android and Local Mode.",
-    "breadcrumb": "Offline PDF Scanner",
-    "kicker": "On-Device Document & Text Capture",
+    "breadcrumb": "Offline PDF scanner",
+    "kicker": "On-device document & text capture",
     "h1": "Searchable offline A4 PDF scanner — zero cloud, zero watermarks",
     "lead": "Most free PDF apps upload receipts to third-party servers or stamp forced watermarks. Secure QR Scanner builds searchable A4 PDFs completely offline on your phone and works even on de-Googled Android.",
     "secondaryCta": "How local files stay private",
@@ -253,23 +245,23 @@
       "<strong>Standalone Text Snapshot mode:</strong> Need only a serial number, paragraph, or Wi-Fi password from paper? Capture a still frame offline (Latin and Devanagari scripts built in) and check embedded links safely."
     ],
     "sec2Heading": "Works everywhere: standard Android & devices without Google services",
-    "tableCaption": "How Document Scanning Adapts to Your Device",
-    "tableHeaders": ["Device Environment", "Scanning Method", "Privacy & Offline Guarantee"],
+    "tableCaption": "How document scanning adapts to your device",
+    "tableHeaders": ["Device environment", "Scanning method", "Privacy & offline guarantee"],
     "tableRows": [
       ["Standard Android (Google Play Services, Normal Mode)", "Smart document scanner with automatic edge cropping & filters", "Pages stay in private app storage until exported; no cloud uploads"],
       ["GrapheneOS, CalyxOS, de-Googled Android, older phones, or Local Mode", "Built-in camera scanner with A4 contrast enhancement & 90° rotation", "No Google Play Services required; no outbound network requests"]
     ],
-    "callout": "<strong>Clean files, no forced branding:</strong> Temporary page images remain isolated in private app storage and are removed automatically after export.",
+    "callout": "<strong>Unbranded files, no forced watermarks:</strong> Temporary page images remain isolated in private app storage and are removed automatically after export.",
     "ctaHeading": "One app for QR defense and paper PDFs",
-    "ctaBody": "Free on Google Play. Offline text recognition, zero trackers, zero watermarks.",
-    "ctaSecondary": "Check QR Invoices & GiroCode"
+    "ctaBody": "Free on Google Play with offline text recognition, zero trackers, and zero watermarks",
+    "ctaSecondary": "Check QR invoices & GiroCode"
   },
   "quishing": {
     "title": "What is Quishing? How to Spot QR Code Scams | Secure QR Scanner",
     "description": "Learn what quishing (QR code phishing) is, how scammers use fake stickers on parking meters, restaurants, and parcel slips, and how to protect yourself.",
     "ogTitle": "What is Quishing? How to Spot QR Code Scams | Secure QR Scanner",
     "ogDescription": "Understand fake QR stickers, hidden short-link redirects, and offline domain checks before opening a link.",
-    "breadcrumb": "Quishing Guide",
+    "breadcrumb": "Quishing guide",
     "h1": "What is quishing? (QR phishing guide)",
     "intro": "<strong>Quishing</strong> (QR code phishing) is a scam where attackers replace genuine QR codes with fake ones designed to steal logins, card numbers, or payment transfers.",
     "sec1Heading": "Common quishing scenarios",
@@ -282,10 +274,10 @@
     "sec2Heading": "How Secure QR Scanner protects you",
     "quote": "Never trust a QR code blindly. Always verify where the destination address actually leads before entering any information.",
     "sec2Bullets": [
-      "<strong>Unmasking Redirects:</strong> Scammers hide fake sites behind shorteners like <code>bit.ly</code> or <code>t.co</code>. Secure QR Scanner follows the full redirect chain first.",
-      "<strong>Main Domain Highlight:</strong> Shows the true main domain clearly so tricks like <code>parking-payment.com.fake-site.example</code> stand out immediately.",
-      "<strong>Threat Databases:</strong> Checks every link against Google Safe Browsing and offline threat lists saved on your device.",
-      "<strong>Offline Scam Detection:</strong> Flags deceptive look-alike characters (such as swapped alphabets or hidden accents) and suspicious login tricks right on your phone."
+      "<strong>Unmasking redirects:</strong> Scammers hide fake sites behind shorteners like <code>bit.ly</code> or <code>t.co</code>. Secure QR Scanner follows the full redirect chain first.",
+      "<strong>Main domain highlight:</strong> Shows the true main domain clearly so tricks like <code>parking-payment.com.fake-site.example</code> stand out immediately.",
+      "<strong>Threat databases:</strong> Checks every link against Google Safe Browsing and offline threat lists saved on your device.",
+      "<strong>Offline scam detection:</strong> Flags deceptive look-alike characters (such as swapped alphabets or hidden accents) and suspicious login tricks right on your phone."
     ],
     "sec3Heading": "Practical habits for safer scanning",
     "sec3Steps": [
